@@ -1,7 +1,602 @@
 [
-  { "symbol": "RELIANCE", "name": "Reliance Industries Ltd", "in_nifty50": true, "in_nifty100": true },
-  { "symbol": "TCS", "name": "Tata Consultancy Services Ltd", "in_nifty50": true, "in_nifty100": true },
-  { "symbol": "HDFCBANK", "name": "HDFC Bank Ltd", "in_nifty50": true, "in_nifty100": true },
-  { "symbol": "INFY", "name": "Infosys Ltd", "in_nifty50": true, "in_nifty100": true },
-  { "symbol": "DMART", "name": "Avenue Supermarts Ltd", "in_nifty50": false, "in_nifty100": true }
+  {
+    "symbol": "ABB",
+    "name": "ABB India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ADANIENSOL",
+    "name": "Adani Energy Solutions Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ADANIENT",
+    "name": "Adani Enterprises Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ADANIGREEN",
+    "name": "Adani Green Energy Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "name": "Adani Ports and Special Economic Zone Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ADANIPOWER",
+    "name": "Adani Power Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "AMBUJACEM",
+    "name": "Ambuja Cements Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "name": "Apollo Hospitals Enterprise Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "name": "Bajaj Auto Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "name": "Bajaj Finserv Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BAJAJHLDNG",
+    "name": "Bajaj Holdings & Investment Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BANKBARODA",
+    "name": "Bank of Baroda",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "name": "Bharti Airtel Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BOSCHLTD",
+    "name": "Bosch Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corporation Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BRITANNIA",
+    "name": "Britannia Industries Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "BSE",
+    "name": "BSE Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "CANBK",
+    "name": "Canara Bank",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "CGPOWER",
+    "name": "CG Power and Industrial Solutions Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "CHOLAFIN",
+    "name": "Cholamandalam Investment and Finance Company Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "CIPLA",
+    "name": "Cipla Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "CUMMINSIND",
+    "name": "Cummins India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "DIVISLAB",
+    "name": "Divi's Laboratories Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "DLF",
+    "name": "DLF Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "DMART",
+    "name": "Avenue Supermarts Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy's Laboratories Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ENRIN",
+    "name": "Siemens Energy India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ETERNAL",
+    "name": "Eternal Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "GAIL",
+    "name": "GAIL (India) Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "GODREJCP",
+    "name": "Godrej Consumer Products Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HDFCAMC",
+    "name": "HDFC Asset Management Company Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "name": "HDFC Life Insurance Company Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HINDALCO",
+    "name": "Hindalco Industries Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HINDZINC",
+    "name": "Hindustan Zinc Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "HYUNDAI",
+    "name": "Hyundai Motor India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ICICIBANK",
+    "name": "ICICI Bank Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "IDEA",
+    "name": "Vodafone Idea Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "INDIGO",
+    "name": "InterGlobe Aviation Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "INFY",
+    "name": "Infosys Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "IOC",
+    "name": "Indian Oil Corporation Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "IRFC",
+    "name": "Indian Railway Finance Corporation Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ITC",
+    "name": "ITC Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "JINDALSTEL",
+    "name": "Jindal Steel Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "JIOFIN",
+    "name": "Jio Financial Services Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "name": "JSW Steel Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "LT",
+    "name": "Larsen & Toubro Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "LTM",
+    "name": "LTM Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "M&M",
+    "name": "Mahindra & Mahindra Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "MARUTI",
+    "name": "Maruti Suzuki India Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "MAXHEALTH",
+    "name": "Max Healthcare Institute Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "MAZDOCK",
+    "name": "Mazagoan Dock Shipbuilders Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "MOTHERSON",
+    "name": "Samvardhana Motherson International Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "MUTHOOTFIN",
+    "name": "Muthoot Finance Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "NESTLEIND",
+    "name": "Nestle India Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "NTPC",
+    "name": "NTPC Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ONGC",
+    "name": "Oil & Natural Gas Corporation Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "PFC",
+    "name": "Power Finance Corporation Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "PIDILITIND",
+    "name": "Pidilite Industries Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "PNB",
+    "name": "Punjab National Bank",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "POLYCAB",
+    "name": "Polycab India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corporation of India Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "POWERINDIA",
+    "name": "Hitachi Energy India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "SBILIFE",
+    "name": "SBI Life Insurance Company Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "name": "Shriram Finance Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "SIEMENS",
+    "name": "Siemens Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "SOLARINDS",
+    "name": "Solar Industries India Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TATACAP",
+    "name": "Tata Capital Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TATACONSUM",
+    "name": "Tata Consumer Products Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power Co. Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TITAN",
+    "name": "Titan Company Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TMCV",
+    "name": "Tata Motors Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TMPV",
+    "name": "Tata Motors Passenger Vehicles Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TORNTPHARM",
+    "name": "Torrent Pharmaceuticals Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TRENT",
+    "name": "Trent Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "TVSMOTOR",
+    "name": "TVS Motor Company Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement Ltd.",
+    "in_nifty50": true,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "UNIONBANK",
+    "name": "Union Bank of India",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "VAML",
+    "name": "Vedanta Aluminium Metal Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "VBL",
+    "name": "Varun Beverages Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "VEDL",
+    "name": "Vedanta Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  },
+  {
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences Ltd.",
+    "in_nifty50": false,
+    "in_nifty100": true
+  }
 ]
