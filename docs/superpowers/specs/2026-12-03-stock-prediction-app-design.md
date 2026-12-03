@@ -109,6 +109,13 @@ so the tie-break 3rd indicator is always available.
   day's signals. There is no stored/carried-over call: if the indicators still
   say buy, the stock stays in BUY; the moment they don't, it moves to whatever
   the indicators say.
+- **Derived "entry" for performance/NEW (per user).** Because verdicts are
+  stateless and per-user, a stock's "entry date" into its current call is not
+  stored — it is computed in the browser by scanning archived snapshots backward
+  (recomputing the user's verdict each day) until the verdict last changed. This
+  yields both the "% since entry" and whether the call is "NEW today" (verdict
+  differs from the previous trading day). This is per-user and distinct from the
+  index-membership "new to index" flag in §8.
 - **Edge cases:** if a single chosen indicator is neutral, it does not force a
   direction. If the tie-break 3rd indicator is also neutral, the result is
   No verdict (nothing is forced).
@@ -182,8 +189,9 @@ The main risk is that the free data sources are *unofficial*. Mitigations:
   BUY / SELL / No verdict** — covering all ~100 stocks.
 - **Each stock row:** name/symbol, NIFTY 50/100 tags, **open & close**, the
   **why** (which indicators fired + fundamentals), **news link**, and
-  **% change since the stock entered its current call** (derived from archived
-  snapshots), with a "NEW today" indicator for freshly-changed stocks.
+  **% change since the stock entered its current call** and a "NEW today"
+  indicator for freshly-changed calls — both derived per-user by scanning
+  archived snapshots as described in §6.
 - **Stock detail:** TradingView `lightweight-charts` candlestick chart with the
   user's chosen overlays (Supertrend line, 200-day line, ADX panel), using EOD
   data from the per-stock chart JSON.
