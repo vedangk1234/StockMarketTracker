@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:23:24.309370+00:00",
+  "index_changes": {
+    "added": [],
+    "removed": []
+  },
+  "stocks": [
+    {
+      "symbol": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 1358.0999755859375,
+      "close": 1334.4000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1292.1049172279622
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1320.3110009765626
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 37.44686748759878,
+          "plus_di": 19.378481421121453,
+          "minus_di": 16.428233728902438,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 21.989124,
+        "market_cap": 18056378056704,
+        "week52_high": 1611.8,
+        "week52_low": 1152.2
+      },
+      "news": {
+        "headline": "Reliance Consumer Products enters prebiotic soda segment with Campa POP launch - ET Retail",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbUw0RWlXM2stb0NmRFpBM3ZyOFN3Rm12SzRmTnlCZUFVY2ZYUWZ5ZnJ5Qm5Pd1lrSGMtR1FscXl2dFhGMURUMERyaXpidFYtRWxrTE1IcjM2Um93UXZ6cDhRak9FS05FNWs2T0M1RllTY0tUVEVpVDd3VF9kdFluNE4zeHFodFhDSllrYkJJY0JSd3g4SjFDei1lZ2NCckRhQnQydTFXanZ1M1FUaEdkam9DUUpZTm5ZR1k2bnN5WTliY0lzc1cwakkyVmF4ZkV1c3VvMXJRN2pRQngxeHZ6aUt6NXdfVTBvejAwaUU0QW5ockFVMy15bmlTbkNUbEYzM2NyWVFmaUo5TFBPU1NFb21ORFRGLVo3dlHSAZ8CQVVfeXFMTm5Qd3o1UVF1Q3RIckJrVFozcTNpT0Y3ZnR2ZUtwSHhHOWNzM3FWVGgwVVo2Rk00Y2UwM1RxcEZGczFobFItVlBoVEl0bmRxU1NEUVUzSXdRem4ycWdTMVkwWGhhQTVRRjcyS0x2bU8yNi1yRmZaS0tXcktUWHV3NllFblY5WXlUeDVQM0Z0MVNKX0FOcGwyV3Y2Q2lwejgzaEpHamoyNldpZGplTkNkMVBla0FnWHotcHU4a05zdUNKeGYtT3gyN3c3WUxEU2FmUFRRZXpSVVBTY0RRdnRYN21mVTRqNXd2dFc1bkllX1NPTF9NdG9xcEpQdGY2N3hhbjhLVFgtRDZrMGJfQWVBYWxEUXlKcUhJdDE5NzIxLTg?oc=5",
+        "source": "ET Retail",
+        "published": "Thu, 03 Dec 2026 04:57:08 GMT"
+      }
+    },
+    {
+      "symbol": "TCS",
+      "yf_symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 2549.0,
+      "close": 2501.39990234375,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2367.220762348324
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 2359.0949963378907
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 25.139087198253563,
+          "plus_di": 23.897698012813567,
+          "minus_di": 18.481047239672733,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 17.533997,
+        "market_cap": 9050283573248,
+        "week52_high": 3350.0,
+        "week52_low": 1976.8
+      },
+      "news": {
+        "headline": "Tata Consultancy Services climbs Monday, outperforms competitors - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3o0U2Y4X0lOa1lma0QtRHcyLWxsbERDVjN4RWRiZ3B6V2x1TGF2aUN0YTRqUlBNNTRLaUlOeEc5Ym1ST3hUSmhjWFF6c1hsXy1uQV8yc001RzhWUGNTZk9Ca2xaVG1zcmp6Z2ZqOXp5QUpfLVl5TElFZzN4NHVBazBEVFd1bUtFamlMZXRNc2ZucXpzQ18ySm5ZWVpaeFRHcGF5RGdFb0VNMXNwc1g1WjE2NHBvS1d5NFh3?oc=5",
+        "source": "MarketWatch",
+        "published": "Mon, 30 Nov 2026 10:33:00 GMT"
+      }
+    },
+    {
+      "symbol": "HDFCBANK",
+      "yf_symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank Ltd",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 862.7999877929688,
+      "close": 862.25,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 806.8090726804625
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 776.2587503051758
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 51.022680794308734,
+          "plus_di": 36.91710624726187,
+          "minus_di": 9.522764225728492,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 18.845901,
+        "market_cap": 13307971895296,
+        "week52_high": 1008.0,
+        "week52_low": 669.2
+      },
+      "news": {
+        "headline": "HDFC Bank Limited Announces Superannuation of Chief Financial Officer Srinivasan Vaidyanathan and Transition to Puneet Sharma - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObS11R19XeUs0VnA0Tjh5X3hhdG1hYk5xcmlXQThPWTdMMWVXVVNjbzBUdnFncFQ1VmwwTG1mLW5oWmFMUVRMa0pneEJ0N1k4RnlmWnFyZi1BSFR3MDlPTmdQeHRqdGlkZjRvQkJGUWFwaE5Bc2gyQWUwa3liZFNZRXo1QUdmUXFoNDBmMGZ1OU5RaHlrVTBZQm1EV3hDSGRLelNTMk9Hd01rNVdZeldxSllwV1JZN2ZuNEN1cW9UUQ?oc=5",
+        "source": "Nasdaq",
+        "published": "Tue, 01 Dec 2026 11:29:00 GMT"
+      }
+    },
+    {
+      "symbol": "INFY",
+      "yf_symbol": "INFY.NS",
+      "name": "Infosys Ltd",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 1164.0,
+      "close": 1151.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1062.9125288046382
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1162.8602493286132
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 13.266663045581266,
+          "plus_di": 24.14427747853972,
+          "minus_di": 18.02027641155884,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 15.339547,
+        "market_cap": 4666360332288,
+        "week52_high": 1728.0,
+        "week52_low": 980.4
+      },
+      "news": {
+        "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfLWo5cnFUclhnTHhFUkYwSms4ck5rVEZDSmY2SFJpVHZoRjhnWGxfOG9HOE5nRVhZNWxTbkxyZVFsX2M4MFE0SkRWNDBycUlGM0g1RGJR?oc=5",
+        "source": "Yahoo Finance Singapore",
+        "published": "Tue, 01 Dec 2026 00:43:42 GMT"
+      }
+    },
+    {
+      "symbol": "DMART",
+      "yf_symbol": "DMART.NS",
+      "name": "Avenue Supermarts Ltd",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 3575.0,
+      "close": 3547.60009765625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3358.4799988402247
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 3922.6735009765625
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.84945633627078,
+          "plus_di": 21.25772810021762,
+          "minus_di": 18.0183161316518,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 73.62524,
+        "market_cap": 2314398334976,
+        "week52_high": 4644.0,
+        "week52_low": 3102.3
+      },
+      "news": {
+        "headline": "Avenue Supermarts board approves NCD issuance up to \u20b91,000 crore - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmpUZEdHVVNtVk9haHRFbDY4ZzF2eWgxRTZNR0puc3Qya2lQR2lIOXVxMklGRUY2cUY3Zm02X2xaRDB1NDh0eXcxM3RUc1psUVVFVkNtdTc4eWxnSnM5Q1A4d0dpbjktZ3dmblV6RnB6MHdZUWI2Qjh1alpzcTJCNnJIb2JfWWg3MUgwOW5UbnUxallGLVc3THZEQ1JrMTlZbkhJMEVuMzNZR2tGdERfSlBPZVk?oc=5",
+        "source": "scanx.trade",
+        "published": "Sat, 21 Nov 2026 01:56:56 GMT"
+      }
+    }
+  ]
+}
