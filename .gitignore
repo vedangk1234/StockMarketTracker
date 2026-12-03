@@ -7,3 +7,8 @@ venv/
 # Secrets
 .env
 firebase-config.local.js
+
+# Local-only: conversation log, Claude tooling, SDD work ledger (never publish)
+CHAT_LOG.md
+.claude/
+.superpowers/
