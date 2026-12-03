@@ -72,3 +72,9 @@ def run(*, out_dir="data", constituents_path="data/constituents.json",
     )
     write_snapshot(day, charts, out_dir=out_dir)
     return day
+
+
+if __name__ == "__main__":
+    day = run()
+    print(f"Wrote snapshot for {day.date}: {len(day.stocks)} stocks, "
+          f"changes={day.index_changes}")
