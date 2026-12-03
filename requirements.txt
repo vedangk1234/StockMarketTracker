@@ -1,5 +1,7 @@
-yfinance
-pandas
-requests
-feedparser
-pytest
+# Pinned to the versions verified against Python 3.14 / 3.12 (the plan's
+# original pandas==2.2.3 has no Python 3.14 wheel, so we pin the tested 3.x set).
+yfinance==1.8.0
+pandas==3.0.2
+requests==2.33.1
+feedparser==6.0.14
+pytest==8.4.2
