@@ -1,0 +1,71 @@
+:root{
+  --bg:#faf1d9; --card:#fffdf6; --ink:#141210; --sub:#6e6552;
+  --buy:#14b268; --buy-d:#0c7a47; --sell:#ff5338; --sell-d:#c93115; --hold:#ffc531;
+  --pop:#2f6bff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Hanken Grotesk",sans-serif;font-weight:500}
+.shell{max-width:1120px;margin:0 auto;padding:18px 20px 72px}
+/* top bar — bold, hard shadow restored */
+.topbar{border:3px solid var(--ink);background:var(--ink);color:#fdf7e6;display:flex;justify-content:space-between;align-items:center;padding:13px 18px;box-shadow:7px 7px 0 var(--pop)}
+.logo{font-family:"Archivo";font-weight:900;font-size:25px;letter-spacing:-.02em;display:flex;align-items:center;gap:11px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--buy);box-shadow:0 0 0 4px rgba(20,178,104,.3)}
+.logo em{font-style:normal;color:var(--hold)}
+.topbar .meta{font-family:"DM Mono";font-size:11.5px;letter-spacing:.04em;text-align:right;line-height:1.6;color:#d8d1bd}
+.topbar .meta b{color:#fdf7e6;font-weight:500}
+/* ticker */
+.ticker{margin-top:14px;border:3px solid var(--ink);background:var(--card);overflow:hidden;white-space:nowrap;font-family:"DM Mono";font-size:12px;box-shadow:4px 4px 0 var(--ink)}
+.ticker .tk{display:inline-block;padding:8px 0;animation:scroll 34s linear infinite}
+.ticker .up{color:var(--buy-d);font-weight:500} .ticker .dn{color:var(--sell-d);font-weight:500}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* dates */
+.dates{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0 6px;align-items:center}
+.dates b{font-family:"DM Mono";font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);margin-right:4px}
+.dates a{font-family:"DM Mono";font-size:12.5px;text-decoration:none;color:var(--ink);border:3px solid var(--ink);padding:5px 13px;background:var(--card);box-shadow:3px 3px 0 var(--ink);transition:.12s}
+.dates a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.dates a.on{background:var(--hold);box-shadow:3px 3px 0 var(--sell)}
+/* section band — full colour fill restored */
+.band{display:flex;justify-content:space-between;align-items:center;margin:28px 0 15px;border:3px solid var(--ink);font-family:"Archivo";font-weight:900;font-size:20px;letter-spacing:-.01em;box-shadow:6px 6px 0 var(--ink)}
+.band .label{display:flex;align-items:center;gap:11px;padding:11px 18px}
+.band .star{font-size:17px}
+.band .c{font-family:"DM Mono";font-size:12.5px;font-weight:500;background:var(--ink);color:#fdf7e6;padding:12px 16px;align-self:stretch;display:flex;align-items:center;letter-spacing:.04em}
+.band.buy{background:var(--buy);color:#06351f} .band.sell{background:var(--sell);color:#fff} .band.hold{background:var(--hold);color:#3a2b00}
+/* cards — SHARP, hard coloured shadow box */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.hold .grid{grid-template-columns:repeat(4,1fr)}
+.card{border:3px solid var(--ink);background:var(--card);padding:15px;transition:.14s}
+.card.buy{box-shadow:6px 6px 0 var(--buy)} .card.sell{box-shadow:6px 6px 0 var(--sell)} .card.hold{box-shadow:5px 5px 0 var(--ink)}
+.card:hover{transform:translate(-2px,-2px)}
+.card.buy:hover{box-shadow:8px 8px 0 var(--buy)} .card.sell:hover{box-shadow:8px 8px 0 var(--sell)} .card.hold:hover{box-shadow:7px 7px 0 var(--ink)}
+.chead{display:flex;justify-content:space-between;align-items:flex-start}
+.sym{font-family:"Archivo";font-weight:900;font-size:24px;letter-spacing:-.03em;line-height:1}
+.new{font-family:"DM Mono";font-size:9.5px;letter-spacing:.06em;background:var(--pop);color:#fff;padding:2px 7px;border:2px solid var(--ink);margin-left:7px;vertical-align:middle}
+.ntag{font-family:"DM Mono";font-size:11px;color:var(--ink);border:2px solid var(--ink);padding:2px 7px;background:var(--hold)}
+.co{font-size:12.5px;color:var(--sub);margin:6px 0 12px;font-weight:600}
+.pxrow{display:flex;gap:8px;margin-bottom:11px}
+.pxbox{flex:1;border:3px solid var(--ink);padding:6px 8px;font-family:"DM Mono"}
+.pxbox .l{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.pxbox .v{font-size:15px;font-weight:500}
+.pxbox.chg.up{background:var(--buy);color:#06351f} .pxbox.chg.up .l{color:#0a5231}
+.pxbox.chg.dn{background:var(--sell);color:#fff} .pxbox.chg.dn .l{color:#ffe0d8}
+.why{font-size:13px;line-height:1.5;font-weight:500;border-top:3px solid var(--ink);padding-top:10px;color:#211e18}
+.why b{font-weight:700;color:var(--ink)}
+.sigs{margin-top:9px;display:flex;gap:6px;flex-wrap:wrap}
+.sig{font-family:"DM Mono";font-size:10px;padding:3px 7px;border:2px solid var(--ink)}
+.sig.g{background:var(--buy);color:#06351f} .sig.r{background:var(--sell);color:#fff} .sig.n{background:#efe8d3;color:var(--sub)}
+.fund{font-family:"DM Mono";font-size:10.5px;color:var(--sub);margin-top:10px}
+.news{display:inline-block;font-weight:700;font-size:12px;margin-top:11px;color:#fff;text-decoration:none;background:var(--pop);border:2px solid var(--ink);padding:5px 9px;box-shadow:3px 3px 0 var(--ink)}
+.news:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.mini{font-family:"DM Mono";font-size:12px;font-weight:500}
+.hold .sym{font-size:18px}
+.foot{font-family:"DM Mono";font-size:11px;text-align:center;margin-top:38px;color:var(--ink);border:3px solid var(--ink);padding:11px;background:var(--card);box-shadow:4px 4px 0 var(--ink);letter-spacing:.03em}
+@media(max-width:820px){.grid,.hold .grid{grid-template-columns:1fr}}
+
+/* onboarding modal */
+.modal-backdrop{position:fixed;inset:0;background:rgba(20,18,16,.55);display:grid;place-items:center;z-index:50}
+.modal{background:var(--card);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:22px;max-width:420px;width:90%}
+.modal h2{font-family:"Archivo";font-weight:900;font-size:20px;margin:0 0 14px}
+.opt{display:flex;gap:9px;align-items:center;font-size:15px;padding:7px 0;cursor:pointer}
+.modal button{margin-top:16px;font-family:"Archivo";font-weight:800;border:3px solid var(--ink);background:var(--hold);padding:8px 16px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.topbtn{font-family:"DM Mono";font-size:12.5px;border:3px solid var(--ink);background:var(--card);padding:6px 12px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.muted{color:var(--sub)} .center{text-align:center;padding:40px}
