@@ -18,7 +18,7 @@ def compute_adx(df: pd.DataFrame, period: int = 14) -> pd.DataFrame:
     plus_di = 100.0 * plus_dm.ewm(alpha=alpha, adjust=False).mean() / atr
     minus_di = 100.0 * minus_dm.ewm(alpha=alpha, adjust=False).mean() / atr
 
-    di_sum = (plus_di + minus_di).replace(0.0, pd.NA)
+    di_sum = (plus_di + minus_di).replace(0.0, float("nan"))
     dx = 100.0 * (plus_di - minus_di).abs() / di_sum
     adx = dx.ewm(alpha=alpha, adjust=False).mean()
 
