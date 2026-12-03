@@ -62,13 +62,15 @@ personalization cheap client-side math — no paid server, no per-user compute.
 
 ## 4. Users & onboarding
 
-- **Auth:** Firebase Authentication with Google provider. Supports unlimited
-  external users for free (chosen over raw Google OAuth, whose consent-screen
-  test-user cap and verification friction conflict with "many users").
-  - *Alternative considered:* Supabase (Postgres-based, also free). Firebase is
-    the default for the simplest Google login.
-- **First-login onboarding — three popups**, saved to the user's Firestore
-  profile and editable later from settings:
+- **Auth:** Supabase Auth with Google provider (switched from Firebase on
+  2026-12-03 — Postgres gives structured storage for a future per-user
+  portfolio-watchlist table). Supports unlimited external users for free once
+  the Google OAuth consent screen is published to Production (basic
+  email/profile scopes need no verification).
+  - *Alternative considered:* Firebase (Auth + Firestore). Supabase chosen for
+    its relational storage.
+- **First-login onboarding — three popups**, saved to the user's Supabase
+  (Postgres) profile row and editable later from settings:
   1. **Chart overlays** — which of {Supertrend line, 200-day trend line, ADX
      panel} to draw on charts.
   2. **Decision indicators** — which of the three drive the verdict (pick 1–3).
@@ -155,9 +157,11 @@ Pipeline:
   snapshots are kept longer.
 - `data/constituents.json` — committed source-of-truth list of NIFTY 50/100
   members (updated on announced rebalances).
-- **Firestore** — only small per-user preferences (chart overlays, decision
-  indicators, combination method). Stays well inside the free tier. Security
-  rules restrict each user to their own document.
+- **Supabase (Postgres)** — small per-user data: a `profiles` row (chart
+  overlays, decision indicators, combination method) and a future
+  `watchlist` table (user_id → personal stocks to monitor). Stays well inside
+  the free tier. Row-Level-Security policies restrict each user to rows where
+  `user_id = auth.uid()`.
 
 ---
 
@@ -179,10 +183,11 @@ The main risk is that the free data sources are *unofficial*. Mitigations:
 
 ---
 
-## 10. The site (GitHub Pages — static + Firebase + lightweight-charts)
+## 10. The site (GitHub Pages — static + Supabase + lightweight-charts)
 
-- **Hosting:** static site on GitHub Pages; Firebase JS SDK loaded client-side.
-- **Flow:** Google login → first-time onboarding popups (saved to Firestore) →
+- **Hosting:** static site on GitHub Pages; Supabase JS SDK loaded client-side
+  (using the project URL + publishable key).
+- **Flow:** Google login → first-time onboarding popups (saved to Supabase) →
   main view.
 - **Main view:** a **date picker** to browse history. For the selected date, the
   browser computes the user's verdicts and renders **three full lists —
@@ -202,10 +207,10 @@ The main risk is that the free data sources are *unofficial*. Mitigations:
 ## 11. Tech stack
 
 - **Batch job:** Python 3 — `yfinance`, `pandas`, `requests`, `feedparser`.
-- **Site:** HTML / CSS / vanilla JS + Firebase JS SDK + TradingView
+- **Site:** HTML / CSS / vanilla JS + Supabase JS SDK + TradingView
   `lightweight-charts`.
-- **Infra:** GitHub Actions (daily cron) · GitHub Pages (hosting) · Firebase
-  (Auth + Firestore). All free tiers.
+- **Infra:** GitHub Actions (daily cron) · GitHub Pages (hosting) · Supabase
+  (Auth + Postgres). All free tiers.
 
 **Job modules (split by responsibility):** `constituents`, `data`,
 `indicators` (supertrend / trend / adx), `fundamentals`, `news`, `signals`
@@ -213,7 +218,7 @@ The main risk is that the free data sources are *unofficial*. Mitigations:
 
 **Site files:** `index.html`, `auth.js`, `onboarding.js`, `app.js` (list
 rendering + verdict combination), `chart.js` (detail view), `style.css`,
-`firebase-config.js`.
+`supabase-config.js`.
 
 ---
 
@@ -235,5 +240,5 @@ Suggested phasing (the implementation plan will detail this):
 2. GitHub Actions cron + committed snapshots.
 3. Static site reading `latest.json` with a hardcoded default indicator config
    (no auth yet) — lists + charts.
-4. Firebase auth + onboarding popups + per-user verdict combination.
+4. Supabase auth + onboarding popups + per-user verdict combination.
 5. History browsing + per-call performance tracking.
