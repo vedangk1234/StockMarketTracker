@@ -1,0 +1,50 @@
+import json
+from job.run import run
+
+
+def test_run_produces_snapshot_and_files(tmp_path, frame_factory):
+    cfile = tmp_path / "constituents.json"
+    cfile.write_text(json.dumps([
+        {"symbol": "RELIANCE", "name": "Reliance", "in_nifty50": True, "in_nifty100": True},
+        {"symbol": "TCS", "name": "TCS", "in_nifty50": True, "in_nifty100": True},
+    ]), encoding="utf-8")
+
+    prices = {"RELIANCE.NS": frame_factory(list(range(10, 260)))}  # TCS intentionally missing
+
+    day = run(
+        out_dir=str(tmp_path),
+        constituents_path=str(cfile),
+        price_fetcher=lambda symbols: prices,
+        fundamentals_fn=lambda yf: {"pe": 10.0, "market_cap": 1, "week52_high": 2, "week52_low": 1},
+        news_fn=lambda name: {"headline": "h", "url": "u", "source": "s", "published": "p"},
+        today="2026-12-03",
+    )
+
+    assert day.date == "2026-12-03"
+    by_symbol = {s.symbol: s for s in day.stocks}
+    assert by_symbol["RELIANCE"].signals.supertrend["direction"] == "bullish"
+    assert by_symbol["TCS"].open is None          # missing price -> included, null
+    assert by_symbol["TCS"].signals.supertrend is None
+    assert (tmp_path / "latest.json").exists()
+    assert (tmp_path / "charts" / "RELIANCE.json").exists()
+
+
+def test_run_marks_new_to_index(tmp_path, frame_factory):
+    (tmp_path / "latest.json").write_text(json.dumps(
+        {"date": "2026-12-02", "generated_at": "t", "index_changes": {"added": [], "removed": []},
+         "stocks": [{"symbol": "RELIANCE"}]}), encoding="utf-8")
+    cfile = tmp_path / "constituents.json"
+    cfile.write_text(json.dumps([
+        {"symbol": "RELIANCE", "name": "Reliance", "in_nifty50": True, "in_nifty100": True},
+        {"symbol": "NEWCO", "name": "NewCo", "in_nifty50": False, "in_nifty100": True},
+    ]), encoding="utf-8")
+
+    day = run(
+        out_dir=str(tmp_path), constituents_path=str(cfile),
+        price_fetcher=lambda symbols: {}, fundamentals_fn=lambda yf: None,
+        news_fn=lambda name: None, today="2026-12-03",
+    )
+    assert day.index_changes == {"added": ["NEWCO"], "removed": []}
+    by_symbol = {s.symbol: s for s in day.stocks}
+    assert by_symbol["NEWCO"].new_to_index is True
+    assert by_symbol["RELIANCE"].new_to_index is False
