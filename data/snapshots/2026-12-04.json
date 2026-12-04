@@ -1,0 +1,4101 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:29:48.860923+00:00",
+  "index_changes": {
+    "added": [
+      "ABB",
+      "ADANIENSOL",
+      "ADANIENT",
+      "ADANIGREEN",
+      "ADANIPORTS",
+      "ADANIPOWER",
+      "AMBUJACEM",
+      "APOLLOHOSP",
+      "ASIANPAINT",
+      "AXISBANK",
+      "BAJAJ-AUTO",
+      "BAJAJFINSV",
+      "BAJAJHLDNG",
+      "BAJFINANCE",
+      "BANKBARODA",
+      "BEL",
+      "BHARTIARTL",
+      "BOSCHLTD",
+      "BPCL",
+      "BRITANNIA",
+      "BSE",
+      "CANBK",
+      "CGPOWER",
+      "CHOLAFIN",
+      "CIPLA",
+      "COALINDIA",
+      "CUMMINSIND",
+      "DIVISLAB",
+      "DLF",
+      "DRREDDY",
+      "EICHERMOT",
+      "ENRIN",
+      "ETERNAL",
+      "GAIL",
+      "GODREJCP",
+      "GRASIM",
+      "HAL",
+      "HCLTECH",
+      "HDFCAMC",
+      "HDFCLIFE",
+      "HINDALCO",
+      "HINDUNILVR",
+      "HINDZINC",
+      "HYUNDAI",
+      "ICICIBANK",
+      "IDEA",
+      "INDIGO",
+      "IOC",
+      "IRFC",
+      "ITC",
+      "JINDALSTEL",
+      "JIOFIN",
+      "JSWSTEEL",
+      "KOTAKBANK",
+      "LT",
+      "LTM",
+      "M&M",
+      "MARUTI",
+      "MAXHEALTH",
+      "MAZDOCK",
+      "MOTHERSON",
+      "MUTHOOTFIN",
+      "NESTLEIND",
+      "NTPC",
+      "ONGC",
+      "PFC",
+      "PIDILITIND",
+      "PNB",
+      "POLYCAB",
+      "POWERGRID",
+      "POWERINDIA",
+      "SBILIFE",
+      "SBIN",
+      "SHRIRAMFIN",
+      "SIEMENS",
+      "SOLARINDS",
+      "SUNPHARMA",
+      "TATACAP",
+      "TATACONSUM",
+      "TATAPOWER",
+      "TATASTEEL",
+      "TECHM",
+      "TITAN",
+      "TMCV",
+      "TMPV",
+      "TORNTPHARM",
+      "TRENT",
+      "TVSMOTOR",
+      "ULTRACEMCO",
+      "UNIONBANK",
+      "VAML",
+      "VBL",
+      "VEDL",
+      "WIPRO",
+      "ZYDUSLIFE"
+    ],
+    "removed": []
+  },
+  "stocks": [
+    {
+      "symbol": "ABB",
+      "yf_symbol": "ABB.NS",
+      "name": "ABB India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 7441.0,
+      "close": 7446.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 6897.342106007923
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 6898.6275
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 19.16978402137774,
+          "plus_di": 25.84678365037887,
+          "minus_di": 15.28625211042612,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 99.652176,
+        "market_cap": 1578505469952,
+        "week52_high": 7924.5,
+        "week52_low": 4637.5
+      },
+      "news": {
+        "headline": "ABB India Ltd Signals Upside After Bullish Chart Pattern Emerges - FlipItMoney",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWhJR0xwcDN0bjlrSlNIeGV6VTNpWkFNazJncTlNS3FKOUVOcUcxMzhTLXB1OTVkbG9XcE1LbnBzNVJCYnZKOUZoVWVDR3JGeEFwZFJTRTJhX000WWFBSjRJS3ZrSjRFa1ZIZGk2MndjVnI1endyOU5TWk5MUHNCVTZBN0ozSDF2TDBWRDREb2t1WG5Ja3c?oc=5",
+        "source": "FlipItMoney",
+        "published": "Tue, 01 Dec 2026 14:45:42 GMT"
+      }
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "yf_symbol": "ADANIENSOL.NS",
+      "name": "Adani Energy Solutions Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1362.0,
+      "close": 1338.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 1479.9000386260427
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1367.158501586914
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 22.695689342739815,
+          "plus_di": 17.923003802393033,
+          "minus_di": 24.820485748636504,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 43.23757,
+        "market_cap": 1638147555328,
+        "week52_high": 1789.0,
+        "week52_low": 803.1
+      },
+      "news": {
+        "headline": "Diamond Power signs \u20b92,314 crore MoU with Adani Energy Solutions for conductor supply - ET EnergyWorld",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3dTYnM5Yjh3UllvNzdSNjdDYjNPd0JkeDVtd1hsZFk3WXVBWEI2N3VHck80R3NHNHlhOGVRM1hvTjd4NmNOal9RRnhidVdmS2U1cnZSRUZxSm1UbkZ4UWxhT29TQlg5N1dnempLZTVFRjRsdlFsSC1HT0pvbjI2d09pNVhMOUlDSV9CdjQ5SEJIdEI4VFJzM2hLckExaFVLRDRPekJ2aHBNbEs4Zm9ScG9ER19penp2d0FXcF9PSnhjMl93c3d0QnJXRXB6R2hwZHdjMHpJcHZ2SVZNN3JLd2l30gHnAUFVX3lxTE1pUDB2Tnl4U1c2M0xmOTJCa2J3VTBQQTlkQTQ3MXFrZi10Q0otN0N4X0hRMGw2eWlOSHNkQ1psbjJ5ZVA0WkFTN25qZHdPdU41LU0xUEM5a2xPRUwxVkdaazdXZEtkbFdEUHFndTlhdGpWS3JkY2hwSi1zZFQybDVJNlJpUXJVcUs1anZ5TWl1S25HbjdsNXNMOW1XbjRJZ3IyeWd2bVZVM1h0cUdQaE1TTGx5anBWaU5KU1pFRHQ0RU02cnE3bXNTVllHZnpKYVpLazlVR1RSUXYyOHpoVThndVllWHdZVQ?oc=5",
+        "source": "ET EnergyWorld",
+        "published": "Thu, 03 Dec 2026 00:23:00 GMT"
+      }
+    },
+    {
+      "symbol": "ADANIENT",
+      "yf_symbol": "ADANIENT.NS",
+      "name": "Adani Enterprises Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 2611.10009765625,
+      "close": 2610.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2516.576213274575
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 2668.598499145508
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 12.446356869526818,
+          "plus_di": 18.884508884044504,
+          "minus_di": 18.612498938696785,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 55.826736,
+        "market_cap": 3533080625152,
+        "week52_high": 3245.0,
+        "week52_low": 1753.0
+      },
+      "news": {
+        "headline": "Adani Enterprises shares can go up to \u20b92,850, Kotak says citing airports biz growth - CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnBudFpoak91SlJlc3JSZVhBLVE3ZWNPZkVhQXozR1BUTS1qaklGZ2tJNWs0TzJGUWd1Q1o2aDhvNnZmRkdyYkVOYmg1ckE4dVFmbEVnT0FjeVQ0SHVfTWR5NkFsWWtDNnpWWXNOUmpWNm11cExOcU5Jd1R0bEFCaW5ESGNrdU9lWl85NE5oUEQyNFI5TDdKdUxCSV9yNmo3VkJPNGtkaUlEd2k0cVFwMTlDQmlKSHF6UTZNbUhETUhTRTZyckM5b3pBV3pLak5r0gHWAUFVX3lxTE94M3h1MkMzOXpWZ0llNVdkRjJPcndmM2JTTEFyX2dfVnJTWXBEbTQ2VnZSbHFjSGFyNlVzQm1LQWR1U09zTDZYZkljbFBsdjRPLXlRNENzTWhRd21tc0NMTFE5ZUp1MVZKWm03RkZtdHl1RTM4akZsVm1IQkVQbmxac0VsZGVFMzN0U3lxbFoyNXp0aVNPVm5QcXRabUM2cjRVX19kclBGY2hHa2ZPZXRudV9UMWZhMnl1cTJCZUtURWxZeXUwejVrTVpuVmZDMm4tYzllNHc?oc=5",
+        "source": "CNBC TV18",
+        "published": "Fri, 04 Dec 2026 06:27:28 GMT"
+      }
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "yf_symbol": "ADANIGREEN.NS",
+      "name": "Adani Green Energy Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1223.0,
+      "close": 1194.4000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 1347.0688591562082
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1273.0362493896484
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 26.10124945105661,
+          "plus_di": 13.373673292639713,
+          "minus_di": 34.012333893433485,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 108.18841,
+        "market_cap": 1967387312128,
+        "week52_high": 1631.5,
+        "week52_low": 765.0
+      },
+      "news": {
+        "headline": "Adani Green Shares Tumble 6% as Market Weakness Bites - Equitypandit",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEQ2UDFQRkZIRU01RUNuVUV6RE1wQ2dLeURsSTZjcno4Qnd1cGozbHpkdXIwWENzU0E5S19PVzVNSWpzSXV6bVRwenp2d1BJUXkzek5aM3hVdGVuRGZ0clA1S09kNU1vREZJNnpfc0RHb3VEbXNuU1lUblo3S3ExYTJ3bG9wQ1lVZnc?oc=5",
+        "source": "Equitypandit",
+        "published": "Tue, 01 Dec 2026 05:40:03 GMT"
+      }
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "yf_symbol": "ADANIPORTS.NS",
+      "name": "Adani Ports and Special Economic Zone Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1925.9000244140625,
+      "close": 1914.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1802.8226344417644
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1706.613003540039
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 17.682434339544482,
+          "plus_di": 20.390348338827174,
+          "minus_di": 15.126283426989252,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 31.650131,
+        "market_cap": 4410238304256,
+        "week52_high": 1979.0,
+        "week52_low": 1292.0
+      },
+      "news": {
+        "headline": "Adani Ports Reports 22% Rise in November Cargo Volume to 50 MMT; Shares Rise 0.82% - HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42a3I3eGZoMDVGUjU0ZFlydFpISUlCeDFpTkVDeWdCYkJBbWl1VjRWU0E0aDVVZHhPLXBvZHhveF9tc2ozSmsxX05CTkVpN1NTeV9CQ2Y5U3dmSjJoT1ZGYTUxTkRhX00?oc=5",
+        "source": "HDFC Sky",
+        "published": "Wed, 02 Dec 2026 04:27:16 GMT"
+      }
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "yf_symbol": "ADANIPOWER.NS",
+      "name": "Adani Power Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 199.0,
+      "close": 197.89999389648438,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 195.47404113141013
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 198.74900032043456
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 15.663011153946988,
+          "plus_di": 18.97923019614041,
+          "minus_di": 21.392046362213872,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 20.789915,
+        "market_cap": 3816826863616,
+        "week52_high": 254.2,
+        "week52_low": 128.1
+      },
+      "news": {
+        "headline": "Adani Power Ltd Forms Death Cross, Signalling Potential Bearish Trend - MarketsMojo",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOam5qTXJ0bHgyLWZORUxqVFk4OEREaEQtLUtnVDlqNTdGWXJ1TXlzOGdVdWN5OWdNbHVXS19TX3NObHpLRHRZdVlHdXphQUpPVFdiRTJPWWFrNHU4ZGY3b3BhejBIWkpJckd1cGk4NjdUV21yT3Zmd1Vrakh6M3RHdnhXN050X1QwdWR6U0h1d3FDc1F3SUx4RTF0OFI4bnhPT0ZRcjU3aXFReXZHckh2M1NjX0xuS1hiR3JkQ21YRS1ScEtH?oc=5",
+        "source": "MarketsMojo",
+        "published": "Thu, 03 Dec 2026 12:38:09 GMT"
+      }
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "yf_symbol": "AMBUJACEM.NS",
+      "name": "Ambuja Cements Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 373.3999938964844,
+      "close": 366.6000061035156,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 365.0866624025541
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 420.8407502746582
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 28.460110062191305,
+          "plus_di": 16.03615355962285,
+          "minus_di": 22.268984419320958,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 32.869957,
+        "market_cap": 910685503488,
+        "week52_high": 573.1,
+        "week52_low": 341.0
+      },
+      "news": {
+        "headline": "AMBUJA CEMENTS LTD (AMBUJACEM6.BO) Seasonal returns chart - Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcTZ3Rk9aM3h6WVNXZEpuR2RwV3AtaGNOWWdUdHN0NGkyS0o1R3lBQ3JyWmIwTUd3SS16XzMzN1RDa0VGSUVZZ0xPb2pRRjNwLU13MWQyZTJ0ekRQOFZjb0dWeXhZRkFOazhEQ0lB?oc=5",
+        "source": "Yahoo Finance Australia",
+        "published": "Thu, 03 Dec 2026 23:26:53 GMT"
+      }
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "yf_symbol": "APOLLOHOSP.NS",
+      "name": "Apollo Hospitals Enterprise Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 9410.0,
+      "close": 9306.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 8707.629426184587
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 8290.07
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 36.77141573814885,
+          "plus_di": 32.891177714770805,
+          "minus_di": 13.68761582142014,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 59.492294,
+        "market_cap": 1337772474368,
+        "week52_high": 9412.5,
+        "week52_low": 6696.5
+      },
+      "news": {
+        "headline": "Apollo Hospitals Honoured as ET Family Business of the Year \u2013 Mega - Apollo Hospitals",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEJiaWRrWnlvcWlNdnpGSWJlSG5nM1RnUDdnSS13eEI3NWZwRXlhaU1GaHdIX0RGX2c2M251RFpSNnZ2Z2tUTlBRaklfWG1oSnEtQkJueXpicFV1WXR3MExybTkyOVQyMm5tZV92Ui1GY2hiTWNONm5jdXFncGxrMFdsTUJZX3MzcTdMdVdzSUxTNHFLREM1ZW96eUNpQjR3VEFXNUN4T2dZVFVRTG9hTXBTLWdlZw?oc=5",
+        "source": "Apollo Hospitals",
+        "published": "Mon, 03 Aug 2026 09:01:21 GMT"
+      }
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "yf_symbol": "ASIANPAINT.NS",
+      "name": "Asian Paints Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 2600.0,
+      "close": 2579.89990234375,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2424.8081775332676
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 2513.8930017089842
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 22.149517844100494,
+          "plus_di": 25.539190509095622,
+          "minus_di": 17.993145493069413,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 50.861763,
+        "market_cap": 2472071659520,
+        "week52_high": 2985.7,
+        "week52_low": 2115.0
+      },
+      "news": {
+        "headline": "Asian Paints Ltd. Stock 12\u2011Month Price Target Cut to INR 2925.06, Implies 28% Upside - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOUczR05WdHVnclpPVVZyVEN6SFR6dVpMWVVsSkllM05CU3VycE4xOGdESEZhQlNBX1FnRlZpNFJ2OTJxZnh3djFKNE0wb3gxSHhRc2RkN3hLSzhOYkFlNTVpS0ZsMFU3TzB1bkp3aDNCTld3QU1SUlBPYnFIcFpzUnRETnl4bWRQZE9ZVWEwSjN5NVlJa3dYcnZfQXdwdk5rN2NjajFKcWVrdThGcXkwVWJmeE9IWEVJWjRIRmRQeXRMWXNBSmFkWmZoNDJoZXdyTWxQSGYweVpJZGc?oc=5",
+        "source": "TradingView",
+        "published": "Thu, 29 Oct 2026 07:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "AXISBANK",
+      "yf_symbol": "AXISBANK.NS",
+      "name": "Axis Bank Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1411.800048828125,
+      "close": 1454.800048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1321.1507326378673
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1288.093501586914
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 47.217971909789895,
+          "plus_di": 33.22789288916059,
+          "minus_di": 7.126699972872476,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 15.206811,
+        "market_cap": 4536002936832,
+        "week52_high": 1462.7,
+        "week52_low": 1150.3
+      },
+      "news": {
+        "headline": "Axis Bank stock outlook: Brokerages see up to 29% upside as lender targets stronger growth, profitability - Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTW53bXZBYTZudEZmYkUtcXNUZ25FNm1OOV9vbVAyU3VCX2hLb3VHdW1UazRSeGJIRldCdVhRMHYwQnNZWDAySUF5bk9sMmU4T01hWl9oWXZEcEVvLUhUYVdRc2RYZVdyZ3dqOG5mM2xFemJ6VVJjdUV6Q25odGVkNG9XcDBMUklvR1FTM3pCanBrdE5KcFByd1BCMk5BVC1MeXlHX3lWelFnQ0JrMW1DX2RGWnUzakZlVkRKU3NyYUFQTFpNSkExTWsyYVFqamliQjFnUlUzVS1NOENQdE5kNW9DZUFvMXdaZzNQMHVaSHN5MFRlN3o3RDYzY9IBgAJBVV95cUxNYzZ2OUU5YlpCVDkwQVhZQnlVOVJkRGphdUdxYUxSU19QVWJLeDNsSlZoYllKVDJybTBvT0lrSUN2VHZHY1dHcXNFZWdkejFlOVpEb1F1RXdWRTlGdjhSNjR1Y2hHV2Z0aHgxdnU5dGcwSVRnS2R1a19wNjRlam1RSEFSZ0FoVXlhclJLdktKc25nZFM3cWpxWW5URFQ2QmdNdjJBc3ZlMjMtR2c0VThrN0tqVksxa3lLdVZWR0NkdzV4NkFHalVmVVdiUXZ0YS1NOW1OWWh6VWFPbkJfR0lSdnFSSG1RZklGY1JwNXhfTDE5NS1OQ29ySXpvLVAxZERN?oc=5",
+        "source": "Moneycontrol.com",
+        "published": "Tue, 01 Dec 2026 03:25:35 GMT"
+      }
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "yf_symbol": "BAJAJ-AUTO.NS",
+      "name": "Bajaj Auto Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 10200.0,
+      "close": 10003.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 10913.471076457741
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 10420.2925
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 25.690991547524977,
+          "plus_di": 9.76008588038045,
+          "minus_di": 27.139067080764708,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 21.595423,
+        "market_cap": 2746600914944,
+        "week52_high": 12470.0,
+        "week52_low": 8624.0
+      },
+      "news": {
+        "headline": "Bajaj Auto Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WR3R3N05fWjdkNUdOckJOQnBlaUp3SXVXWlpDbENZXy1WQzFNSGZSQjRTdUxVY1FVWE13R1E5MGpHaGVCT1lOdUFtNGZHMU9RbXJoNWNTRXUtOXdwd2xHdXFXZzhzcUNWUGc?oc=5",
+        "source": "Revelio Labs",
+        "published": "Tue, 28 Jul 2026 17:46:32 GMT"
+      }
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "yf_symbol": "BAJAJFINSV.NS",
+      "name": "Bajaj Finserv Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1821.0,
+      "close": 1780.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": true,
+          "value": 1945.4774052928165
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1839.0199987792969
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 37.11854147406043,
+          "plus_di": 19.971149068901727,
+          "minus_di": 19.313323011986697,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 26.82743,
+        "market_cap": 2848435732480,
+        "week52_high": 2118.5,
+        "week52_low": 1597.0
+      },
+      "news": {
+        "headline": "BAJAJ FINSERV LTD (BAJAJFINSV4.BO) recent insider transactions - Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44Rmd3Nzd1cENRUTUtNmJnQ2RSNmdSRFZfWmRuSWx2am9OMTNwS0dzUERXTkQ0LTRqanZGVUFWZkVZTUJMNHFWU0FWam9Yb0k1Wl9WUnhkNm11Q1lVbmRzZ3BER1RmbHZFMXE4RGMwUnp4YlZFTWEyN2N4RQ?oc=5",
+        "source": "Yahoo Finance UK",
+        "published": "Tue, 01 Dec 2026 01:54:23 GMT"
+      }
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "yf_symbol": "BAJAJHLDNG.NS",
+      "name": "Bajaj Holdings & Investment Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 12110.0,
+      "close": 12126.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 11379.777241413733
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 10721.975
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 23.780479983700303,
+          "plus_di": 27.647692821403183,
+          "minus_di": 14.831412206336251,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 14.793536,
+        "market_cap": 1346874114048,
+        "week52_high": 12899.0,
+        "week52_low": 8588.0
+      },
+      "news": {
+        "headline": "Bajaj Holdings & Investment (NSEI:BAJAJHLDNG) - Stock Analysis - Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORS1oM2NsczFFaWdteXpNdEtTOTRzb1M3ZVRfUklNc0xFeVFtcmVFeEUtX2JjQ08zWjdtclItZzNDX2ZRVFhFZ3dsQnlpWDIxT0hsQlBMeV80Nll5bGZIUFhxZ0tPTDl2endRTlRIVmJWNVV5MklkUlV0V3ptN19ZcERvcDB6bUhEU3poMzdXN0xHZUlHUGVTT2JxWTVlbVh1enc1Xw?oc=5",
+        "source": "Simply Wall St",
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "yf_symbol": "BAJFINANCE.NS",
+      "name": "Bajaj Finance Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1088.0,
+      "close": 1060.300048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1029.515866209514
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 987.578500366211
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 34.550348005943746,
+          "plus_di": 23.9492193963534,
+          "minus_di": 18.342818498787913,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 30.488789,
+        "market_cap": 6720868319232,
+        "week52_high": 1176.4,
+        "week52_low": 787.9
+      },
+      "news": {
+        "headline": "Top Gainers & Losers Today, December 4, 2026 at 12: 00 PM IST - HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHTlFyUHVDQ2IxRGhVTW4yQm9GSWdENmttSms2WUZhU0d6NWJXMC1ZbHROdEktWWhGcDktUHdkM0owbUYza19UY0lTRWJwVzZfaklndER5SUVaZGQzNUc5dk1aM0JON0pBa2o4ZGQ2aWdEaUpIMmhR?oc=5",
+        "source": "HDFC Sky",
+        "published": "Fri, 04 Dec 2026 06:33:53 GMT"
+      }
+    },
+    {
+      "symbol": "BANKBARODA",
+      "yf_symbol": "BANKBARODA.NS",
+      "name": "Bank of Baroda",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 276.79998779296875,
+      "close": 284.29998779296875,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 263.9015566532917
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 261.34554954528807
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 39.297768679084996,
+          "plus_di": 32.985622986020054,
+          "minus_di": 13.172207033289622,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 7.437876,
+        "market_cap": 1470476845056,
+        "week52_high": 325.5,
+        "week52_low": 223.82
+      },
+      "news": {
+        "headline": "MP man loses Rs 31,725 cheque after depositing at Bank of Baroda kiosk; consumer commission upholds Rs 15 - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQcGNHZUZmN2JDdmF0bWJkazhRRU0zTEZiZXJVMU9tOWNBaDI1aUNoT2VyTU9JRWJzTVpNeUNiYUtIZ0ZkVnRHZ1ctWGgzQ2taWEhScHpmWmhnSnpyUmdoUXVNUUZRcGU1RTZKZ0tSeE5zMGJPbkp5WHl0T1haejFlenZ6YlpLZUxLUjNpdGwwV1FTRks4bmo4cElKZmxEb3RQcm04UnFpN3VTaGxyLVpRaHhQX21LaHVfYy1OZGVSdVBpM3hLQ3daR0F5dEZUQnA2Vl90NU9tZzJKMFJBWFBzRVlMaExEaHEwdk9wWmdKblpzXzR1RkV1ZDJ1eXFoaFJEMFFkb3JSM0UtMnZvZWRUOVJfdkxHenhZdklhU3NJem9yaWVrSW9BZjZqSDB0ZEtScnRabUZhZmV6dUFNY0swUGRZSFlVOGdPd0oxYVdnUWZkNk1JaWZuQlJNbmhyclM2LXFHVUppUW5MWDFUQ1hHTERSd1ZlQWREMzdoTENfZjNnSEdWSms1TTdJbklfdDJJTG9CeDFVWVFUN1g0ZEFpbdIBpgNBVV95cUxNSHFUNk85a2N2MzJUZVpCX0tuSnhqaXA4cmtWQkFJR2diNnFDelpFbVlKRnpNclVSQ1BRcElnTXk3R0ZSanZMQmthREdZMUs1bWZTVHlVSU1CWXJOMjhJaFZacFh5SW9iZFd4V0NuZjNUSDIwZTBZeHpJTURqTDY2dkExQ2tmLTRNZXpQT29LdkhDbEhHNUR0VmRpVVQ4ZUNiM3lWYk80ZVR5ZUp6T2VOZm44YlB6djYyMDA3U0dPZVRaaDZiMXN2eWdKWGt3YlZSbnFDZjY3dUdfQ0M4aW5KQmJ6NUg2QTBhTnAwREVfTkgwNWNOMGQ1enFMeFUwaVp3enhLYnluVU1mNGd6aFpsMGQwdWw2dEUtN0R1bXRLWUhZOVdZRGVKQ19rOTZTYmpRWF9JWnRfRU1oM1VOZ0NBLWtMM1VxTm9EcTcxWjh6WkMzcE5iY1lIRElTZFlseWR1blRRaTRYbkNmYWEtdEVlMzRlM01FZDJFclZZN3IzRHp0ZXF6OVNVaUM3aXg3ZWJyb2JBb09JaDNNdkN3WHpKdWZYM01XUQ?oc=5",
+        "source": "The Times of India",
+        "published": "Thu, 03 Dec 2026 08:53:00 GMT"
+      }
+    },
+    {
+      "symbol": "BEL",
+      "yf_symbol": "BEL.NS",
+      "name": "Bharat Electronics Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 424.20001220703125,
+      "close": 419.29998779296875,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 397.8734173667355
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 412.9280000305176
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 27.65595940982884,
+          "plus_di": 31.73841823553509,
+          "minus_di": 14.243726249584862,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 47.18785,
+        "market_cap": 3066452246528,
+        "week52_high": 473.45,
+        "week52_low": 354.55
+      },
+      "news": {
+        "headline": "Bharat Electronics: Defence Electronics Growth Extends into New Technology Areas - Moneylife",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1pIanRZX1dFa0U2d0Y1UWh4ZVVfOWJZdnJtQmc5ZTQwS2VhbjF2OFpGUm5odTBSQVRLYndraTlrTGZVdFBFTGxBa1MzNlRab0cxd1A0UENFd05UWEtweTg1VEVFS1UyN3hIdUdKSkhIaTlMYXA2TzBKVDlTTWNZLUQ4eU5xMDNITmdIYTVXQ3lpcU0xZmQ5SUpDMXRrSnhfRkU1NHBNeUpKVmVkc2ltM2NwMUxjTkFzV0cwNE5zWFA?oc=5",
+        "source": "Moneylife",
+        "published": "Fri, 04 Dec 2026 05:56:04 GMT"
+      }
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "yf_symbol": "BHARTIARTL.NS",
+      "name": "Bharti Airtel Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 2053.699951171875,
+      "close": 2055.39990234375,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2020.1790291719915
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1899.5904986572266
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 37.253571753101916,
+          "plus_di": 23.08374872162693,
+          "minus_di": 21.717293731469326,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 40.385143,
+        "market_cap": 12823313776640,
+        "week52_high": 2172.9,
+        "week52_low": 1726.3
+      },
+      "news": {
+        "headline": "Bharti Airtel Limited (BHARTIARTL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qLTh0RWhrcTJKWmcyVHJMQUMxNVp3MHNNTzJab1VpUl9wQ0dsVUp0azBGZ0tSYjBwZ0Y3bWFtRmV2QUZtVFlaSnREdVh1aVE4MHdiM0o5M3FfMG5RTGc?oc=5",
+        "source": "Yahoo Finance Singapore",
+        "published": "Thu, 03 Dec 2026 16:44:55 GMT"
+      }
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "yf_symbol": "BOSCHLTD.NS",
+      "name": "Bosch Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 53710.0,
+      "close": 53790.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 49987.90248634876
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 41423.85
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 30.76476335211046,
+          "plus_di": 34.7501429604136,
+          "minus_di": 10.669542947702109,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 57.53841,
+        "market_cap": 1586300321792,
+        "week52_high": 54390.0,
+        "week52_low": 28610.0
+      },
+      "news": {
+        "headline": "Bosch Share Price - Live NSE: BOSCHLTD Stock Price & Chart - Upstox",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tRzk0Xzd2djRVWVI5WmF1MS0yRHk2T3h4S2lLLUU3ZkE1bmpoaS1TX0o3OFR0SUZPQW1HLWFQV3IzLW1QSjlhZER0cW5LU3JPaVZPdUNiODdGSi1QSzJYeGhR?oc=5",
+        "source": "Upstox",
+        "published": "Wed, 02 Dec 2026 21:04:38 GMT"
+      }
+    },
+    {
+      "symbol": "BPCL",
+      "yf_symbol": "BPCL.NS",
+      "name": "Bharat Petroleum Corporation Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 293.0,
+      "close": 292.3500061035156,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 315.15691506132447
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 310.310750579834
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 18.112270425301812,
+          "plus_di": 17.88243150668807,
+          "minus_di": 26.459263763736804,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 7.925014,
+        "market_cap": 1270097510400,
+        "week52_high": 391.65,
+        "week52_low": 266.6
+      },
+      "news": {
+        "headline": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco, source says - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGJCenhxcDhKVnFQY3N3dGt3RDVOdEgxTUNIa29welBVOXlsMmNrdDd3OWNQbWRXdExVM0RDRG8zV05iMnhydlVYU3RuRXFxVFJRaUFoaEZhREtGOGVVVEplbVBxeXFGZEx0UWhEWGtqV3lYQ25pUjdNWlg0ZlpoNllYNGk4bEt1WTI0bEVwM19ULXF6UnYycnZRczdKdUdhUUpWR2ZKMngwSy1OVTVYOExZX0FvZGFkNjVhdU1pVV9xQmUzaGVlSg?oc=5",
+        "source": "Reuters",
+        "published": "Tue, 01 Dec 2026 12:13:12 GMT"
+      }
+    },
+    {
+      "symbol": "BRITANNIA",
+      "yf_symbol": "BRITANNIA.NS",
+      "name": "Britannia Industries Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4838.0,
+      "close": 4895.7001953125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 4696.231755657996
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 5319.9114990234375
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 21.795754855740316,
+          "plus_di": 23.826287952406908,
+          "minus_di": 20.74293891518723,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 44.48179,
+        "market_cap": 1179532001280,
+        "week52_high": 6271.0,
+        "week52_low": 4499.9
+      },
+      "news": {
+        "headline": "Britannia Industries CMO Puneet Das resigns within 10 months of joining - BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRS1YbzRfajdtWElSa0Q1US1iVDBJX0ZIV2NKWUlOVENGdldnU3V2TjhFaHRCeWVPRFJiR01UYmp1bzc4YlBXbFVaQjZzSXVEZFhBTGE2UEt0V21DdUpSc2lNQ2g4anZ5Z0pZczdWSFRLSndobkVjRFAwUEpLSW5CMUhvUUFFNnBZWndIUlJRTnFLakhndnJHTDVqaVpsaTUxYVB6cS1fQm95a1ZHVVVZT2JkNFF2bFl5QW9KV0ktWC1rNzVFUlRwb3NPYW91dm5DcExvN9IB2wFBVV95cUxONU9ha3BCZ29mZktCMTZWakFpLThLVzBGSjNCaV9EV2o0bmNKekpYX1pnT0lDWUVmNXBkSTFodXVKaDFJV0lqV1lHal9Lb2lOZG4yVXBDV3M0QzM0c0JOd3dCQWxhWUdiVlZuUUNWYmNHMzJ3RDJtSThvUE1xT05RR1lTVnV2MkRmSF9mdkFzSWZYYWhMc3l4STBLa19URk9fMHJjWnhQYnE4cDllRmhyRzRmR2FYMzlFWnQ3UmJmRU5xdVVHdklCTE9WUWJqQ19vTi1uYmtmekx0bGs?oc=5",
+        "source": "BusinessLine",
+        "published": "Fri, 27 Nov 2026 11:24:33 GMT"
+      }
+    },
+    {
+      "symbol": "BSE",
+      "yf_symbol": "BSE.NS",
+      "name": "BSE Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4050.699951171875,
+      "close": 4114.60009765625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3713.6433604176764
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3489.664006347656
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 43.364111851776606,
+          "plus_di": 30.45868054606112,
+          "minus_di": 9.426738617650068,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 53.544945,
+        "market_cap": 1671627276288,
+        "week52_high": 4446.8,
+        "week52_low": 2377.4
+      },
+      "news": {
+        "headline": "BSE Share Price - Live NSE: BSE Stock Price & Chart - Upstox",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pTnN6TVlhQ29TZ05VSFcxRWpEeUY5TWpBNUhXTm1OYldOWGZqOUNlOWdpSDhJMFdISmdPQjcyV1FIalhzdHRYSzhMZGpVZDlGb3RjSVJPRDg3Tnhadm5r?oc=5",
+        "source": "Upstox",
+        "published": "Thu, 03 Dec 2026 07:30:15 GMT"
+      }
+    },
+    {
+      "symbol": "CANBK",
+      "yf_symbol": "CANBK.NS",
+      "name": "Canara Bank",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 128.3800048828125,
+      "close": 129.1699981689453,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 126.0832035196021
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 130.9792500305176
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 32.991178905389376,
+          "plus_di": 21.466373167910564,
+          "minus_di": 18.866103398265945,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 5.861225,
+        "market_cap": 1172291059712,
+        "week52_high": 162.89,
+        "week52_low": 114.63
+      },
+      "news": {
+        "headline": "Belagavi: Tilakwadi police book Canara Bank officials over alleged transfer of \u20b91.3 crore from customer\u2019s - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNY2NnQ2xBdFhyVk9uWmdxQWNGMXJzVGVBNkM4dWlqUGJSM1NCOGlDQ3pNY2w5MjU2dFRLV2Zjd05SQ3I4WV93dGJHYVltZVg3bkJkNko4OEJLdHBlU1d5RFREcHV6a3hFSFNJeDdnTEJBUURlN09sVUp1UEdvUjNoSXM5blV4RVhkMHhjWkRfWEo5SG1ILXpBTFRuT1RoellsZ3J1bFZKVjdoajFFUFlvbG5jaWRCYnhJVWFXbXp6b042WmdsdFQwb2dObFdqU0lwUkhmM1NjbkpNVWRueUtwVUpsd1NjZDdnaHUxTzNNVlFZbDZEWXZiSnFtaTNkU0VCaWd1cGlQYjZvRk9pRVZ5QnhtVjZiNGg4anhkZlBxY193aDRvNDRtcEtJVHZuQlVJZDZOcWdB0gG7AkFVX3lxTE04eEg0cnhjMEtZdEprOEtyeXpNZVl5U3BHUzlJSmpkMkNHRzE5aGRtX1JnZ1l0eE1ra0Y5OUxjRk0wS2ZRcW5zc1BJbkRSSDBMQThVM3VHTXI0cllDY0Iyd2c1dlctQWRCZ282MEw1cTFBcFd5ZFhnUm9JOEs4eVVvV1E5QWdwODE0U2VUYXJwelBOM09IQ25UcW5kYmRkVEhQVS1xQUJ2Tk5LT1VYMHlpSk5Ib2xSbmlXb25KbkxUeEwtbnZnQlpneXZCdmVKd3dUR2ZCVS1PREp1VTRLcXZ6WWxBbVY3UE9ZNzBvSlZuX1JnOG1zX1FZVm9TNWlNbFdRYncwLXE4YXBncy1GU1p2UXBhbHJJUUlKaFR6Wk8xTDhoWmlyZUhVVWpIYkdZeEJhQnRTS0FWdGNJWQ?oc=5",
+        "source": "The Times of India",
+        "published": "Wed, 25 Nov 2026 16:31:00 GMT"
+      }
+    },
+    {
+      "symbol": "CGPOWER",
+      "yf_symbol": "CGPOWER.NS",
+      "name": "CG Power and Industrial Solutions Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 820.0,
+      "close": 811.9000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 862.3138652278388
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 834.4309991455078
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 21.444665241289567,
+          "plus_di": 19.81985518186002,
+          "minus_di": 23.298929137857204,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 91.913925,
+        "market_cap": 1278668570624,
+        "week52_high": 980.9,
+        "week52_low": 525.5
+      },
+      "news": {
+        "headline": "CG Power Q1FY27 profit surges 27% to \u20b9364 crore; auditor resigns - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjMtZWlYcXpxemtfZjA3cFFmamRmMHZ2MUVmcnIxZmF5b0RyMmxxU0dmMllpdlFuV05WRlV2eFFLMk10c04zZHV0cjVKdlh3Q2VIQ0MxSk1GcGxEY1RYbGhIdjVzWXktWmNTQWZaNjhHZExuTXVjWUprYm9WbF95NW1hY0VSdVRtSWYtbUlITTlKQ0pJWmN3Q0JsNWlDUHNXVmhUUEw1YUVhUTY4VUFmNUoweTdSLXdDSmdrWl95UlZjQQ?oc=5",
+        "source": "scanx.trade",
+        "published": "Wed, 02 Dec 2026 21:30:13 GMT"
+      }
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "yf_symbol": "CHOLAFIN.NS",
+      "name": "Cholamandalam Investment and Finance Company Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1769.0,
+      "close": 1744.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1718.692820667255
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1680.9800024414062
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 31.833442836412548,
+          "plus_di": 18.579029885717638,
+          "minus_di": 22.845514936247977,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 23.963766,
+        "market_cap": 1497652920320,
+        "week52_high": 1952.5,
+        "week52_low": 1299.4
+      },
+      "news": {
+        "headline": "RBI Monetary Policy December 2026: Banking, NBFC, Realty and Auto Stocks in Focus Ahead of Repo Rate Decision - Equitypandit",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUC1ZdE9xdUZNWnNwMTYtVWZqX0xjLXVaT3VsMzhNdm1lbVJwT3RTS0dWRXlWQ0FnSVZWS0o0UG1sanVLTUlPOUd5dW5SYnE1Y2NUR3g0SGZmWUM0dDQ1VGVDMlhXZE1PRU13OXpwNk5laHUtel96ZWRmanBvZWtSaDY4QW5TRURYY0dRanFfNVNGWGFwYzNXeFlhSFY1QQ?oc=5",
+        "source": "Equitypandit",
+        "published": "Fri, 04 Dec 2026 03:41:42 GMT"
+      }
+    },
+    {
+      "symbol": "CIPLA",
+      "yf_symbol": "CIPLA.NS",
+      "name": "Cipla Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1470.0,
+      "close": 1462.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1372.8371304650004
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1370.6430010986328
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 31.338577902978486,
+          "plus_di": 22.200005435377278,
+          "minus_di": 9.11747566206682,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 39.9481,
+        "market_cap": 1181536354304,
+        "week52_high": 1539.7,
+        "week52_low": 1165.7
+      },
+      "news": {
+        "headline": "Zydus at 26.3x earnings, Cipla at 37.4x. Can a Rs 2,090 cr Swiss deal narrow the gap? - The Financial Express",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWxzVTNOMHV0MkIyRFVfSjZ5MWduQnV1LWxSbFdSdU1IYXFnT2I3WVhVQTkzT0dSaG5DT2g2bjVCWTRSMzFaSktrREhDaF9kdkpsbFppSmtSUmJMeU52Tk5RZDV1LUgtLVJ1MkVxR2c0cjFXRHpQbUR2NXFndjRsX3AxYy12VkZ2WVpuV0lxWERwbXJtX0lMZmtINFNoNUxTYnB1NzNIamFxclF4R0ViUHh1ekdaYjc3QUlxdFduNE93SHg1dXA5MmJoOUdfbHVEcDBYYlQtYm13NDhobkHSAeQBQVVfeXFMUENIWDNjMGhYeENGczNZM2JvcVFqaFZRN0dRQ0JOQmw1Si1PV2FmdExUT281ek9ibDlUbjRuZFNQR3JlSFpSTUpPbEhpVFdYam1ZZ2N4cHcyMy1GWDRXZEJ3eERrQVJDU0l0UVJCeE02N0RVSFZXbUVWUHgwZ0dmNU85ekpMSGFnazBSZHJNV19QV29EcTFBQ1A2dDF6YTV0YzZmS1VrYVpFd2MzcE1aanNCbGt1T1lvOEpWSFBfMEJaajZOZXhsR0gwVXcwUVBIUnpZS3RoZFRUMW11cnNuaUZ1a3p5?oc=5",
+        "source": "The Financial Express",
+        "published": "Wed, 02 Dec 2026 23:45:00 GMT"
+      }
+    },
+    {
+      "symbol": "COALINDIA",
+      "yf_symbol": "COALINDIA.NS",
+      "name": "Coal India Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 390.5,
+      "close": 388.3999938964844,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 407.3324766263371
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 429.4839994812012
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 25.170152176838215,
+          "plus_di": 15.899949604882888,
+          "minus_di": 22.58824938108853,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 7.173993,
+        "market_cap": 2393603571712,
+        "week52_high": 491.25,
+        "week52_low": 373.35
+      },
+      "news": {
+        "headline": "Coal India\u2019s power-sector supplies surge 12% in November amid elevated festive demand - The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQTZCc0RZUGpCVWJzY0tIZVJqNEt3Qmx3N0s4OUh3ZVdUcVVZTVhhVFRRbDd4Yjlia19jOWhGUVN0ZHoxdDRFNVo5MmJpdEZaYnNmb3I2c0l0bnNia3Jqb0lLa0paQjVYTFBfNFIxSVI0WTlscWxUeDh0LWpOb1RuN05pcmw3MTNaNE9VX296TzRidHFUZHZHamp2dlJ6VTFmbVdHZDhIQ2xIWl9IN1RvR1Bmdll1RnNZTnlRUW12Q3Nacy1vTjNZLWJFR01RWkNqVzgzRkZDYi1jZWc3SHfSAeQBQVVfeXFMT2dvSVB3RExBVGlMQnZwOTFHX25RYzhUT0c0Zi13c091TVhndmZuWnF2dFNGN3psWl9PY21mcnF1Z3B5NlRBdlBNMy1GdENzdlZRbkQydVN0NWF0MXlfemo0a3VvY3dnNkYtR3J3OFRkVlUtZGpQTDMzV2l5UVM1dEo3SDRGMkVYQnc3SGhnYUNIRUpoNlVtbFE0dFRhclQtVVhfSmdYN3pGOFBFMDl4ejB3UFZGaTcxQmxGUEtHYzhrYnl6WkFXZGg4ZVZSVmFGU3RRaXJTNzNuWUI5MWY2LWdSNGxC?oc=5",
+        "source": "The Hindu",
+        "published": "Tue, 01 Dec 2026 16:03:20 GMT"
+      }
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "yf_symbol": "CUMMINSIND.NS",
+      "name": "Cummins India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4315.2998046875,
+      "close": 4325.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 4515.99550045705
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 5034.338994140625
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 17.332093947849856,
+          "plus_di": 28.40969752485089,
+          "minus_di": 22.94276447977479,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 52.583546,
+        "market_cap": 1199472115712,
+        "week52_high": 6100.0,
+        "week52_low": 3883.1
+      },
+      "news": {
+        "headline": "Thermax vs Cummins India: Jefferies sees 50% upside potential in one stock- Here\u2019s why - The Financial Express",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNnkxS0RtT3hXeGlsTkNHS194X1lkSkF5eU81b1UwVEU3S0dnSGRpbU9LWElXalJnMEtRNGY3S3cxNWhpbWpOcFpGMGhucGotdERoSGhmSE5Ma1JMMEJ6SHkyUGJXQjFxXzFCT3JqUkVTSGgtS0s1YlVBVmtYOGE4MktLYklCWnUtblVRZ0ZTV1lYNnRETThIaWpSRnVidGEwYXhSLXRQZHNwOUNMd05ObVNHR2RxZmhaaTl2THlfOVJNYXhrVGZVQXhzZ9IB0gFBVV95cUxNM0l2dHJMSVFiUkJFRDJwT2pXS1U3WnktMmdWbFZvOXdFYW14TnNvdnVyVm0xalg1WFp4eUxwNlEzNXlfcU5QN3BoTHRySVU0NjZxZXY2cmlsdGhBOC0wU1lIbHBWLTJ2bktfWURzV21QZWdaUDhiRTNVYnNkY1djSDJJUUNTbjJURnRxZmZhaDMydXFuMThxWWlDenUzbENnc1V4T0xhbGVweWJHTXJ1RVowMmx1TWowRnc2LXhGUmZBTEpLVlM5eGdkUmt3RXBYdnc?oc=5",
+        "source": "The Financial Express",
+        "published": "Wed, 02 Dec 2026 12:09:15 GMT"
+      }
+    },
+    {
+      "symbol": "DIVISLAB",
+      "yf_symbol": "DIVISLAB.NS",
+      "name": "Divi's Laboratories Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 12675.0,
+      "close": 12804.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 11795.124108334747
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 7902.96
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 52.80282030925237,
+          "plus_di": 48.29455169351458,
+          "minus_di": 7.426277714415588,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 99.27952,
+        "market_cap": 3401979789312,
+        "week52_high": 12926.0,
+        "week52_low": 5647.5
+      },
+      "news": {
+        "headline": "Divi's Labs trades higher for fifth straight day; surges 12% in one week - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkozMmlkdlhUV2E2WG5QU3p1anNlOGxUZnFneFBlX2RDODNmczdsRDBfd1dobkFaRzA2Mmhod01YLUpzRW1Gd3pnU0NqMS1TazV3OUZpZmhXSDRWTDJBS3BHaTk4UjNnU0FKTC1MTDhFZkN3NTI0emdYODBVQXFReUtpMU9idTFuRHBkdFJFWWdUU2c1WDBTMURlYzlpQmlhNFhxWWptVDdaaGxVZVhFaGFKMEZ2d3FFcVVzWGpXQ0NiekphWHhiaHZhOXNGTmt1dXdz0gHYAUFVX3lxTE1QUTBxSjJZSVBnQ1FhQlNrZkswV2ZUaDNvR1NUSXF2b29MeGlES1k5ck5Zb1JybXRyV3ZUcTRFSWxFZ1JYX2w4VjdWcWhfX181THlqS3hlSVY2eGNJZGR2NElfTC1uRDBTamZRbkRqX0pXNEM3bDVrcS0tSklVdHdpc2dWY3pudFF5QjBFTldHUllnZDBBeS1tTEhTSzZJY1U3NHhmSjUzUEg2NmRUSXVwUXRPRTZtcUYzaHJoUDVTc0dVY1N6VGFrZUh0aXd0eGx5MjVSd2g5Sg?oc=5",
+        "source": "Business Standard",
+        "published": "Fri, 04 Dec 2026 06:25:21 GMT"
+      }
+    },
+    {
+      "symbol": "DLF",
+      "yf_symbol": "DLF.NS",
+      "name": "DLF Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 800.0,
+      "close": 784.4500122070312,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 754.9116140487083
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 640.2897486877441
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 43.050445392016954,
+          "plus_di": 22.58170137010158,
+          "minus_di": 16.376912496916635,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 42.249733,
+        "market_cap": 1943119593472,
+        "week52_high": 816.0,
+        "week52_low": 489.4
+      },
+      "news": {
+        "headline": "DLF Ltd (DLF.NS) | Stock Price & Latest News - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZGdWN21IWGVnZ2R5SlUybWtIZDFpTFVnTlNhNXE0eF9yWWhncmpCbGkyRWlGSVVZN2dUQlh0Y1pRWG10U1hBb3BYRHVtWWRxcWhpMWZ0ZEJhOFJQenc?oc=5",
+        "source": "Reuters",
+        "published": "Tue, 04 Aug 2026 07:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "DMART",
+      "yf_symbol": "DMART.NS",
+      "name": "Avenue Supermarts Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 3561.10009765625,
+      "close": 3535.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3358.4799988407153
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 3922.613000488281
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 21.107556624237944,
+          "plus_di": 22.771046625203724,
+          "minus_di": 17.94197248837412,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 73.90004,
+        "market_cap": 2305281490944,
+        "week52_high": 4644.0,
+        "week52_low": 3102.3
+      },
+      "news": {
+        "headline": "Avenue Supermarts board approves NCD issuance up to \u20b91,000 crore - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmpUZEdHVVNtVk9haHRFbDY4ZzF2eWgxRTZNR0puc3Qya2lQR2lIOXVxMklGRUY2cUY3Zm02X2xaRDB1NDh0eXcxM3RUc1psUVVFVkNtdTc4eWxnSnM5Q1A4d0dpbjktZ3dmblV6RnB6MHdZUWI2Qjh1alpzcTJCNnJIb2JfWWg3MUgwOW5UbnUxallGLVc3THZEQ1JrMTlZbkhJMEVuMzNZR2tGdERfSlBPZVk?oc=5",
+        "source": "scanx.trade",
+        "published": "Sat, 21 Nov 2026 01:56:56 GMT"
+      }
+    },
+    {
+      "symbol": "DRREDDY",
+      "yf_symbol": "DRREDDY.NS",
+      "name": "Dr. Reddy's Laboratories Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1405.199951171875,
+      "close": 1380.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1321.2105342656043
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1264.6865026855469
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 39.788664804994056,
+          "plus_di": 22.766470941284656,
+          "minus_di": 14.079034667952195,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 39.942112,
+        "market_cap": 1150466260992,
+        "week52_high": 1414.9,
+        "week52_low": 1101.0
+      },
+      "news": {
+        "headline": "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03S3NFMG8zNnRMb1VRMlUzLVRLQXJvN2NWLTNiaGdfV1dpRDhFVmQ4THlNdGNiZkZPTFEzQWtDbENQNU03bnlrUlRjLVFXWk1VWC15aXRXMlZ0cU05d1dvdk9kMW4?oc=5",
+        "source": "scanx.trade",
+        "published": "Wed, 02 Dec 2026 06:26:22 GMT"
+      }
+    },
+    {
+      "symbol": "EICHERMOT",
+      "yf_symbol": "EICHERMOT.NS",
+      "name": "Eicher Motors Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 8160.0,
+      "close": 8095.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 7621.911780779496
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 7459.365
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 41.2435029219384,
+          "plus_di": 29.02244229540727,
+          "minus_di": 13.296431409178586,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 37.23385,
+        "market_cap": 2222874689536,
+        "week52_high": 8360.0,
+        "week52_low": 6442.0
+      },
+      "news": {
+        "headline": "Golden Cross Confirmed: Do Eicher Motors Ltd's Other Technical Indicators Agree? - MarketsMojo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVnZvRlVrTk1MaXdLb21pbHRacVdsTEJNYlN2UTl2VkZmN24tdnRvVFhkdk9JUGtHNFpkNk5hdXlBNkVna1hpdDlBckVWQktLXzY0Ylhqb1o5UFhNV0xraVdZbUduenZ2a2hYLVozZlR0QnVlUzU3RE9SYU4tbE45S1hrQU84bFBQQ3pTS3BEZzhQUWU5a091S3JuU011Vy15Ym9RdjRKSm1XcFVQN2lOWUxPcC1oaVhvN2p1X0lscndQMlpmWDZIV0pEa0Q?oc=5",
+        "source": "MarketsMojo",
+        "published": "Thu, 03 Dec 2026 14:28:29 GMT"
+      }
+    },
+    {
+      "symbol": "ENRIN",
+      "yf_symbol": "ENRIN.NS",
+      "name": "Siemens Energy India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 3418.0,
+      "close": 3332.89990234375,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3006.0200168219767
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3177.2869982910156
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 22.514080652852112,
+          "plus_di": 35.04143195849562,
+          "minus_di": 16.56476678083767,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 64.75626,
+        "market_cap": 1187412705280,
+        "week52_high": 3968.0,
+        "week52_low": 2115.0
+      },
+      "news": {
+        "headline": "Siemens Energy India - Positive breakout as these 4 stocks close above their 200-DMA - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0JvSFg0dVhCMzliSWtxLUo4c3Mwb19vSUxhT2d2MmJRTEJvZXlEYU5DVzN4TWRWNmk5QzJtR0FFVHVoR3FHLVY5bmF5R2Mtb2Q2NTluLXhCQVZnc3Jsc1V0YTRIMllJakFGamRxNDdBLU5TWUFfYzZKSGVWRG5vQjlDaG9sN1VYZC1wSXNhWVpDaXhrcTdyODNRWkZtYms3d2JuYllyb25jV0ExLU5qSzFJLTR5N3c1M2MxbDFXcTN2LTJfcFdjX1lnMEVPR0VMWjEwSlhMQ2FuYXJKZEtjYnZMUDNDWGdoOGc?oc=5",
+        "source": "The Economic Times",
+        "published": "Tue, 01 Dec 2026 03:46:44 GMT"
+      }
+    },
+    {
+      "symbol": "ETERNAL",
+      "yf_symbol": "ETERNAL.NS",
+      "name": "Eternal Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 375.0,
+      "close": 372.3500061035156,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 345.0807418135628
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 290.09460083007815
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 30.528320275210664,
+          "plus_di": 25.927074691763327,
+          "minus_di": 12.793268433590695,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 702.7359,
+        "market_cap": 3431297974272,
+        "week52_high": 382.0,
+        "week52_low": 212.6
+      },
+      "news": {
+        "headline": "Eternal shares in focus as Deepinder Goyal opens AI platform Ether to external enterprises - CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNG44NXl0bGg4d0RZaVZsQ2xCbGtxTW0yUWhuMnprV01sLVNBUWxaTWVta05oTnhlSlRDUnNTRmtiNGRkRVdaY1BiN1V6UmtqTTZzZkJfNGdtQWxDSkpyLTFqaWx1VGlaV3NqWUhLM3pjbnI4RzQ2aTZPZ0RZZ3Z0aWpJMGRwMFBwUXdWS0RiejNVV2dkTXQ4cm54dl92NjVLSmh3Q1g1d2xEcjdTa2lGbkVQb0p2QTNtdktZNElRZUc0bnNJM3Q40gHMAUFVX3lxTE5hckwtTzdYOGFockJ1UVhYQlJLUUxuMzdQeVJkbDR3YTE2YnBUX0FUWmYzY25pd0s5VXlhRFl1ajdaOElTaHdCYUYzQTJHMHlOaUd6aFZhYkdkdTRvV05tcm11cWgzS1AteUNycjBrY2lPaF90VnF3NUVVNFdFdHljZU1qT2VoZ1JMYy0yZnRiUUVqenJ5U25JODNiQlItemxsWDNIdUFxT1NmVW1VMFVjenZaX0ZTRHI3Sl80RHJaMFVNQkZDTHl0SmwtaA?oc=5",
+        "source": "CNBC TV18",
+        "published": "Thu, 03 Dec 2026 02:21:53 GMT"
+      }
+    },
+    {
+      "symbol": "GAIL",
+      "yf_symbol": "GAIL.NS",
+      "name": "GAIL (India) Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 189.66000366210938,
+      "close": 190.08999633789062,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 179.70398274941155
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 168.66875007629395
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 29.55181719332535,
+          "plus_di": 21.07150839495969,
+          "minus_di": 13.041539219674243,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 9.880519,
+        "market_cap": 1250580103168,
+        "week52_high": 192.3,
+        "week52_low": 134.36
+      },
+      "news": {
+        "headline": "Jajoria & Umakant Lal appointed IEM of GAIL (India) - Whispers in the Corridors",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmJWR3h4ZkN4ZTYyb295c0FiOFJHUjM3Zm1VV0JCQVU2b25pWGlVbU1uazhoV3dxTms4WlVCbzV0VFR4a0k3bE5HblY5NGcxbzNpOUo4d2k5Snl0UUJEZmdseWozZ1hLenR3MC1URU9nbVdLU1pMaWdNZnVxc0J1UnltcXhnNnk3cHRFNUdYTHg?oc=5",
+        "source": "Whispers in the Corridors",
+        "published": "Thu, 03 Dec 2026 04:17:42 GMT"
+      }
+    },
+    {
+      "symbol": "GODREJCP",
+      "yf_symbol": "GODREJCP.NS",
+      "name": "Godrej Consumer Products Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 924.5,
+      "close": 939.2000122070312,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 866.1732164757364
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 998.4592526245117
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 25.9836305496156,
+          "plus_di": 27.30663511656644,
+          "minus_di": 16.170697802483755,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 48.59286,
+        "market_cap": 961338081280,
+        "week52_high": 1273.9,
+        "week52_low": 777.2
+      },
+      "news": {
+        "headline": "Godrej Industries sells 0.50% stake in Godrej Consumer Products for \u20b9450 crore - CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdTNFQWx0TVBXUFZsbGF5NmQwZHRUR1gzRlJuTjU3cF9tU0c3SjBlRHU3MUZsa095MllhZm5MMFc0cG9scXBoV2ZXeGNYcnI0dHdrY2ctamhSZU1xdkpJVFZZZk5icm50dmkwblhLaHI5akJ2a1RWZWxJN01zMW1SNEo0b0I5MnlRZURwRWlPZlgxN3A0cE9LVmJ1VEtSbGp3ckdkNE9UX0J0bmgyYlB0SmJXdndTVjFiYUJlWHlfeWptMk1UbE41cE9WbHV0WERxMHB6NUU0bkVmV01VdHNpX3IxYWQzNlp6SzFJ0gHwAUFVX3lxTFBXTFZiZWZGeDRCbFE2aFdIZERPN2t1UnAzZEtQMFY2UURRZkQwbXdHU201bjU3WGp5VUp4MVNvb3Z0VS1SZWJOUHVmRVI2TEtwZWhheFB0UkU0TDlqRU1MckQ2b3FCbUt4b254OVhXREpqdHM4Q2JUR215Z0hnRUlEdmY0RjJETEl5cmlOUmxkOFEwREltV3oyS0hoeGwzX0xsV3ZTSl9zSndNQlQyZFlJNS1aejFnMk56cFNxcG93b2t2X2RRbWtyMzJ1R3pUbkNNM3VJaFczTU85LVRGVFh5ZjczemRLMTExVmc0cEN3MA?oc=5",
+        "source": "CNBC TV18",
+        "published": "Thu, 24 Sep 2026 07:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "GRASIM",
+      "yf_symbol": "GRASIM.NS",
+      "name": "Grasim Industries Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 3049.5,
+      "close": 3021.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2996.3908467993874
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3018.154501953125
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 22.52285339129669,
+          "plus_di": 18.64840220569502,
+          "minus_di": 21.38152946726212,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 42.854107,
+        "market_cap": 2050129526784,
+        "week52_high": 3411.1,
+        "week52_low": 2502.5
+      },
+      "news": {
+        "headline": "Top Gainers & Losers Today, December 3, 2026 at 3:30 PM IST - HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MMjdzY0JzY2VDalRseUhvQ1RwMFU2NlFjalg1TUp4RWhTYWkzWGo4N29EQ2M1NUpTRTlKR3dCYlc2a0tORTVrWm5fZHpoZnBXOEdnX0NNY05aXzE3NEhNajdqaHB3eUxia083UExUYzBBRTJNTXRhdjhR?oc=5",
+        "source": "HDFC Sky",
+        "published": "Thu, 03 Dec 2026 10:29:37 GMT"
+      }
+    },
+    {
+      "symbol": "HAL",
+      "yf_symbol": "HAL.NS",
+      "name": "Hindustan Aeronautics Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 5470.0,
+      "close": 5464.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 5082.711044457395
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 4523.244000244141
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 23.265703228353644,
+          "plus_di": 36.82348326719782,
+          "minus_di": 13.297604951861944,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 38.079655,
+        "market_cap": 3657530343424,
+        "week52_high": 5507.0,
+        "week52_low": 3479.1
+      },
+      "news": {
+        "headline": "Hindustan Aeronautics Ltd Surges 3.01% to Day's High of Rs 5427.4 \u2014 Outperforms Sector by 1.57 Percentage Points - MarketsMojo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVZhQWZBSDBxdlo0LWVBb3AtdFRwcEVqMFhtd2lPWHF0UlJQRE9vWUFDRkZTaVlMN29UUy1vZlRuUS1XMzZjb3lxOUtibl9UUl9KU2p4T0hxLXJJSV9xaURzZG9Jblo4UWhmb3ZQdzhiTXpVb1FidUN4b19MOGZxaFpBNW51TDh6VVc2NEQ1b2xkMG9jOWswam9XS3VVSU5qLW1KRDJNbEpDZDFTRVQ4bC1FaTIxcU9lRURPcl9KZFpFODhyYmo0eUlkZw?oc=5",
+        "source": "MarketsMojo",
+        "published": "Tue, 01 Dec 2026 07:33:57 GMT"
+      }
+    },
+    {
+      "symbol": "HCLTECH",
+      "yf_symbol": "HCLTECH.NS",
+      "name": "HCL Technologies Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1392.300048828125,
+      "close": 1420.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1326.7342349560104
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1294.290997314453
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 18.682409188835834,
+          "plus_di": 24.026098650864242,
+          "minus_di": 18.861564035319415,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 21.269651,
+        "market_cap": 3845032247296,
+        "week52_high": 1780.1,
+        "week52_low": 1030.0
+      },
+      "news": {
+        "headline": "Top Gainers & Losers Today, December 4, 2026 at 12: 00 PM IST - HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHTlFyUHVDQ2IxRGhVTW4yQm9GSWdENmttSms2WUZhU0d6NWJXMC1ZbHROdEktWWhGcDktUHdkM0owbUYza19UY0lTRWJwVzZfaklndER5SUVaZGQzNUc5dk1aM0JON0pBa2o4ZGQ2aWdEaUpIMmhR?oc=5",
+        "source": "HDFC Sky",
+        "published": "Fri, 04 Dec 2026 06:33:53 GMT"
+      }
+    },
+    {
+      "symbol": "HDFCAMC",
+      "yf_symbol": "HDFCAMC.NS",
+      "name": "HDFC Asset Management Company Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 2621.10009765625,
+      "close": 2610.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2516.3857483101497
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 2565.627998046875
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 27.774755033198,
+          "plus_di": 24.019623727517104,
+          "minus_di": 16.89736906403659,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 37.73975,
+        "market_cap": 1121687830528,
+        "week52_high": 2901.5,
+        "week52_low": 2205.6
+      },
+      "news": {
+        "headline": "Distribution expansion, new products to drive HDFC AMC's growth - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOTkxcUdBZjFyMmV1akhOWFlVMzVhelpRQTVHZi1RcmxNa0FDUlJTV3YtWHNSYTl2T3phZ0xjYnd4bHJjbUVXaUdpSmxjSE84S0RBeGJGek92SUZwUUhWcjJKZThiUXlSLVhoY09fSk5LdHU5dFNrcG9DWGFGY0gtdHE1TlJCQzdZNjh6MG5iUDlwaHp2YjBlSV9FRU1tb0JvdjIxbFpuUzNUVnBJaTU5cV83MHJWSFRnQ0hiUjE1MkdMZ3FSWVVmT3JXSVFLVEFKWXJGMVF2cjA2R3o2YlRTS1VERFJmV1HSAewBQVVfeXFMT25USldUOTdxR0w3MFk1YUlfQTN1TzBBT0ZLWWJ6X1BYNnlNb0xDVXllVFBMQlc4UE9KTU03ZS1JdTNnNmpfX21obVVheFRNWFVXcTJobWJKTVZCQ1plVy1mVnBHa2VUbHNGT0pkdUFhZDcwekluTU5fdmVQUmgtcHNwU2xjb1ZkLVRhd3ppS0FMWldIclFnS0NCWlpCRUdNcE4zclNFRVhELTU3MmVBWUxncEgxNXV0cVhjT0NDQVlaZld6ek1ycm1ueF93WXNBdGZYRXJkVWFzSEJ4MlZOLXNwY3pjQjkzeFpqMXo?oc=5",
+        "source": "Business Standard",
+        "published": "Fri, 11 Sep 2026 07:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "HDFCBANK",
+      "yf_symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 857.2000122070312,
+      "close": 867.0499877929688,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 806.8090726804824
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 775.9307501220703
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 50.703319007030885,
+          "plus_di": 33.478575695446004,
+          "minus_di": 12.209857144990158,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 18.885744,
+        "market_cap": 13394406014976,
+        "week52_high": 1008.0,
+        "week52_low": 669.2
+      },
+      "news": {
+        "headline": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Australia",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80THE4Tnh0UmxseTFGd0VrenBtcFp6VVNNWHE3aEUtd0x0dDluMUstTUI2MUx5Q1hiek9HWGs2QXhRRUZ0bS1xM1FGZVNMY19jZmZyX09LSjZ6SmM?oc=5",
+        "source": "Yahoo Finance Australia",
+        "published": "Thu, 03 Dec 2026 16:50:11 GMT"
+      }
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "yf_symbol": "HDFCLIFE.NS",
+      "name": "HDFC Life Insurance Company Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 574.4500122070312,
+      "close": 575.1500244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 552.6982472382089
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 583.7795001220703
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 29.070448293199952,
+          "plus_di": 23.52049793575053,
+          "minus_di": 19.392678760604582,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 61.93757,
+        "market_cap": 1249869561856,
+        "week52_high": 782.2,
+        "week52_low": 508.05
+      },
+      "news": {
+        "headline": "HDFC Life Insurance Company Ltd down 3.29% on Wednesday - Global Banking & Finance Review",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVktqcUk0OXh2aUdhZVp1SVowOVZ2eUcxcGRyTzVOaW0yLUtsSXN0dkZkblZ3alhOY2ZjblpQWkQ4TzRaT0RiVXc2Q2h1ZWdJamxKanVCN2hJaUFPbnZZQVRaTFpVekVNSUU5akd0Mm94UVZLcTV4UXk3YjZzU3k1ckRoaEtULTZBbzZSSWY1Vm1CUW1nRE9ZYkg1bGNfRUg2U2s0?oc=5",
+        "source": "Global Banking & Finance Review",
+        "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "HINDALCO",
+      "yf_symbol": "HINDALCO.NS",
+      "name": "Hindalco Industries Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 912.0,
+      "close": 901.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 883.6104458325993
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 977.8600024414062
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 19.61071875959255,
+          "plus_di": 19.012330859282656,
+          "minus_di": 24.824510122713757,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 10.548674,
+        "market_cap": 2003736068096,
+        "week52_high": 1176.0,
+        "week52_low": 803.1
+      },
+      "news": {
+        "headline": "Hindalco Industries Ltd is Rated Hold - MarketsMojo",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2FCMWZIdHJlem43UWR0c2h4eTRrSTVuT1Z2MmdIemdZSEVQT25vektaNWFodnlEbTMwWFJEdDNLOU9QWk95Y3ZXcU0zajJ0TXMtTlJNSW9jTzZrRnItQ3R4NjM0LTgyOU5hckdkeTNObllwbUFoTTNMeXI4c3VNc3luWDlmdUZXYzEwXzgtQkNyclFybm5LbzZZSndWeGRS?oc=5",
+        "source": "MarketsMojo",
+        "published": "Sun, 29 Nov 2026 06:31:02 GMT"
+      }
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "yf_symbol": "HINDUNILVR.NS",
+      "name": "Hindustan Unilever Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 2164.0,
+      "close": 2209.10009765625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2032.3903864719398
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 2104.438502807617
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 33.64154810590048,
+          "plus_di": 35.607470198913965,
+          "minus_di": 12.005065320412145,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 48.689426,
+        "market_cap": 5193771515904,
+        "week52_high": 2483.0,
+        "week52_low": 1758.2
+      },
+      "news": {
+        "headline": "Hindustan Unilever Limited (HUL): A Century of Growth & Innovation - Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxRXhQRk1ndklNdTI1c2ZCZjZ3ejMwSVNUWVJhR0luUWlvQUpZT0hpRmlfT05SRHFvSTZyQWxYbWtVNFBqeE5Scy1waU1udUJPYlhZMGZyMWRQbzBmYmVVX01fRktKWHF3N014akg5Y1QtWk0?oc=5",
+        "source": "Kotak Neo",
+        "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "HINDZINC",
+      "yf_symbol": "HINDZINC.NS",
+      "name": "Hindustan Zinc Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 543.7000122070312,
+      "close": 538.4000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 569.081130076141
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 568.3389985656738
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 13.515055600839396,
+          "plus_di": 26.31862410418563,
+          "minus_di": 24.832699174214127,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 10.888238,
+        "market_cap": 2276390600704,
+        "week52_high": 733.0,
+        "week52_low": 482.0
+      },
+      "news": {
+        "headline": "Hindustan Zinc secures top CDP A rating for climate action - Manufacturing Today India",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SUDNJUDNOc18wWTBpaDNBUjRJVXZkdzRwdFRoZ2ZhRWw5WDB6Y2hCeE1TakVhSFF2U0EyYTZXRk9aR2VldXpnMlBtU1puUFhEQUV2MV9fSVNjZDhZWG45eHpLLUFVRW9zYnhOVW95dlZKNWdnTEhvbmxB?oc=5",
+        "source": "Manufacturing Today India",
+        "published": "Thu, 03 Dec 2026 12:45:33 GMT"
+      }
+    },
+    {
+      "symbol": "HYUNDAI",
+      "yf_symbol": "HYUNDAI.NS",
+      "name": "Hyundai Motor India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1977.5999755859375,
+      "close": 1924.5999755859375,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 2136.0724685949813
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 2009.0189959716797
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 24.556786030324385,
+          "plus_di": 19.994494651315325,
+          "minus_di": 28.98154120431985,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 34.07473,
+        "market_cap": 1563491565568,
+        "week52_high": 2401.9,
+        "week52_low": 1658.0
+      },
+      "news": {
+        "headline": "Hyundai India crosses domestic sales milestone of 1 crore units - Team-BHP",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeUtIc3VNbmZkZkdZQ3htZ0gxMjc1X1BkSGRxUllkYjBJc0JSTngxRzNfbDcta3BmeTIxTlpTelh5S0h4ZzNWd3RoWE5qNk0wYXRSZ0NPSWlqa2tuQkdYTHRtblJkRHBsYVF2TDdmTDV0ODlyUzE4azRSRHpJSl9BbEl2U2NqelVKZXNOcmRCMzl6ZzVG0gGaAUFVX3lxTE5rOGZSWUVOTl9jTFB2MUVhZ0MxRndiOFFsZElnMnhlRFBBckZOR1JRUjhvcURyVTBYeDhMTm9kSUtwam5fUzhhR2llcEx0NWl0MjBNZGNsYldFZXJGaUpOZ3IyYm5lenlwQXJkSG1kRmtZOFdPQlVXMjdRdi1mQzY2eGxOR01hN2RiaFhQUHd2WDFkWmxYM0hMZkE?oc=5",
+        "source": "Team-BHP",
+        "published": "Thu, 03 Dec 2026 11:14:36 GMT"
+      }
+    },
+    {
+      "symbol": "ICICIBANK",
+      "yf_symbol": "ICICIBANK.NS",
+      "name": "ICICI Bank Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1646.9000244140625,
+      "close": 1661.4000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1531.6039238708017
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1377.0555004882813
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 52.52106828036447,
+          "plus_di": 31.866762907937666,
+          "minus_di": 10.14281294945298,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 20.407713,
+        "market_cap": 11941871353856,
+        "week52_high": 1685.1,
+        "week52_low": 1187.6
+      },
+      "news": {
+        "headline": "Broad-Based Technical Strength Lifts ICICI Bank Ltd. to 52-Week High of Rs 1668.35 - MarketsMojo",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGdaUHQtQ0VQZzZtRTh1aS0xWkJNeTlJN2tZc255WXBWRWJHYjdPN3V0MWJwUFZmNTJJeHdpLWc0YjRTS3lHOFJqSkphek1ZUFc1MHlXVTQtQmhSVno2dHRqNjhJa0VNTlFPZ1VmeUthMWlaZ1dna2ZrM1dEZDd5Q3RmeXp1bHBLYU1BeS1DSFg3MS1pN1dmUDlVTzRNa0Q2cWNiYUoyb0NoTHdDaWpLUmJvTlVCa1dDZUZMUg?oc=5",
+        "source": "MarketsMojo",
+        "published": "Thu, 03 Dec 2026 06:48:25 GMT"
+      }
+    },
+    {
+      "symbol": "IDEA",
+      "yf_symbol": "IDEA.NS",
+      "name": "Vodafone Idea Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 11.920000076293945,
+      "close": 11.710000038146973,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 12.638452661191515
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 12.466650032997132
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 21.402761819782288,
+          "plus_di": 17.223361076006537,
+          "minus_di": 18.918504299639395,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 3.3524354,
+        "market_cap": 1267613433856,
+        "week52_high": 15.79,
+        "week52_low": 8.13
+      },
+      "news": {
+        "headline": "Most Active Stocks Today, December 4, 2026 at 12:00 PM IST - HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tLW9BWXFTWWUwN3pZOVhneWhFZWtxcDhMVkFNUF9JcHJtbTVrTnNWMElCeFJGYkdOYURDQXNCY1Q5czRqUTZfVnN0cThQX2hNVF94U2tCSU9MY1lYMnJJaDFHVkZvOVlyb2QyR3NZWnBKaHU2Vk1B?oc=5",
+        "source": "HDFC Sky",
+        "published": "Fri, 04 Dec 2026 06:36:21 GMT"
+      }
+    },
+    {
+      "symbol": "INDIGO",
+      "yf_symbol": "INDIGO.NS",
+      "name": "InterGlobe Aviation Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 5628.0,
+      "close": 5541.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 5253.224523605182
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 4874.519998779297
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 24.051800871205277,
+          "plus_di": 31.60480357780561,
+          "minus_di": 23.686634121158843,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": null,
+        "market_cap": 2142911725568,
+        "week52_high": 5765.0,
+        "week52_low": 3895.2
+      },
+      "news": {
+        "headline": "InterGlobe Aviation (NSE:INDIGO) Discloses DGCA Orders on Certain Employees - Kalkine India",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaXNCaEpkc0hDbDl0M3FDdzd5SDI4X2Z1UkhYM0dOMm13WTlIY3UzVzVaUmI4QUpXbENjWkxFTUNGcFlYSGE1UmVLSEZTcGJtWjhpRG8wZGJOTzFmNFk0OUJjOW52OXJmbXU5Y0lWM1lMS29GZ2JSbjI5YTRibi1nY1hWLVVQTFBhT0sxY2haQl9YUVNPU3ZfSy1VRG1hMmJJMW1ycVZoc1kyeG5JYlhDZ19vTDVFVlVZUHFCVDljaS1RaDZDYm02aG9Uak5FQzZCaWNIQUljV0FuR0JVa21jZlBCcmQ4UQ?oc=5",
+        "source": "Kalkine India",
+        "published": "Thu, 03 Dec 2026 07:08:00 GMT"
+      }
+    },
+    {
+      "symbol": "INFY",
+      "yf_symbol": "INFY.NS",
+      "name": "Infosys Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 1160.0,
+      "close": 1160.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1066.885233879266
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1161.1727493286132
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 13.596534479598333,
+          "plus_di": 24.323795760601325,
+          "minus_di": 16.943243776719193,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 15.495122,
+        "market_cap": 4696740200448,
+        "week52_high": 1728.0,
+        "week52_low": 980.4
+      },
+      "news": {
+        "headline": "UK AI minister announces four pilot projects with CRED, Infosys, HCL during India visit - CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODV2NGZFRGlQSGhxU0Jlekk0NGJ4VXpJZnFDVEhWcGE1bUhYUUVUc3FqRGtwcWxqTkkxY0c5bGZQS2xxcHNua1B0U1I4WjhvMUxaYUhwSk8wS1BIWUlPYTI1ZlBHRlAtSThvbU1PckItbE12YnBNWWE4ZERIdTU0ZHloeFYyWUc1TzlZS3NHbVJGWFE0RU9seFBsWmdnLXpuNHltbGwtRnl5UF9GU3p0QldTVTgyYjVWOHU3R0JPaU9QaGowaThrZTlIenR1ZUXSAdQBQVVfeXFMUC1FbmpiWmlFY1FqT19CNkdrTkE5Q2NZM3RaREhCMGFELWJ4VG5FUFJ6Ry00elZHaS1wSFhkWExOQTYxdllSTDZOb1VPaXdIS2R3Y3VUdDdvd3RzSmNiMXNGbGg1S3VmSzg1cUZKZzVJalVqcEl2Y1Uzd19laTdmLWZLcjlCaVZyUmJBUEQxU1ZJTmFuNXVnZzJLbC1WSnAyNVV4RTFvVW1oWWw2ZTJSU1NKZGhXMmZGZTViZTl2SEtoQjlGSy03blpjQVNRd01RLUdncno?oc=5",
+        "source": "CNBC TV18",
+        "published": "Thu, 03 Dec 2026 15:48:30 GMT"
+      }
+    },
+    {
+      "symbol": "IOC",
+      "yf_symbol": "IOC.NS",
+      "name": "Indian Oil Corporation Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 142.6999969482422,
+      "close": 143.5500030517578,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 137.879733174476
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 143.19580039978027
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 29.0466312197217,
+          "plus_di": 28.275651241110022,
+          "minus_di": 18.197125563702137,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 4.187172,
+        "market_cap": 2028092260352,
+        "week52_high": 188.96,
+        "week52_low": 124.92
+      },
+      "news": {
+        "headline": "IOCL recruiting Diploma Engineers for Rs 1.2 lakh salary, exam in December? IndianOil warns against fake n - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMlFYbVJxeXQ4aURJS1dVb0lKeUc4ZmMxMnh4SGtwQTR0M1F2Wm9JeVVQRjd1NVRuMHFLVF9WSjFtMTRFZ2MxVExrSV9JWHhMYzE0Zmdtb2tlcHlyQlN1ekN5ekgxaHhKa21pZ1NJb0o1WC13ZTAwNUp6bVZnVGZvMDk1LXBnSXljWk1ya3pPbDhOMFo5TXNwR2x3aEJhdEM3WFpMYjdBZlJMWVUyOW9QbElUZmxWNmIwMW5MLXhuR3h3V0ZVZnFVb2EwbEtHV0d2UnZiZTZCaWYxdFhfZ1lOQ2xSMU4tbDVhTjR3RGtMdTNEQTJYMm1FRHBzZy1SS0RFYTBzUk1IVHhJcjF10gGSAkFVX3lxTE04N2w3THhIbTd6RmlYQUdyNkhuUm1wY21XOFZuQmc1OHEwT0JZaVJUSDJCTXlfbGJRcWkxbzIyRTNIYkZkQUFCRVZyR3hjbnp6bmxxNVY4UHNTWnppQUZmS3hTTUlXWDFhYVpfYkJGWnFBTFEySm96SVVoT3dnVnkwdTkzcjJra190YnNFNFE4RkpnOEdkcTZsakpZZGlNMERHUnM3WXdLRXBtZHdDNkcxWVFBMWJHRDJZWW9zZDZ3d2RGV1ZxLUlMSllHLU9qSVZaU1pBd2ZVVWlSbkl2Ukh5WmhySC1Hci11Tzh2SkxNdGpTbW53Y0c1MXZWWmVkcndTZS1wd05rNjJKT2ItLVQyT1E?oc=5",
+        "source": "The Economic Times",
+        "published": "Thu, 03 Dec 2026 12:20:38 GMT"
+      }
+    },
+    {
+      "symbol": "IRFC",
+      "yf_symbol": "IRFC.NS",
+      "name": "Indian Railway Finance Corporation Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 79.9000015258789,
+      "close": 78.95999908447266,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 78.1899809143815
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 90.9346499633789
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.052722962753304,
+          "plus_di": 20.78428079824933,
+          "minus_di": 23.85553316888335,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 14.132379,
+        "market_cap": 1032412004352,
+        "week52_high": 137.17,
+        "week52_low": 73.05
+      },
+      "news": {
+        "headline": "IRFC signs Rs 4,200-crore loan agreement with DVC for renewable energy projects - The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczlvR1k5RDIzN3VBUVlUZm85Q2tIOEl0dkx3R0tWNGk0TjJsS2M3RXRkUk1lOS1ibHBkcWJicFpEUi12Vkl6WjlFSEdkRkN4b3dUYy1icC1iQThwS20wTE5pek9YdmNLRHdVLU9XSUotUkwwSjRWbGxVYkNUQThBdmJZa25ralUzTXpRLVZLS0IzQV9GTTladG5Lblc0UllSbXFTa3RveDB1c0hwVUVlM2VpWVZxcElrdU1NMWxaTlJXdjhTclVPcNIB1gFBVV95cUxQU1Rxa08zSzk0T0h2ZjRmRXFSa0ZBQlpIblIxRVRXRU5MNDVkQTJGVno2VGREOVhfLXVqcVNfelpMMTNZeTV0U3VraGJrWTJUcEpXVmV2NWJZVkRCaWI4NzVRVDJ6UURSb2w3QnVpdnU4UVNhYmpDZXozQVl4bERsTTZfcXpfZkx1Ml9XTVotSUYtU0NsMmk3STRrRTMzeS1mcnhHNHNYaHkyN3VxWER6TkliOEgyWDUtMEU5N3FWTng1LXU0YTVxMnN5M3FNem5XaENHbldR?oc=5",
+        "source": "The New Indian Express",
+        "published": "Mon, 28 Sep 2026 07:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "ITC",
+      "yf_symbol": "ITC.NS",
+      "name": "ITC Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 299.8999938964844,
+      "close": 302.45001220703125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 289.5801071309396
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 288.1487504577637
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 36.56990487841616,
+          "plus_di": 26.73682350825557,
+          "minus_di": 17.912806038457457,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 20.367004,
+        "market_cap": 3790514683904,
+        "week52_high": 409.5,
+        "week52_low": 252.8
+      },
+      "news": {
+        "headline": "Smarter sourcing, cost efficiencies in focus as ITC eyes inflation before fresh price moves - ET Retail",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVkJnSVJ3MlNIbFZrdmloWDJ5ZTlJUVcxMGEwUzNvZDc0Vkwyd3RFTlB3V2hHOHNWcFJTSUQ4OEpOVHJ4bEhiUzVGZ281YXlZa1NhU1lidjFadGhMYThWdVNpRVJUNEQ2dnhpcDlWS096QnhwVlhmZnpNUUNma1lQemtHeGZHVW5pb3JRczRXQlVuM0p2Y3NkV2FoRTBOM19keF9Ed0JYbkp3U0FBU0VqOEV4NDNQWkNRSTY3ZktOY2ZRY1FVbHlTX0dmejREVVkxakRfZHhZZ2sxVFdIT2MzUkZlempCblc2VXBxQ3prbjNQQ3FHczZxRHVSdHpFcEVQTVRWcXowSnNrUVZWVk0tRzBVWnp5cmJocjNVa3lERUg0dEkwMFVNWWxB0gGvAkFVX3lxTE9La2ZoMHIta3haSXVnekdBTGlDaUR5U2drcGtlclFzeFlCa01OLS1EUWhYQzI4ZllOYWdGcEQyaUNzOVRMem9lRDZ3OUV0WjlXbDVxajRvMG1fWTAzbm51UHNLcmRQdWlvQjNXZXA5TC1CM3Z6ZXplUTk0dnR3Z1VuYUwzbXRtU3pfQmd4MmZWN0U1Q2hvTVhwV3FCdFJTZXZaTzhpMk5zVkRLOHFxVmQ4NTN3NzJ6QWMxQnFMaW8xQ3JvTTZnTXFHV0FqZ2piOFRQalJzSG1IZFdCbXgyNUhtckY3MnBRdzJ1c3F0c2trWmV6NlJfTl9hZXNVcXZFV1VGaW1ZUDRoZUljVVFvRW9kaE1aNXJhOEdQNUE5Z0NRS25MclAyT1VVN25mRXhJQQ?oc=5",
+        "source": "ET Retail",
+        "published": "Tue, 01 Dec 2026 07:50:00 GMT"
+      }
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "yf_symbol": "JINDALSTEL.NS",
+      "name": "Jindal Steel Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1124.0,
+      "close": 1092.800048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1077.1624244355648
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1142.432004699707
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 17.660956239509876,
+          "plus_di": 16.794835249234875,
+          "minus_di": 26.931012077138487,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 38.955437,
+        "market_cap": 1112338333696,
+        "week52_high": 1306.2,
+        "week52_low": 977.1
+      },
+      "news": {
+        "headline": "Jindal Steel targets 15.6 MT capacity, focuses on value-added steel mix in Q1FY27 - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX21VWEZMNU5NVGFNdWZOXzhmUHdzbEwxZjdnMlo1R2xTNHdEV2xFU3VHOUZTSUdMTGdLMEhMajVhcURvbk5wd292MmV5eXMwZHU0LUlPWEJOQWVValBIVXJBZ2xJM2VqekJpQ0xGZGp1SkZxMW83c29FaFJ1elNFOUYwZjVBc2l4emg5Qnl3U1k1Ynp6M2wxQzBsVTdnRi1aOHVaUnRwbDh5Ri1FQ0pjSmJGdVNVWTk3M25zUw?oc=5",
+        "source": "scanx.trade",
+        "published": "Wed, 02 Dec 2026 16:43:38 GMT"
+      }
+    },
+    {
+      "symbol": "JIOFIN",
+      "yf_symbol": "JIOFIN.NS",
+      "name": "Jio Financial Services Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 218.10000610351562,
+      "close": 215.25,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 214.33417824593272
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 236.23479995727538
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.781798556445192,
+          "plus_di": 19.213443198235893,
+          "minus_di": 23.23247363641806,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 82.15268,
+        "market_cap": 1475070263296,
+        "week52_high": 306.0,
+        "week52_low": 202.51
+      },
+      "news": {
+        "headline": "Jio Financial promoter stake rises to 50.98% after warrant conversion - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGl4djU2cnY2eThGamR1NkZGTzExa0tldmVKRmV2LXVjSGFYTFBoTW9PV3VNVG1rSTlrclB2QWh1SGJRSjlOVmt5WXNCeWRCcVg0NWFLZ25PVXJGLVZaQTY1UUhqV2hsVmNrUXJEN2l2VEdTOVp5OC1FTTROSlJLSEozSnV5X2Y2LXZyQWhZckViX0FTbU1fVGtXN0tWSzI2M0RzV1hldl9kV2Q5TUxV?oc=5",
+        "source": "scanx.trade",
+        "published": "Wed, 02 Dec 2026 15:47:28 GMT"
+      }
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "yf_symbol": "JSWSTEEL.NS",
+      "name": "JSW Steel Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1317.0999755859375,
+      "close": 1295.800048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1262.587751042538
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1259.5880029296875
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 14.826993853272054,
+          "plus_di": 19.785338800943364,
+          "minus_di": 21.996944685056416,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 11.154772,
+        "market_cap": 3167852691456,
+        "week52_high": 1370.0,
+        "week52_low": 1073.2
+      },
+      "news": {
+        "headline": "Nirmalendu Mishra takes charge as CMO at JSW JFE Steel - Social Samosa",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk8waW5NZTMxeUVQM2pvdllsSHdrbTdQVHlFX1pFQ3FsZ3czQVRGVXFiaVJYNkJjYWZjZVdnRFNIc3ZtVTNVaVg5UXZGUVlNZUZpZGFJV0F5NGtyUlBWNEYwek9nbWhNZmNVMHVLX0ZmQllkRlg2cVRKTEZTMGFfUEc3alh2ZnpSekNERW5lTndqMU5O0gGUAUFVX3lxTFAyTzBpbk1lMzF5RVAzam92WWxId2ttN1BUeUVfWkVDcWxndzNBVEZVcWJpUlg2QmNhZmNlV2dEU0hzdm1VM1VpWDlRdkZRWU1lRmlkYUlXQXk0a3JSUFY0RjB6T2dtaE1mY1UwdUtfRmZCWWRGWDZxVEpMRlMwYV9QRzdqWHZmelJ6Q0RFbmVOd2oxTk4?oc=5",
+        "source": "Social Samosa",
+        "published": "Fri, 04 Dec 2026 07:21:38 GMT"
+      }
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "yf_symbol": "KOTAKBANK.NS",
+      "name": "Kotak Mahindra Bank Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 519.3499755859375,
+      "close": 530.2000122070312,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 488.3656632791307
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 409.3484996032715
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 64.21543977026964,
+          "plus_di": 36.88481985703128,
+          "minus_di": 4.104997457090058,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 24.686047,
+        "market_cap": 5280381796352,
+        "week52_high": 537.05,
+        "week52_low": 345.5
+      },
+      "news": {
+        "headline": "GMR Group in talks with Kotak Mahindra Bank to refinance Rs.2,500-Cr debt - Venture Intelligence News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZDhuUWxXSlpGT2dZc1pZVjlRSzd0VjZCNEFOVlM4cDRUV05BNS1SRWxVMzdvMTFFcnAyMHRaOWVTeE5aZGtwRkU3YlM4R21fT0FuSEpIZHdBRU01QW8yMTUxYUZIMEpfcmotM0NFZkhWMUp0R3ExNk5MU3duZkNPTlpKM1lxeVVscHNEcFdPLV9KUURwY3NUMnNmc0MzWTdmRHRCZ0lqTXo0eXhZV2VISTRKSDNLdw?oc=5",
+        "source": "Venture Intelligence News",
+        "published": "Thu, 03 Dec 2026 04:30:47 GMT"
+      }
+    },
+    {
+      "symbol": "LT",
+      "yf_symbol": "LT.NS",
+      "name": "Larsen & Toubro Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4143.0,
+      "close": 4121.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3958.3519472100406
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3953.441998291016
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 41.00944271009074,
+          "plus_di": 21.361171964199862,
+          "minus_di": 12.481710684808434,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 31.590649,
+        "market_cap": 5670031065088,
+        "week52_high": 4440.0,
+        "week52_low": 3288.1
+      },
+      "news": {
+        "headline": "Larsen & Toubro Wins BIAL Terminal 2 Phase-II EPC Order - Multibagg AI",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDlqcHdVXzUyeWt4Mmkyd2huSGU4YUVwSHdCeV90TlJhYjFTbFJFdEd6LUhIWGZQRWxUR3pzRUs5ZmRNWGotSkZNNXJTcExoS0RxR2dOaEVPZkhBbHNoSTl2YWk0VC1VakxJeHJRNkVjWktaNHVkZEpacnZFcHpONmxuRG1OX1lQWXpLR1k3bVNHRnFKd1ViTnF3b0NxYldGUGJCVExCTWRUZjNxOEE?oc=5",
+        "source": "Multibagg AI",
+        "published": "Wed, 02 Dec 2026 05:52:02 GMT"
+      }
+    },
+    {
+      "symbol": "LTM",
+      "yf_symbol": "LTM.NS",
+      "name": "LTM Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4228.7998046875,
+      "close": 4254.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3978.683427959716
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 4282.095
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 11.697095518821193,
+          "plus_di": 19.82371136793408,
+          "minus_di": 21.186689604114363,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 24.128965,
+        "market_cap": 1260349161472,
+        "week52_high": 6429.5,
+        "week52_low": 3528.0
+      },
+      "news": {
+        "headline": "LTM Opens Gemini AI Customer Experience Center With Google Cloud in Bengaluru; Shares Rise 1.58% - HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aS3o0Y3hEd08wYjA3X3NsZUY2NzJZbkdxcUdxMnZJYWJaUExvOVdQcDRhdlgwdGcydE9VM1ZuWVFMWWd3ZnFqQnF3TlJmX2hiTXA0Szh2NzlHdExSUDU2YXRqVU5MaVptUFlqR3pXenhURVlGM0J4cw?oc=5",
+        "source": "HDFC Sky",
+        "published": "Fri, 04 Dec 2026 05:43:14 GMT"
+      }
+    },
+    {
+      "symbol": "M&M",
+      "yf_symbol": "M&M.NS",
+      "name": "Mahindra & Mahindra Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 3404.89990234375,
+      "close": 3378.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3234.9463617905126
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3176.4609997558596
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 43.31190436325174,
+          "plus_di": 24.445873259021727,
+          "minus_di": 15.024337169937079,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 19.782763,
+        "market_cap": 4056775131136,
+        "week52_high": 3839.9,
+        "week52_low": 2744.3
+      },
+      "news": {
+        "headline": "Mahindra Auto clocks 56,424 SUVs and 1,05,624 total vehicle sales in November 2026 - Mahindra",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmpteHdoYWZJeUltRk1fZWxOejdrXzNYOWp2Z1d0Q1R4UFNkX2V3V2gzVjByUHRaN2l1V21waTc5WWktNlpKQ2Z3QmJlZTlKSi1GWkc0ODhKOHJ4cWJWdlExcTFHV1JJS19VbU9JRlJySndPSU5WSGNUZlRDLUpTYjVHbFg1UHdVdmZwZC1obGhua3hRQ1l5Si11dnBHWC1vYWF2QXFwUVg4OGdGUnZLd2JfbVpoR0ZRQUVmYVpPamxKZmp4RVI4YVh1VQ?oc=5",
+        "source": "Mahindra",
+        "published": "Tue, 01 Dec 2026 07:37:41 GMT"
+      }
+    },
+    {
+      "symbol": "MARUTI",
+      "yf_symbol": "MARUTI.NS",
+      "name": "Maruti Suzuki India Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 13579.0,
+      "close": 13515.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 13035.253682952325
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 13206.685
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 40.02632035743899,
+          "plus_di": 29.873162919676684,
+          "minus_di": 17.536573321917597,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 31.708345,
+        "market_cap": 4249465126912,
+        "week52_high": 17370.0,
+        "week52_low": 10985.0
+      },
+      "news": {
+        "headline": "Maruti overtakes M&M to become India's largest SUV seller in November - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV3ljT1lldk9rcGxBRHdreW5zMWVETXlnbXBXWjQyLWdrM1hoTU1NRDJhLWVQUUlzZkNKc211VkcxcXlGekNkaWlqSjBwQ3NFT3d5STJwRENQTmxZTzlBbWh2R0tJT2o4bV9JLXNORU0zZ1dQNV83TVU1SEw5SklTODF1NEh5RUNPdzREU0FMX1hNdmt4UExxRjBpT21yb0s1UWJDQnJ3QVpIQ2Z1WVVla2hyN1NvaEpVVTdsanNWT1NkSFdnVkNMd2hNLTFBeVRrcmYw0gHYAUFVX3lxTE1Hcmd3WkVQTDk2VHpSQU93cjh5TU8wVDZDaVNCbGRPaGl5T2MtdWdmU1JMdFdYTUFWTXY0WTRqUUVnUm9pc0lVbGlwRVpoaDVBaFdQX3ROcS0zaHgydDNlNUtORElhaGJFZXBseFhkSWdUQllWcDFWcW5HbFVVNWFQMUc1aGExSEFfZTh5RFV6aFFPQjVJaDZ3R1BNYzByMUs5eWZOWXctT0pNZzFqeGU1djByM19iOUNNa3FPZEU2TnRkOVVJTkxDb2c4aXVyX0pGZUd5QTkzbg?oc=5",
+        "source": "Business Standard",
+        "published": "Tue, 01 Dec 2026 14:09:24 GMT"
+      }
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "yf_symbol": "MAXHEALTH.NS",
+      "name": "Max Healthcare Institute Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1105.0,
+      "close": 1085.9000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 998.49195681037
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1014.1375006103516
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 40.534175867425795,
+          "plus_di": 39.85906384492169,
+          "minus_di": 15.038321376169767,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 72.57181,
+        "market_cap": 1057842659328,
+        "week52_high": 1167.9,
+        "week52_low": 797.0
+      },
+      "news": {
+        "headline": "Max Healthcare to enter Bengaluru, Kanpur; eyes 14,000 beds by FY32 - BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk5mak00bV94M0JoY1VEVk1KY2V5TlFmaTFhYWFfVEJNZzJwckN1WF9tQWc0YTNvNzVyQWRGT1gtNDhJcVBXYzlpay1CZlpJVWZ0MW5RSDBXWTdVSTE4UXRRUHl3U2FUTG5Eb3pGYnl4SWt4TVlLMS1OTnB1WC1ndmVEbWZvNVlTejB5WVZoOHIway1hcGhGdEJWdVZPWWwtWlBTRzhBdVByWGV5N0xsMm5kemUyR2xzcmJVcVlJLVJGMlV3OFU3dnlvWdIB0gFBVV95cUxPUDdhaVZrZFptNTIxbEdHR0pEZU1YT2ozanJFNXYwNmhXOXM2WE5mLXN0V0I1MVB3QUN4M25GX3hlM2ROT0VBT2RVYjl4N1h1RXE3SlUyNzlValAxR05OU3ZtUFNzU0tOQ2NQamR6azJrc1NLdEY2WUZ1QnY2Q0RTdkZLRldlRXpSdGM1dEN3bk1Fak11bzB1WWQ3VERfdi1jQ1FoSjJDS3llZW5XWkEybnFsRVlLYjZrTDh4YjVFR1NGd2d3MVlrQ0Z2ZUdWS3A4VEE?oc=5",
+        "source": "BusinessLine",
+        "published": "Tue, 01 Dec 2026 09:46:05 GMT"
+      }
+    },
+    {
+      "symbol": "MAZDOCK",
+      "yf_symbol": "MAZDOCK.NS",
+      "name": "Mazagoan Dock Shipbuilders Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1950.0,
+      "close": 1922.0999755859375,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 1962.4891960233474
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 2317.7200006103517
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 26.656694160525465,
+          "plus_di": 22.845092086812066,
+          "minus_di": 19.122248428757278,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 31.000967,
+        "market_cap": 775820804096,
+        "week52_high": 2810.0,
+        "week52_low": 1687.5
+      },
+      "news": {
+        "headline": "Making waves: MDL\u2019s e-water taxi enters trials - Mumbai Mirror",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTUV4Zk9sNW93cmkycFJSN2ZheG1LdW1tbWx3azdtcmI2enNiQ25Ddk45bDBjM051QzdLaVZkdTdLNWI3MlZCRVJfejZYTWlBWWR5ZFdCdUhEemozUzBTR2p5dWVpYlNsMEFTNUk1UTdUdWp6M0lsM1JBd05FWUxMSHRybU1sWERBUE9kb3pJeXRTdw?oc=5",
+        "source": "Mumbai Mirror",
+        "published": "Tue, 01 Dec 2026 22:11:32 GMT"
+      }
+    },
+    {
+      "symbol": "MOTHERSON",
+      "yf_symbol": "MOTHERSON.NS",
+      "name": "Samvardhana Motherson International Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 167.3000030517578,
+      "close": 164.19000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 151.54212401134876
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 145.1351499557495
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 9.263934701222414,
+          "plus_di": 24.149501271346384,
+          "minus_di": 23.112036080029778,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 36.76734,
+        "market_cap": 1747145981952,
+        "week52_high": 173.27,
+        "week52_low": 102.82
+      },
+      "news": {
+        "headline": "Samvardhana Motherson shifts RTA office address effective Dec 1, 2026 - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOTdsaTJJRVlqYjFrdEZCUFZrQ0hkRGNVRUIzSHoyVHBpb3Y3czBZMjUxcGwyUklxOVBBcHktaWUwd1JvUEtGOThTTGliU2FRNk5BZmdLdWFZQnlQZEhjSFBtUnpnVEdjcXliaEwyU1Zvekp5QUFlVkF4cy1jZjQyV3BHbkxER09KV0VIQ1RRQVlZb3hWMVlFdFFnUDBoZjB0MHJYZ3ljR1Z5b3Eya080WnVXQlQxeDlyR050OHRieXYtclU?oc=5",
+        "source": "scanx.trade",
+        "published": "Mon, 30 Nov 2026 10:43:25 GMT"
+      }
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "yf_symbol": "MUTHOOTFIN.NS",
+      "name": "Muthoot Finance Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 2535.0,
+      "close": 2487.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 2760.230504988249
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 3057.3759912109376
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 27.563522417451463,
+          "plus_di": 19.964305460405246,
+          "minus_di": 31.57910432690536,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 8.183703,
+        "market_cap": 998331645952,
+        "week52_high": 4149.5,
+        "week52_low": 2305.0
+      },
+      "news": {
+        "headline": "Muthoot Finance, Manappuram shares fall up to 4.4% as RBI steps up gold loan scrutiny - Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMGhIUG43Nzk5X3l5X2k2cVhUMHVFUHVMNTloS2gzeHdSaENTeGN3aHkwZU1nSThWV0huUjR1bE9PdmZkMmhLLXZCT0VtcWhWc1pLOUc3bk0zYlFKZ2NfU0Q0TjlBMnY5RVpBR0FNQ1JDSkZ0WjJmUGJSanh3X09pS3JfTGluc0s1N0VaN0R2VUlJSGdRV0FpMEZzbVBmT0hXTGJYQWtWUnhLV1JPcVliY3J6b1I0azRvV2pNQ2dHaVVkNUZ3MjkyZExpMlNxNmw3QnpFYzhqVWJJN05PQ1JSYjNn0gHnAUFVX3lxTE1EWVJiYnI5NjJkYmpjQ2hya0U4ZUtzUGpoZW44Rkg4QmUwY0l4bkI3cXNjSXNnSmZKVW83cFdaVHZNN3k3NHVBc3JIcXlDejR4YWFNLTZUY1RUSFljcnBTWUpIOGxGdkwta3E4dXoyQ25SaWxodjNoMmd3MHVnb05wVDdMMVZSSkFMSV9KbDNRclQ4b1ZqcC1UdUExSHRoeEtsZThFdVVscVg0Y1NTaEZtcEYzY0lZOVVfNFgtTGxaM0N5RTgwLTVibWs5WXhuWU1mSnAtZFNhTXNzLXVCMFFwWkg0Q2Rrdw?oc=5",
+        "source": "Moneycontrol.com",
+        "published": "Mon, 30 Nov 2026 10:19:02 GMT"
+      }
+    },
+    {
+      "symbol": "NESTLEIND",
+      "yf_symbol": "NESTLEIND.NS",
+      "name": "Nestle India Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1293.300048828125,
+      "close": 1301.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1239.023740979468
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 1358.909500732422
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 26.937594592039225,
+          "plus_di": 28.386112992462735,
+          "minus_di": 17.871004105183818,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 61.31542,
+        "market_cap": 2507772788736,
+        "week52_high": 1553.0,
+        "week52_low": 1147.4
+      },
+      "news": {
+        "headline": "ITC Limited vs. Nestle: \u2018Magical' Trade War - Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVlEZXlOS2NpMnpLRGN3THk5YXFpaGdJTGtwTzVkeDNGUWFZODlVT2FVLXNscTlxdHhudTlJSjQwbVZWZnNzc1ZxNUNGR0ZPVkkwQUZFcmVkaHhUVEhiUHl2OElpay03bjhZa3c1U3EzUHBFVkp6NkZHQXNBY2pyTmU1S3Z4QktRNU8wcm9xcjl1M2dDbkZnaWQ2aHlFN2VsbnZCUmprN1pScjJEU0FaTHBYbS1Qdw?oc=5",
+        "source": "Legal 500",
+        "published": "Sat, 31 Oct 2026 21:04:45 GMT"
+      }
+    },
+    {
+      "symbol": "NTPC",
+      "yf_symbol": "NTPC.NS",
+      "name": "NTPC Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 326.29998779296875,
+      "close": 322.75,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 305.13497416831984
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 352.57174942016604
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 17.53896921428808,
+          "plus_di": 21.945963460587826,
+          "minus_di": 15.236252593329754,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 10.538336,
+        "market_cap": 3132023373824,
+        "week52_high": 414.4,
+        "week52_low": 292.05
+      },
+      "news": {
+        "headline": "Neeraj Sharma named Director (Fin), NTPC Ltd - Whispers in the Corridors",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnJKeEZjNnplWENpZnhNcjNRSndJbHVTY3dFOHZNZ2p6ZUV6UlFlbnEtVWlVUkMyNWxReC13R05IV1BfUG5oODBkcm54VnNlMVdnMG5GRU5OZ011N2dRYVcxb091MXRzcWYwNlNoeDlVaU02ZFFJMmY4VUVhb3BHNkY3NWdwZw?oc=5",
+        "source": "Whispers in the Corridors",
+        "published": "Sat, 28 Nov 2026 12:18:11 GMT"
+      }
+    },
+    {
+      "symbol": "ONGC",
+      "yf_symbol": "ONGC.NS",
+      "name": "Oil & Natural Gas Corporation Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 223.25,
+      "close": 221.3000030517578,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 220.58300226179045
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 252.3151496887207
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 22.119848246930168,
+          "plus_di": 12.57108090852091,
+          "minus_di": 22.280682938135957,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 5.569417,
+        "market_cap": 2785777025024,
+        "week52_high": 307.5,
+        "week52_low": 218.53
+      },
+      "news": {
+        "headline": "Oil and Natural Gas Corporation Limited (ONGC.NS) stock price, news, quote and history - Yahoo Finance UK",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlWTlWc3F1MHBIRTV2OFJUMWhhdUhWY3ZVUG44aXZKa05hdjVqZnp6bnhXd3M4MjE5VFp5cm9pdUFJMkZhLURZOWFrRWVsN2tWLTVBSG53?oc=5",
+        "source": "Yahoo Finance UK",
+        "published": "Thu, 03 Dec 2026 07:57:01 GMT"
+      }
+    },
+    {
+      "symbol": "PFC",
+      "yf_symbol": "PFC.NS",
+      "name": "Power Finance Corporation Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 323.0,
+      "close": 321.45001220703125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 317.12105276404253
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 391.28424880981447
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 14.018415603644705,
+          "plus_di": 17.338771851409717,
+          "minus_di": 23.99538652715485,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 4.022895,
+        "market_cap": 1061147639808,
+        "week52_high": 486.5,
+        "week52_low": 310.3
+      },
+      "news": {
+        "headline": "Power Finance Share Price Rises in Finance Sector Context - Univest",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnFjS1VoT2ZWeXFqY0Q3Z3BNRTFlM3haRkxCWmdxandUYlpraHFTMGlpM01Bd3hlbzhoVnpRMV93bjUyTjFTU09VbTFlb2VMLWgtQ2pnckxsenoyaGVGQVlSMW9GaExqMENTVVFJUWdDZFZnQzc5SjdNVGFJMUU5ZUk3MHhoemI1NFFwWU1RQQ?oc=5",
+        "source": "Univest",
+        "published": "Tue, 01 Dec 2026 10:26:46 GMT"
+      }
+    },
+    {
+      "symbol": "PIDILITIND",
+      "yf_symbol": "PIDILITIND.NS",
+      "name": "Pidilite Industries Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1589.199951171875,
+      "close": 1563.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1493.7840307582826
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1511.241498413086
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 17.723931853502247,
+          "plus_di": 19.28884151829292,
+          "minus_di": 17.91681869950278,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 59.380936,
+        "market_cap": 1592515493888,
+        "week52_high": 1707.5,
+        "week52_low": 1259.0
+      },
+      "news": null
+    },
+    {
+      "symbol": "PNB",
+      "yf_symbol": "PNB.NS",
+      "name": "Punjab National Bank",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 145.9499969482422,
+      "close": 148.58999633789062,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 139.63229198877676
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 116.13965003967286
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 44.6312193257006,
+          "plus_di": 27.486670809472468,
+          "minus_di": 14.856604162770545,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 7.698446,
+        "market_cap": 1707621482496,
+        "week52_high": 156.49,
+        "week52_low": 98.5
+      },
+      "news": {
+        "headline": "PNB \u2013 Rout promoted to CGM Digital Banking Technology - Whispers in the Corridors",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFdocmU0Q1VDVWN6d2NBRnRfZ003V1drNmNqN2R0a2NKMlBTc1p3QlJxWVVfWkZsaVJPUnNNVm9RdFZfTEFCY0FPQkRFd1BYejFGcFBMU1ExcWQ3TjF6UzhPSzB1cFMxSFBfdDd0bXl1OE1wdzU4dEVlTkNERk0wMjNfWVZ0clRwNTVVWVFqcWtLa2pOSlE?oc=5",
+        "source": "Whispers in the Corridors",
+        "published": "Fri, 04 Dec 2026 04:46:45 GMT"
+      }
+    },
+    {
+      "symbol": "POLYCAB",
+      "yf_symbol": "POLYCAB.NS",
+      "name": "Polycab India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 7520.0,
+      "close": 7344.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 8077.913299069178
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 8470.4225
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 28.522758335471906,
+          "plus_di": 15.668253630213067,
+          "minus_di": 25.735630363327576,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 35.150978,
+        "market_cap": 1106941050880,
+        "week52_high": 10126.0,
+        "week52_low": 6663.0
+      },
+      "news": {
+        "headline": "Polycab India faces near-term volume, margin pressure as metal prices fall - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUUtbmUta0JOSW9lZE1Wa2VON3VwQ1NWYUZqR0wzTGR6Qi1FWjVfYk9PVGt1czJVUTdnMlpOOGVKU0FRSlRvOHZFbFF4bEVKbGlrbnpJUnpJdkxqeDh1dlQ2TDBsLWpVVFZVcXlyVGhNSW1ZQ2pNTU9DRElKS1FEQzFEOE13MjZMRXZwcml6Zkt2QjN6ZnNyWmN6aUtmUW1odnV0Nk02cTZVRkdZSmhQYjlkMFN1TXM0QUQ2MEc0d0o3dC00ZzA5aEdsTU81Vl80NmkzQzY5NDNYQdIB3wFBVV95cUxPdFZvYXFSckMtM010Z3ZVNHpMcVpDQTdxcjVNeTNhSVJIa1VtVV80TzFMTXRnN3J5V2NUOC1pbnBzQlNoS3NwQ1VmcHFFOVlyeGRXUzM0c0tRUkRmaDBWbXlqZ1JHc2pGU2JqSksxZHl1WDYwY0hpUHlCTDlrOEVsNURHRlprLTZKdGo0clZSYkVZQWU2Rnh3R093WEg1U3hfS1JJOHBLZUt0ekJ0c000VC1YeFBUNlpnTU03dnVfUjRRaV9ON2Y5UGZXU2V3bWFIMmRLcUlYZDZqUVVSVnFF?oc=5",
+        "source": "Business Standard",
+        "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "POWERGRID",
+      "yf_symbol": "POWERGRID.NS",
+      "name": "Power Grid Corporation of India Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 265.8999938964844,
+      "close": 262.79998779296875,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 253.11109090339224
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 282.3390002441406
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.260933656367776,
+          "plus_di": 26.710999644210336,
+          "minus_di": 18.344154591374032,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 15.146973,
+        "market_cap": 2444198674432,
+        "week52_high": 324.95,
+        "week52_low": 242.3
+      },
+      "news": {
+        "headline": "Stock to buy today: Power Grid Corporation of India (\u20b9268.50) - BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbGtDbXowcHFZZDh6M2I2QTJ5dzNGdjZ3eEZlV21GNk1mMl9ieHZoZ1JMaTVSVXRnZGdsajk1bDU0dVhyeHJLdjdwZm9SbGVkVVBScEVkd25RWHhoOXhhNnpDQWp2d1ZHN28xd1VvUnZjYkV1WGlCbTlIUTNNU1JFMjVoY2RaNTNOeVJycno3OHYtd0s5WmNkaFQ5X29HODBTVE5RdTBsRVdzUDBhbHBjWVB0QkVScVJJMUhTdkhPLW1ROHF3Mnk2V2V2NkU5TzN2U0x2X0hoME_SAd8BQVVfeXFMTVB0cW9jOWtsMlJHQmxieVRBUWNuWW8wNXExblNMa21aTUM5eXZXWXFwek12SlRRNlR6SFdoNTdDeS1PTS1PQWd2RUkxcndnenRHeHpNekJlZVNmTTA5RE9EUXY2Zzg5cmJIdnRUeUg2OWdhbXpDMi1rMGp3YWdYUWk5Q0YwWTFqUk50TUVBb0FkVXFsTDVnTkZ0M3dNX2JZdFozdG95LTNmZDZacW5KNThSRGc0WDVVdFoyQkUxbVlLR1JuRXpFM3BkaUt0UGR0bXF5X3hITjU1cGM0b3pSUQ?oc=5",
+        "source": "BusinessLine",
+        "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "POWERINDIA",
+      "yf_symbol": "POWERINDIA.NS",
+      "name": "Hitachi Energy India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 32250.0,
+      "close": 32070.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 29133.42977952885
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 30698.075
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 19.964312558274738,
+          "plus_di": 31.343598520489056,
+          "minus_di": 16.71822808437318,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 118.60267,
+        "market_cap": 1428544290816,
+        "week52_high": 38785.0,
+        "week52_low": 16111.0
+      },
+      "news": {
+        "headline": "Hitachi Energy India Limited (POWERINDIA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SeUlrTUE3emxvdVRhT2dNcVh3TnVDdnRhb0VhNVo0Vmh1WHV2SlVLaWw0NkVqeEJjQ0NKRk1oa0pQd1VlX0pKa18wUVRJQnNza3h0YWd2UXMzbkVueHc?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published": "Tue, 01 Dec 2026 06:33:22 GMT"
+      }
+    },
+    {
+      "symbol": "RELIANCE",
+      "yf_symbol": "RELIANCE.NS",
+      "name": "Reliance Industries Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 1335.5,
+      "close": 1334.699951171875,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1292.1049172279197
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1319.698500366211
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 34.936519475216826,
+          "plus_di": 18.223242799443323,
+          "minus_di": 17.403048866149,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 22.210386,
+        "market_cap": 18057730719744,
+        "week52_high": 1611.8,
+        "week52_low": 1152.2
+      },
+      "news": {
+        "headline": "Reliance Industries set for breakout in returns after a decade, Morgan Stanley says projecting 28% upside - CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNUZpNlJlZG4tUE9fYTB3NVlyczJVVURoWC1rNUFsNXV1djJDb0I3Ylc3Qk1mSGVDR1pqMUNUbnpncGVmdDY0UDFXaElhdU9CamI1cHR0VDBXXzA0V2VpMEhxcGQ0cUhLc1Jra3J3M2JHaUNxd2tkdjhSOWlwbU9XbFRkeHhrcVhtOWQ4cEhZazlTLXpLWXRYMG1CZEFsOXo4Qi1mMFRPWnFIUFJvbVNPRW5ScU9uMXZHaFhPdG1EX0x6VzNQYjJsb2dWNVJJdmxBNGNUNENVQUg1aDA5RWdpZ05RRDFXdll2UWfSAe8BQVVfeXFMTUowR3BwdE15MWNCcUYtVGdJWnlYVHVpdmxfUTZBcTEyU3d3em1wTjRXbzN3MjFuMk1xaVNPM0ZXSXNJeHdMUDY0d0ZfTFRnYWRTV3oxa3hnZjRBeUVQSXYzSVd5a0pCa29zZlRMMUFZb1p0ZlJ2R1lrbS1QOFhFeUlfMzhfTEJ1LWpRa3AwM01MVnJBQWV6ekU0ZC1XbGlDUWVGLWt4X0ZKYkVETUp3NG9WczI4ZWI5S0NhNFlZY09zU3JyWWswRnNkSktZTExkd1BROTJUTFl0VDJSV2VmTHdMajJWdE1IN0g0ck9mOHM?oc=5",
+        "source": "CNBC TV18",
+        "published": "Fri, 04 Dec 2026 03:57:23 GMT"
+      }
+    },
+    {
+      "symbol": "SBILIFE",
+      "yf_symbol": "SBILIFE.NS",
+      "name": "SBI Life Insurance Company Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1840.0,
+      "close": 1828.9000244140625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1776.0172205289723
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1822.3284991455077
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 40.41181468950482,
+          "plus_di": 26.09435080884558,
+          "minus_di": 15.366310782400088,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 69.13076,
+        "market_cap": 1835515641856,
+        "week52_high": 2132.0,
+        "week52_low": 1607.7
+      },
+      "news": {
+        "headline": "SBI Life shareholders approve Nihar Jambusaria as independent director - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDU0d1poVnB2VVZVbEdjeVNNY2l4N2FIOUdZektmcUpCZWtZX3AwUDZjY1UyZm5ROEZOMnNTazNGVHE5VnJwWmFaOHhEM3pCaGtoRGlUeF9qd1EyRmlKOWdzY3JsWnVsWURRUEhZM2RzME1VeHV4VWJGdFVrWXd0MEkyQmJ5QlZxTDdnc01meVFkR3BUQm1sREpBeUM1RmxZSXhlR0xacUZoNEVFQlpjczBQX3o3ZE1rbzJTc0ZtMWdaZw?oc=5",
+        "source": "scanx.trade",
+        "published": "Thu, 03 Dec 2026 14:16:27 GMT"
+      }
+    },
+    {
+      "symbol": "SBIN",
+      "yf_symbol": "SBIN.NS",
+      "name": "State Bank of India",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1115.199951171875,
+      "close": 1124.800048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1082.15693419035
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1043.7607482910157
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 52.85750903139896,
+          "plus_di": 25.733466275829052,
+          "minus_di": 13.105916325582855,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 11.665977,
+        "market_cap": 10387214827520,
+        "week52_high": 1234.7,
+        "week52_low": 933.9
+      },
+      "news": {
+        "headline": "Shardul Amarchand Mangaldas & Co. advises consortium of lenders led by State Bank of India on the restructuring of ACB (India) Ltd. - SCC Online",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaS1pd29WNTNVR3lDSVpncEFjQ2xIcTJoZzhvZDVWTk1pY3EtZlluTzlWTHdFMzJQc3JWMEdsOUtETFpUOG00MTV0V0U3eWJQdktTNm5zSU5LNG5SektYdkNxTVA3dXI5NXJBRmJoVS1pQmo4YmZjT29XSWhjSXlBSzNYRmpVMkd3WS1EaEd3SEpZTWJ2TnZuNEJNOFBMYmpISXFvVUpvclZEeTJiLUp5cHJEeDl5SlU5Y2ZlV0tVOGtsdVVR?oc=5",
+        "source": "SCC Online",
+        "published": "Thu, 03 Dec 2026 10:30:24 GMT"
+      }
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "yf_symbol": "SHRIRAMFIN.NS",
+      "name": "Shriram Finance Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 915.0,
+      "close": 898.9500122070312,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": true,
+          "value": 989.6296814921293
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 997.0525006103516
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 21.900117303712392,
+          "plus_di": 21.52833093599289,
+          "minus_di": 28.629368324260998,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 15.0594635,
+        "market_cap": 2115592519680,
+        "week52_high": 1153.7,
+        "week52_low": 810.1
+      },
+      "news": {
+        "headline": "Shriram Finance Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QUGxXajY4ZjZ5aXZyTTF0cmxuSXYyMnVZT05BZHhFVHBIZHpSMGxyR3VoWF9DdndwNGkzLXBrT3ZFaXVXS3RyMkFKektDZmtfcWFoTXJuZ2VxZHZIUUx2cHdESXdWQW9FWDc5OXNzQkg?oc=5",
+        "source": "Revelio Labs",
+        "published": "Tue, 28 Jul 2026 12:23:09 GMT"
+      }
+    },
+    {
+      "symbol": "SIEMENS",
+      "yf_symbol": "SIEMENS.NS",
+      "name": "Siemens Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 3769.0,
+      "close": 3669.699951171875,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3383.1081792359814
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3606.9855029296873
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 15.334277084276062,
+          "plus_di": 20.033804617207128,
+          "minus_di": 15.725329793397922,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 88.7757,
+        "market_cap": 1306641825792,
+        "week52_high": 4149.4,
+        "week52_low": 2826.0
+      },
+      "news": {
+        "headline": "SIEMENS ENERGY INDIA LTD Share Price - Live NSE: ENRIN Stock Price & Chart - Upstox",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16LWNkRXY1eERfU0FxcWpWYUp5SklrOTRXYk0zSGxuZUF6TE1ZVVZEbm9rTXFBRXpFbnNjZEVDMkN2Y3BweGp5MS1Nc05jeGhGRXhzcERaaFg3VEU5eVZLZHgySS12UXFFRlVRTFJGUkw?oc=5",
+        "source": "Upstox",
+        "published": "Tue, 01 Dec 2026 07:22:55 GMT"
+      }
+    },
+    {
+      "symbol": "SOLARINDS",
+      "yf_symbol": "SOLARINDS.NS",
+      "name": "Solar Industries India Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 20510.0,
+      "close": 19870.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 18740.238724261224
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 17597.24
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 17.431203825287728,
+          "plus_di": 31.843215408245023,
+          "minus_di": 22.033426857141723,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 78.429825,
+        "market_cap": 1797132517376,
+        "week52_high": 22700.0,
+        "week52_low": 11646.0
+      },
+      "news": {
+        "headline": "Solar Industries India Ltd is Rated Buy - MarketsMojo",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjltUEFYUjB6VUhjMDhzSk5DU0NZbUN4N3gybHhrc3pjdHFDelhybDExMzA2U1FRVktqenRRVl9Bbks5ZTMxV0xqUl9xcDVfM2hpcmN1TGZ4YWFvTjg0U2s3bDZoczhoY1AzcVVBOHMzYnF1YUdJSm1KTUZxMEhuLWhwSlRGRFVWYkVEQVZzTWE4QjRhYURGT281LUNYRVNSdW8w?oc=5",
+        "source": "MarketsMojo",
+        "published": "Tue, 01 Dec 2026 14:29:43 GMT"
+      }
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "yf_symbol": "SUNPHARMA.NS",
+      "name": "Sun Pharmaceutical Industries Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1909.0,
+      "close": 1891.300048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1797.6109662526126
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1832.0780023193358
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 33.861147175206035,
+          "plus_di": 25.958948599961733,
+          "minus_di": 12.747028165292337,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 41.276737,
+        "market_cap": 4537862062080,
+        "week52_high": 2046.9,
+        "week52_low": 1583.7
+      },
+      "news": {
+        "headline": "Sun Pharma Aflibercept Gets CDSCO Panel Nod for Wet AMD, Diabetic Retinopathy, Other Eye Disorders - Medical Dialogues",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU1wZXNCVGQ3UVgzZlBhcnIxQ1MxaGFnU0Q5YzQ0cFNBb0psQ3BFamFGMGR4YXU1dXZJZDBNTVg2SVdwaDZqdlpGWl9kSlFjQjliNWpwcHFDdzZ0TGVGY0hrVy0xQlRSQ00tTWp5bXF3Vy1uZVo3VEJXTXRmMXBNblNLT3BrTFA5d3RsNWZxTGVYU2dNR0RJT2NoM0ZOZDNoMDdmVV9iemNpS1RpYTQzSDhMVVFoSUtaZVZEblZvUk10TXV4VXpxX0lFcTN0aEdPbHlQbXMwaUFUNWJ4bEVoai04dFA0RFnSAewBQVVfeXFMT181aE8wTzV0UWlwZDhFX0loMHVORy1IT3dtVnV5blRES1dNMU40R3JPekdJYWZsdnJwTzBnLTd0ZFgxQ0pLRGJEOTFuUmtDdkxzYVZHUE1Kd0k5RXRIRUF6NXpSOVc0ZDNiSHZ1cWJlNXFISzlMVExXa21vcWFqb05qNHdsN0xOV3F1cHZZYWFaT2JRVHdFR2dNbTBqbldKbDVSc3hXekVIdlI3RGNlaUwxVFQ1b2ZPSWV3U2ppcEVBT2VIODBFQlE3LTBsaFhmZDhIa0xLZWk5VkRZcWtDb0FrVjNLS2lqenZNNXM?oc=5",
+        "source": "Medical Dialogues",
+        "published": "Thu, 03 Dec 2026 12:45:14 GMT"
+      }
+    },
+    {
+      "symbol": "TATACAP",
+      "yf_symbol": "TATACAP.NS",
+      "name": "Tata Capital Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 340.5,
+      "close": 337.75,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 326.3347991290804
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 337.83074996948244
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 23.45330957490793,
+          "plus_di": 21.200988449442157,
+          "minus_di": 17.489690961982376,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 23.994314,
+        "market_cap": 1423555428352,
+        "week52_high": 390.2,
+        "week52_low": 296.0
+      },
+      "news": {
+        "headline": "TATA CAPITAL LIMITED Share Price - Live NSE: TATACAP Stock Price & Chart - Upstox",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ud3NQYjZOWi1SSkU2ZmtMcnVGTUtjVTNEelZkVl96SmdNWjFaQ1psRDk0ZExjRkIyNzJEMEFaZVl4ak16SnBJRTJ3bU9GaS1BU3FYY0NxbFRmN1NEdjFHNFN3WUUtb3JPQ1NN?oc=5",
+        "source": "Upstox",
+        "published": "Wed, 02 Dec 2026 23:36:47 GMT"
+      }
+    },
+    {
+      "symbol": "TATACONSUM",
+      "yf_symbol": "TATACONSUM.NS",
+      "name": "Tata Consumer Products Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1130.0,
+      "close": 1116.800048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1085.9779821913917
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1088.4322479248046
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 37.21395242706346,
+          "plus_di": 22.57100233451897,
+          "minus_di": 14.221510810526862,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 65.05533,
+        "market_cap": 1105509089280,
+        "week52_high": 1282.7,
+        "week52_low": 916.0
+      },
+      "news": {
+        "headline": "Tata Consumer Products gets partial relief in \u20b9790 cr of tax adjustments - ET Manufacturing",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSVFkUHA4MF9zd3ItS3F2bGdLd3hwUm1pQTdyZ1c3UnJEUzl4NndPWTVSdVl3VW8zUG9tM3d4Smh2UlM0UThwYXVYQkM2dVYzeE9hZjlKZjZpM3REU3ZWYVYxS1dmSEpfQjROdllld0lIOXJUaW5fZlpJNGczeXJyVW5VZlEzRFI3T3h6Vy1NUlRRLXlMZ3hzUWdzRms3U1djbmtyRm0xNnpUTFBxZkxDVmFlWVBveEVDXzVsVGI4Z1J3YjRHZFBlRHEtZGhxcF9ORTJuQUNsN0Z4d9IB3wFBVV95cUxQQzVZRDlxcU5QY3BfU2wwYlJmb29CLTc3dWJadEpNMTZDZnExRGh6NzhEX04xMVAyVWhpaGZUbXJodF9CUXM5WS1DdHZXdmpmU2dVdkNaMTEwcG1nZUVBRFpYbTlwZDRTOE9ncmFZOXhnbnZCeEhxOEo5OVloNE5td002b0FuX0RibktjVks1SkFvRkNzTjJxV0sxaHF4bUpzXzh0WklSUUZXUS15VGdrc3BMd2stWEtoQ19rNjdyNXdnUF9lZWZnSmdrZ3hsWjRWTmNzRk9NSXNvSk1MdVk0?oc=5",
+        "source": "ET Manufacturing",
+        "published": "Wed, 02 Dec 2026 16:16:24 GMT"
+      }
+    },
+    {
+      "symbol": "TATAPOWER",
+      "yf_symbol": "TATAPOWER.NS",
+      "name": "Tata Power Co. Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 327.0,
+      "close": 322.3500061035156,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 347.40115726105864
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 380.2762498474121
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 24.675118159053483,
+          "plus_di": 14.349682176013363,
+          "minus_di": 27.20943103466639,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 23.924334,
+        "market_cap": 1030496976896,
+        "week52_high": 464.9,
+        "week52_low": 319.1
+      },
+      "news": {
+        "headline": "The Tata Power Company Limited receives 330 MW SJVN LOA - Multibagg AI",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOE8xdndyWVYxektqRm9Tdkw3NzVqZ2hYTlNsTko1UVlnMFRXYnk3aTZkM0V0b2oxVGgyZlBkd3JkcURjNWd1akFFc2NEWUs5aVpRb1g0UHJKSUlHbUZ1RDhqNVFKUk0xUkR2WXhYU2lXakFzdXRTVVViMGlZa25qX0ZQMGk3NmF0MGdwZDF6TG1uMzZiSWxLU0F5Q0NLaVVxNTF6dDNOOXVCdllURXNHS2pmQVlObTA?oc=5",
+        "source": "Multibagg AI",
+        "published": "Thu, 03 Dec 2026 08:33:01 GMT"
+      }
+    },
+    {
+      "symbol": "TATASTEEL",
+      "yf_symbol": "TATASTEEL.NS",
+      "name": "Tata Steel Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 161.0,
+      "close": 160.0800018310547,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 173.9354844764378
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 191.9387004852295
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 29.25930530842622,
+          "plus_di": 14.78304063408344,
+          "minus_di": 34.552646430023245,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 17.259699,
+        "market_cap": 1997615005696,
+        "week52_high": 224.4,
+        "week52_low": 156.7
+      },
+      "news": {
+        "headline": "Tata Steel scraps \u20b928,000-crore business transfer, scales back APL Apollo deal - The Hindu",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT05acXdjUTlaRW82VmdqNUlBWHhRblRxSGNwd1Y2b0dXQ25BUTBHTUFyQnRISzZXT2tqTU02S0FWeWRRSEczbnpNUkwySDlyLWY3U2poTzhpbkxKQnk0YnlUd0IzTGpPVjlBNXRoSkp2Y2ZJNktSVVRJXzNIVnFUTjVKYklsSFdYN3V4dHpfTGFCemgxSC1ISGZHN3prVF9qcm5lY2ZOS0NzRGFjR2FaUnBMQnFjWkdlR3BIQmtLX3FXdzRpWmR3RdIBzwFBVV95cUxNLS1yck5RX2taS0hvbTRfbUVsZFRqUWoyYjl0eUVnd1ZYS1V6dFgtNUtMNTRPb0tVWVNIRGVJbjB0S1F3UDZETG1qeXBMSmhxN2daYXg0czRGUFZxTXdONmExZHYzTTd2bGs2ZzJqamwwa1lVZzIzY21FN1JUeWpicTB0UzF3WGkyOUZ5dUpEUnFwMko0V1RNM3k5bXdNeHFqdDl4c3M5dmRuZXBObFdyNk45akplRm1uVDdlZWtiU3NnSXRpckdrM0lMeEFiZXc?oc=5",
+        "source": "The Hindu",
+        "published": "Tue, 01 Dec 2026 14:54:15 GMT"
+      }
+    },
+    {
+      "symbol": "TCS",
+      "yf_symbol": "TCS.NS",
+      "name": "Tata Consultancy Services Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": false,
+      "open": 2520.0,
+      "close": 2541.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 2367.220762349054
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 2356.869996337891
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 24.386028466787174,
+          "plus_di": 23.334335793500852,
+          "minus_di": 17.390107119474756,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 17.958275,
+        "market_cap": 9187410051072,
+        "week52_high": 3350.0,
+        "week52_low": 1976.8
+      },
+      "news": {
+        "headline": "Tata Consultancy Services slides Thursday, outperforms competitors - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLW5fQWZERmMzR0czT0JEd0ZPZFM2V0ZmcnBGcTJYYUpINTdGTWtHWksxbHlTWnVlV0ZzRHhkZjVYaDV0YzFTWVBuYzNIMTZ3dHdvdkQ0aGtIQlE3ZDV5WkJfcktZS3N3LWRGRTIyRURvR3V0VXAzTE5mN0xyM0JnUDdmUjluU3hDallTWmNYeElWbFVRVWZIMGhpSW1aVHUtVXRWanVQRnB4aTZ6N2NSNUNFaVZfamN4dXlhMWdsbEpxbkdYUmEySnRYaUlabS11aF96T1J6aXZpeFk?oc=5",
+        "source": "MarketWatch",
+        "published": "Thu, 03 Dec 2026 10:33:00 GMT"
+      }
+    },
+    {
+      "symbol": "TECHM",
+      "yf_symbol": "TECHM.NS",
+      "name": "Tech Mahindra Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 907.25,
+      "close": 909.8499755859375,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 848.1484166004418
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 770.2565005493165
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 26.875911583325493,
+          "plus_di": 23.79545816365802,
+          "minus_di": 14.217056941785676,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 29.577236,
+        "market_cap": 1698104737792,
+        "week52_high": 952.45,
+        "week52_low": 652.05
+      },
+      "news": {
+        "headline": "Stocks to focus today: Tech Mahindra, IEX, Dr Reddy\u2019s, IREDA, Refex Ind, NBCC, TVS Motor and others - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV1Z0SVQ2Wkd0ZjhoazNqcGxLTF9NTjdQcEFKNUlKempyZGF5SmlqYjlWZEhFNGJvYTVFb3J1UXhEOFZkdzhWSlhVS3FYTTBXVWFreDh4bWF6UGRianFtb2JIb0pJRGZ1cU1xdWdJZDBmRVk4RVY1RFNUdGFmdkx2ZHJnWDRQc3hjaDl6SlpGT1NLZ3hFQkxmQVRHaDRUNm5wRXF2Y1ZZT1RHcUhTZXRqc2hra1BHeEdZZERXVlAtQXozQml2akpwcTZUT0xmeUFQNTg0YjRlSndObjFKSjlXTTdZMA?oc=5",
+        "source": "TradingView",
+        "published": "Fri, 04 Dec 2026 02:10:00 GMT"
+      }
+    },
+    {
+      "symbol": "TITAN",
+      "yf_symbol": "TITAN.NS",
+      "name": "Titan Company Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4639.89990234375,
+      "close": 4578.7998046875,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 4955.318755738119
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 4517.179008789062
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.469532970949647,
+          "plus_di": 19.439182168702555,
+          "minus_di": 24.290616939485794,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 57.607952,
+        "market_cap": 4060163604480,
+        "week52_high": 5186.7,
+        "week52_low": 3751.0
+      },
+      "news": {
+        "headline": "Titan Company Share Price - Upstox",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaEdJb1pERXM5Z3lpRHpvd0FueUNpN2V0VGsxc2p6bkhJVmpaaEFHUklFc1dOSUJiMkVBd1RkcmVXQW03aThSdktIMjgwaGtPUGRrWGJDMVN6c0tldTlSc09USm1sRjR0dFE1Ng?oc=5",
+        "source": "Upstox",
+        "published": "Thu, 03 Dec 2026 05:42:05 GMT"
+      }
+    },
+    {
+      "symbol": "TMCV",
+      "yf_symbol": "TMCV.NS",
+      "name": "Tata Motors Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 414.25,
+      "close": 419.6000061035156,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 409.16992556476106
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 428.7057484436035
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 19.098371564500525,
+          "plus_di": 21.71230856127394,
+          "minus_di": 21.96960687745161,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 24.979168,
+        "market_cap": 1545500098560,
+        "week52_high": 509.0,
+        "week52_low": 349.35
+      },
+      "news": {
+        "headline": "Mahindra Last Mile, Ashok Leyland, Tata Motors take the crown at ETAuto EV Awards 2026 - ET Auto",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORDlxdEVta0RaeWtqdmlhVnVjR2ZJcldLMDA2Uk5hY0VEM0J0Qi0xeVRETFlzZ3JrUzZUMFY1MGF1aGhjNVk5WVhFX3lpbFlwSUhDNTdjLTlYYThjMW5QTkJHVmdlajdzZmEyYXVBak9EZndlSk5zSDkwU2FvakdkNTJaMlphLU9sNjNmajVXSkRDVXh1R1JoY2hsV29SZE50LTNyYmtub1p1MUp3UHBoSWxvMzdoVXg5U09DNjIwR3NYbUlHcFV6T3RJVG4zbGxTLW1lTkZZVzRQNlFHNE5yd3VOU3rSAeoBQVVfeXFMTnlSdHpZNkctMjc1SVRHOEFtVV9QVXRkZTQwa1QzY1E1cWgzRjNLOW1TaWRVS3VYTUNGdlFKRV9CeDNqbWJCMU8wX1J0RXJNanpzd1BCRlVfdjlqckJVdEQzYzBQOGF4UERlSVdqVS1vNG8teWNHcmthWGlQcmM3dlZWVGhwZXlXZThaU2VCenRjT29FREZTemFMS0wtTk1oYUxnRUdCLXhKaWd3djdsZTFXTmFwQUVlX3EtMXJIZUE0b21Ja1hCRFJsN2lReHdUWEFvakdiTllVenROLUZic0U0T0o3NkNGdWRn?oc=5",
+        "source": "ET Auto",
+        "published": "Thu, 03 Dec 2026 05:15:06 GMT"
+      }
+    },
+    {
+      "symbol": "TMPV",
+      "yf_symbol": "TMPV.NS",
+      "name": "Tata Motors Passenger Vehicles Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 260.0,
+      "close": 256.70001220703125,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 281.8561801496067
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 327.266750869751
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.5549902073867,
+          "plus_di": 22.441852007291853,
+          "minus_di": 30.8323735388082,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": null,
+        "market_cap": 945437671424,
+        "week52_high": 408.0,
+        "week52_low": 251.5
+      },
+      "news": {
+        "headline": "Tata Motors Passenger Vehicles sales surge 5% to 62,158 units in November - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcTJKaTM4eVA3X1AyTVg1eXhNWHJsVVdSUm54VFZBX3huX3lWMWw3MzV6NjFseW9UZlM3ZlpSZlRydk0ySkoyenVuLUlFUzhjYWhEN0tSMzE2MmxWWWtRa3ItN2VZZWdsU3pMenVmYm1JWTY0VmUwb2pGS0dlaVVoOG56VXBoOE9ETUZwVHg0aWVTQXhTVVZJbWlkWU9GWGFFbHR2QkZ5ZzNfVm9CWlVpdWp4N1d4YmZTT0VSbHZFdUFqcnJPcjl0eS1sY01Pb053RWxlaWplbTjSAd4BQVVfeXFMT1lnVmljOGYxX0l0RkZXVVlORnA2Q1ZqUDhCMF9kQjVTakdielByUGRvTng0cXBYcjZER1A3WnB0RDV6Y0ZBOWpnd2NBS3FOenNIeVEzQ2tmNl9DVnlZT0dWMjlDblpEczVEZWFtckhQdkhnLThNRjRiMnZkVzJIRm03TVZmQTdSR0tRYk9QYUpNOENXMG4wZVZ6c2Y5RjVhV1FINzhqRjVsY2dNQ3VhY2pYaXZUOERDeVUtTm9pOWFEdGE5SElzYnNkZXc4a2d1TVNvVUdSb2VObWY0UGl3?oc=5",
+        "source": "Business Standard",
+        "published": "Tue, 01 Dec 2026 09:35:52 GMT"
+      }
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "yf_symbol": "TORNTPHARM.NS",
+      "name": "Torrent Pharmaceuticals Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 5067.0,
+      "close": 5003.5,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 4728.711715648612
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 4600.632503662109
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 31.600810287576937,
+          "plus_di": 27.339397844909794,
+          "minus_di": 9.532664743178927,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 84.56081,
+        "market_cap": 1904121610240,
+        "week52_high": 5250.0,
+        "week52_low": 3695.0
+      },
+      "news": {
+        "headline": "Torrent Pharma Schedules NCLT Shareholder Meeting for J.B. Chemicals Amalgamation - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWTE0eTU1eXRoYnJUSzcxaFFnMjNZZFpSWjN0QWVCencxSm1CYzJZVVA2eEZwS1dEeDJ4MzdQczBBYk5lSkR2OGFQdVBndlBnYW93S1J2RG1heWpsWFAxN2x1eXFLelUwSThna00xMXIzMGVTN0V6VlpMV2pQMUVNcUhFekp4RUd5am5CRVdRek9YMXpzU01GNkoxSVhydkdfb0JYWk5BZ2RTeHh5RlZxWHpqWGFDdS1Mc2hTek4zcllJal9aWjZLYmpXdw?oc=5",
+        "source": "scanx.trade",
+        "published": "Sat, 28 Nov 2026 05:01:05 GMT"
+      }
+    },
+    {
+      "symbol": "TRENT",
+      "yf_symbol": "TRENT.NS",
+      "name": "Trent Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 3439.89990234375,
+      "close": 3316.300048828125,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 3148.9856643851053
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 2851.732169189453
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 44.25570696526679,
+          "plus_di": 29.37927070210598,
+          "minus_di": 10.642155844368036,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 93.27708,
+        "market_cap": 1768198242304,
+        "week52_high": 4338.4,
+        "week52_low": 2183.6667
+      },
+      "news": {
+        "headline": "Trent Ltd schedules analyst meet with Bajaj Mutual Fund on Dec 10 - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmYxYkFfVWQtNkR3b0xBMEE3UV85OVc2eHVpTExsWEhoc3NVemctRzlkUnk3UWNTTmh1UXRQQjREYnhZazkyRVJ6UTJTc29LdGdkYzlPZ1gxUzJTNkZ0MThfRTdRVXkwNzhXUHEwTUZOaVhxUlRGSFNZaml1c0NDNjdOaE5jalpfVlVOc3h0VXk5UW9qcV9TOW0tdm5ZWGp4bS1FNzdFcklyOHBZcVBYaXp6VFo?oc=5",
+        "source": "scanx.trade",
+        "published": "Thu, 03 Dec 2026 12:29:51 GMT"
+      }
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "yf_symbol": "TVSMOTOR.NS",
+      "name": "TVS Motor Company Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 4409.0,
+      "close": 4365.10009765625,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 4234.636456993998
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 3882.010500488281
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 20.902543545315,
+          "plus_di": 13.82299226704751,
+          "minus_di": 22.18370098050979,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 54.709938,
+        "market_cap": 2075027832832,
+        "week52_high": 4636.1,
+        "week52_low": 3228.0
+      },
+      "news": {
+        "headline": "TVS Motor enters into West Africa with its EV TVS iQube 3.5kWh in Sierra Leone | EquityBulls - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5haWZtVzdLcDZLdkl1akZIcGtoZkozNm1ULU01RGZqZzVkQi15Y0xYbDA0RGdSTmJ2N0FJ?oc=5",
+        "source": "Howl.Link",
+        "published": "Thu, 03 Dec 2026 16:09:57 GMT"
+      }
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "yf_symbol": "ULTRACEMCO.NS",
+      "name": "UltraTech Cement Ltd.",
+      "in_nifty50": true,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 12248.0,
+      "close": 11981.0,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 11962.725913143373
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 11610.135
+        },
+        "adx": {
+          "direction": "bearish",
+          "adx": 40.887552151629116,
+          "plus_di": 19.583219662454006,
+          "minus_di": 23.093737212324104,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 40.061527,
+        "market_cap": 3522893971456,
+        "week52_high": 13110.0,
+        "week52_low": 10325.0
+      },
+      "news": {
+        "headline": "UltraTech Cement Limited Falls 1.51% After November Rally - Multibagg AI",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWQxWUZZX1MzZ1kwY01ablBwa1ZVamk5dkZVcFdCVGFSbFNYSlNTWjNLTmppZGRXOVpuT2NmamJhLTBMZUVLV1dReTM5WDhJZXMzV0tGeVdKTElUOVJJRkVoUjdsXzV0RkRxN0phak5WMXBqakJQX1Z3cUFDMm9TNE5ZcEU0Yjc3VkdjZWJ5YVFsaDBDWERFeXBvZjhqNkotSmlBRWJxLWk?oc=5",
+        "source": "Multibagg AI",
+        "published": "Wed, 02 Dec 2026 10:00:40 GMT"
+      }
+    },
+    {
+      "symbol": "UNIONBANK",
+      "yf_symbol": "UNIONBANK.NS",
+      "name": "Union Bank of India",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 207.1999969482422,
+      "close": 207.5800018310547,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 196.956499930757
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 179.6406999206543
+        },
+        "adx": {
+          "direction": "bullish",
+          "adx": 44.678552711936405,
+          "plus_di": 23.321487112645816,
+          "minus_di": 14.081971104175965,
+          "strong": true
+        }
+      },
+      "fundamentals": {
+        "pe": 7.073329,
+        "market_cap": 1583133491200,
+        "week52_high": 219.72,
+        "week52_low": 145.87
+      },
+      "news": {
+        "headline": "Bank strike on December 3: BoB, Union Bank and others may face disruptions - Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMjVwSjNGTHp6NUVPMlR0U3JxNGd5R25mYmozcXVyWHh3dk1BRVhVSGlVWFIxaG8yc3NTZUJHcWNWbEl6QkhBdXZYLVlNWGVjd2htRV9Mdmh3Z2NhWkswNlprLTZNbmtzNzVNUWhUV1BlbGNtVFpNcEFSbUg2RUQ2LVdKUG9FREZseHRESGRTT3RtbFZWZ0hhNEphWjRiWWZHYUw4YllUdGg3UTJBLXZISHhwem5tTFpqTXVtZ1JhdW55enNsd1IwcTl6UlhJZEc0NVdyY0JRaGhBRHfSAeABQVVfeXFMTndvSkpjM3VLOUxOaUt4dGYxVHBvXzMzSDJLdFk1T3ljVUplUlk2NW83d2ZhNUpjUDVicm5HMV9uc1hfdjJiM2FvME14TTIyU1U4S05fUmY3V3JQSWxJY3J1dTdDMUY1RTY4alJQdThxQzRENlI4NnprOWE0azIzSXMzMVFHVmdrdHZnTUJ1V3g0bDI5ZjN0c0xycEJfY3VGUW1XMkxqVmZuQzU3M0ZaTHVDR0VNbVEyQzFXMWxlTUgwcTU2YTFVN19jM1VWcVVZZlEtcHdQd1pnR09XSklJN3Q?oc=5",
+        "source": "Business Standard",
+        "published": "Thu, 03 Dec 2026 04:59:58 GMT"
+      }
+    },
+    {
+      "symbol": "VAML",
+      "yf_symbol": "VAML.NS",
+      "name": "Vedanta Aluminium Metal Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 394.0,
+      "close": 393.75,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 349.9859587259057
+        },
+        "trend_200d": {
+          "direction": "neutral",
+          "sma": null
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 16.57458823525765,
+          "plus_di": 30.16336735923417,
+          "minus_di": 14.528409992866894,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 23.731928,
+        "market_cap": 1538042101760,
+        "week52_high": 537.0,
+        "week52_low": 334.0
+      },
+      "news": {
+        "headline": "Vedanta Aluminium increases renewable energy use by 63% in FY26 - AL Circle",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1NEQTBZMlI4Ui1hN3JSdmhicEJPaDRYSXFLd1dHZFJieUZpajFMR1BHUXdhSXotaTIwbVVNVWNXUFFXZ2NnaE0tc08yMHd3RndkdmRaYVRrYmRhVW92NWFDYjdLazR0XzVwM2dKU0dqQ1NKUno0eHktMEJXSTZiSF9DalZQdTZveUE4aFpSalpkVUtySEtBWHBOakVRSG9r?oc=5",
+        "source": "AL Circle",
+        "published": "Thu, 19 Nov 2026 08:00:00 GMT"
+      }
+    },
+    {
+      "symbol": "VBL",
+      "yf_symbol": "VBL.NS",
+      "name": "Varun Beverages Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 427.20001220703125,
+      "close": 426.3999938964844,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 399.30946460299015
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 453.7947496032715
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 15.446782844173407,
+          "plus_di": 20.88008086141491,
+          "minus_di": 17.841408150159797,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 147.22414,
+        "market_cap": 1444180918272,
+        "week52_high": 555.8,
+        "week52_low": 381.0
+      },
+      "news": {
+        "headline": "Varun Beverages settles disclosure violation case with Sebi; pays \u20b922 lakh - ET Manufacturing",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNDhVUld2di0zckhpdzN0N2o2Z1RfeTgwbWtBODlVTmtkWFdnUDBkR2N1QkRPU3IwT0NZMG03c0hqNDQ1LU5WTXNMZnJUWE4wSWdPYmwySDJPSjZINU84MXMzNUJRU3VUSW9yVUJJTGYtcWFReU5fdTRKdjVrX2tFcHBOaUlaMU0zWnh4VUg0aWRqMGMtbl8xSUVFWVl1REFsNWdjOGNON0lQYkNWVE5tWC1qbkpHWHJwWElkSURPSWx5dTNWbVU2MUMzdjFGcXFxTjRtZGVOYS1TNEFlUVprWlI4WlRoQ25X0gHuAUFVX3lxTFBfRjJIb0pwUkIzaG1Ia3A4QW5QLWZjckEwV1dfZ0lyM3dXMEtzNlFUSmYyY2Fabjl5X2o5ME5DejFhRTk4d0I5bF9LdTNIWkxxTkdyek1rRHZrb1NCN0JpRzRpR0xZM05pZHUyVGltS2NpOEdCRGZCLTVCOVVCX1VlWmNab0VlVTNCdUxkR2hYRk5iMWlEXzIxZE1kNEtWejNZTFJCV3paa1RBaGFSMXRUek1QMDdBTDRNbmZHQUhBM1IwSXk0TzZhanB0bXk3TmJQaUhFLTJEUkNDUHlfemJ4cy1EU0g1UzF2SFdUNUE?oc=5",
+        "source": "ET Manufacturing",
+        "published": "Tue, 01 Dec 2026 19:18:45 GMT"
+      }
+    },
+    {
+      "symbol": "VEDL",
+      "yf_symbol": "VEDL.NS",
+      "name": "Vedanta Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 240.0,
+      "close": 236.6699981689453,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 254.923328518772
+        },
+        "trend_200d": {
+          "direction": "bearish",
+          "sma": 385.6146994781494
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 16.95464345219549,
+          "plus_di": 23.508985198250162,
+          "minus_di": 32.39557353957418,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 8.288967,
+        "market_cap": 924071297024,
+        "week52_high": 795.0,
+        "week52_low": 221.6
+      },
+      "news": {
+        "headline": "Vedanta defends ore transport, cites compliance and livelihood impact - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOcVQ1eDVtTERRQy01aHFfZ1pLbHF4TlBXazBDY0s5c1ZubDFJbld2ZlJER3pTWXM5bmVjZGRKNkZ3dzN5NFIxdFQydmlIcG5BNVA2Z2ZlOGhGa3VpTFBfMHBRcDAtWmhPV25xbXdkcUxSYWVNNkI2UkxCa010Z19fQkhqaUF6R3J4S1l6ellWci10YjJ5R0FBMVg0OXRvTXMwZDcxRHZPWEE2TFM2cWtmX0dleC1pLWIwN0U4SjE2WDZDRVBpX2ljYXoyai10TGlRZHFLeC1PeEp6dlhwZGRnOHRRYjJuZWkyblZHTmVJSHNjUU5NOGZPNVVibVBMZjl0Q2Vjekh1OGVxRkF0REd5a3diYUZvM2NnVl9ORm1ldVdIY3RxSlHSAdsBQVVfeXFMTl9zMXRFVFFMQ1dZUlpWYkpRMmppSW4wZlZneUhjSUZZbnlIQ3cwWFlzb3NZTXprTzlIQU9hQ25JSFZGMVFSNlhLbHQ3RzdhU2pfd2xJVW1jX2t6RTRtVVFsanY3T29zVEZHSlc3bzd0VUpJbGtDMW9KZE96cUgzb0tTOHJQeXN2bm9vSThBc3FfQmk0ZVc0bVlyOHB1LUxLdERuZjRoeTUwZTBmR3hYeTk4VXN2bnc5eHhIQWFGNWJsS0l6TTI2dGgwNmlYaUh0dzZoMjRmMU81ZzB3?oc=5",
+        "source": "The Times of India",
+        "published": "Thu, 03 Dec 2026 21:57:00 GMT"
+      }
+    },
+    {
+      "symbol": "WIPRO",
+      "yf_symbol": "WIPRO.NS",
+      "name": "Wipro Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 192.0,
+      "close": 192.66000366210938,
+      "signals": {
+        "supertrend": {
+          "direction": "bearish",
+          "flipped_today": false,
+          "value": 196.8607611362981
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 187.52749961853027
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 23.593064734126614,
+          "plus_di": 22.437517625103414,
+          "minus_di": 17.13154285176037,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 15.31424,
+        "market_cap": 1904624271360,
+        "week52_high": 273.1,
+        "week52_low": 156.79
+      },
+      "news": {
+        "headline": "Wipro leases 10.5 lakh sq ft Bengaluru campus to InterviewBit for 30 years - PropNewsTime",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3Z5SEl5WTR3ZFVTOUtIZ2lMTjVsVXpfMGJyT1NfMWU4c1BPUmxWNmNnaTFjWEVnYS0xQlRuc0F5ZXlEQUViYk41OTFyV05SRUxPWVhHcWV6TWFfSW10VFh0OTUwdkwtRkVHSVJrRkQ0THgwRGZQY1p5aDMwYi1BT01RZWo0TlRiaGhfUTRrdHhCSjdDUm4tNlVvcFI4dEpkQTlWb1NKMnJ2RGpzU1QxZkt5b2ZmZ2MtUUpDdmIzd1NZUWZX?oc=5",
+        "source": "PropNewsTime",
+        "published": "Thu, 03 Dec 2026 14:17:17 GMT"
+      }
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "yf_symbol": "ZYDUSLIFE.NS",
+      "name": "Zydus Lifesciences Ltd.",
+      "in_nifty50": false,
+      "in_nifty100": true,
+      "new_to_index": true,
+      "open": 1204.0,
+      "close": 1176.0999755859375,
+      "signals": {
+        "supertrend": {
+          "direction": "bullish",
+          "flipped_today": false,
+          "value": 1141.89284162157
+        },
+        "trend_200d": {
+          "direction": "bullish",
+          "sma": 1066.795500793457
+        },
+        "adx": {
+          "direction": "neutral",
+          "adx": 8.242295032550539,
+          "plus_di": 17.338199817957626,
+          "minus_di": 22.114474184207282,
+          "strong": false
+        }
+      },
+      "fundamentals": {
+        "pe": 28.102749,
+        "market_cap": 1173164261376,
+        "week52_high": 1266.6,
+        "week52_low": 835.5
+      },
+      "news": {
+        "headline": "India's Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZjhESklKMFM1dlVLV1hDMkpiVjM1NFBIcDdFS2hmVzdtTkVTOGg1Q3BlRjVncklmdHpDYzNZWU9CWldJbDhJUDB1R1UyZkRPcnZtUlpSS0JfcjhHTGwwUFBaZ2ROOS1tY0RubWlITW5RYUd3Y1BueGtLTVk3VkNyQTFFanZfWGVLM2ZidnVtTWZNTUhUUHJuOU1MODhtVWlERzRjM2pKdnU4QjQxNTh0cnJxSWEzNDhlWEM0aVY5eTU?oc=5",
+        "source": "Reuters",
+        "published": "Mon, 30 Nov 2026 08:05:41 GMT"
+      }
+    }
+  ]
+}
