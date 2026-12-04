@@ -6,12 +6,13 @@ import { combineVerdict, combineVerdictPrev } from "./verdict.js";
 // bar's state, so this is computed from a single snapshot — no history needed.
 export function bucketStocks(daySnapshot, settings) {
   const { decisionIndicators, method } = settings;
-  const out = { BUY: [], SELL: [] };
+  const out = { BUY: [], SELL: [], NO_UPDATE: [] };
   for (const s of daySnapshot.stocks) {
     const today = combineVerdict(s.signals, decisionIndicators, method);
-    if (today !== "BUY" && today !== "SELL") continue;
     const prev = combineVerdictPrev(s.signals, decisionIndicators, method);
-    if (prev !== today) out[today].push(s);
+    const freshCall = (today === "BUY" || today === "SELL") && prev !== today;
+    if (freshCall) out[today].push(s);
+    else out.NO_UPDATE.push(s);
   }
   return out;
 }

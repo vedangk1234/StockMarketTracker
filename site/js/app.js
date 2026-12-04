@@ -43,12 +43,12 @@ function cardHtml(stock) {
   </div>`;
 }
 
-function bandHtml(title, cls, stocks) {
+function bandHtml(title, cls, stocks, emptyMsg) {
   const count = `<div class="c">${stocks.length} ${stocks.length === 1 ? "stock" : "stocks"}</div>`;
   const header = `<div class="band ${cls}"><div class="label"><span class="star">●</span>${title}</div>${count}</div>`;
   const body = stocks.length
     ? `<div class="grid ${cls}">${stocks.map(cardHtml).join("")}</div>`
-    : `<div class="empty muted">No new ${title.split(" ")[0]} calls today.</div>`;
+    : `<div class="empty muted">${emptyMsg}</div>`;
   return header + body;
 }
 
@@ -59,8 +59,9 @@ function render() {
   });
   $("#content").classList.remove("center", "muted");
   $("#content").innerHTML =
-    bandHtml("BUY · fired today", "buy", buckets.BUY) +
-    bandHtml("SELL · fired today", "sell", buckets.SELL);
+    bandHtml("BUY · fired today", "buy", buckets.BUY, "No new BUY calls today.") +
+    bandHtml("SELL · fired today", "sell", buckets.SELL, "No new SELL calls today.") +
+    bandHtml("NO UPDATE", "hold", buckets.NO_UPDATE, "Nothing else today.");
   $("#content").querySelectorAll(".card").forEach((el) =>
     el.addEventListener("click", () => openChart(el.dataset.sym, state.prefs.chart_overlays)));
   $("#dateStrip").innerHTML = `<b>Snapshot</b> <a class="on">${state.latest.date}</a>`;
