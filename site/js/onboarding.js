@@ -1,14 +1,20 @@
 import { saveProfile } from "./auth.js";
 
 const INDICATORS = [
-  ["supertrend", "Supertrend"],
-  ["trend_200d", "200-day trend"],
-  ["adx", "ADX"],
+  ["supertrend", "Supertrend",
+    "A trend-following line that flips sides of the price. Price above the line = bullish, below = bearish."],
+  ["trend_200d", "200-day trend",
+    "Price versus its 200-day average — the classic long-term filter. Above it = long-term uptrend."],
+  ["adx", "ADX (14)",
+    "Measures how strong a trend is, not its direction. A high reading means the move is decisive and worth trusting."],
 ];
 const METHODS = [
-  ["all", "All must agree"],
-  ["majority", "Majority"],
-  ["tiebreak", "Tie-break with the 3rd"],
+  ["all", "All must agree",
+    "Only call BUY or SELL when every chosen indicator points the same way. Fewest signals, highest conviction."],
+  ["majority", "Majority",
+    "Go with whatever most of your chosen indicators say. An even split means no verdict."],
+  ["tiebreak", "Tie-break with the 3rd",
+    "On a bull-vs-bear tie, consult the indicator(s) you didn't pick to break the deadlock."],
 ];
 
 function modal(innerHTML) {
@@ -28,30 +34,42 @@ function modal(innerHTML) {
   });
 }
 
+function stepHtml(n, title, sub, body, btn) {
+  return `<div class="step">Step ${n} / 3</div>
+    <h2>${title}</h2>
+    <p class="sub">${sub}</p>
+    ${body}
+    <button data-done="1">${btn}</button>`;
+}
+
 function checkboxList(name, items, preselect) {
-  return items.map(([val, label]) =>
+  return items.map(([val, label, desc]) =>
     `<label class="opt"><input type="checkbox" name="${name}" value="${val}"
-       ${preselect.includes(val) ? "checked" : ""}> ${label}</label>`).join("");
+       ${preselect.includes(val) ? "checked" : ""}>
+       <span class="optbody"><span class="optlabel">${label}</span>
+       <span class="optdesc">${desc}</span></span></label>`).join("");
 }
 function radioList(name, items, selected) {
-  return items.map(([val, label]) =>
+  return items.map(([val, label, desc]) =>
     `<label class="opt"><input type="radio" name="${name}" value="${val}"
-       ${val === selected ? "checked" : ""}> ${label}</label>`).join("");
+       ${val === selected ? "checked" : ""}>
+       <span class="optbody"><span class="optlabel">${label}</span>
+       <span class="optdesc">${desc}</span></span></label>`).join("");
 }
 
 async function flow(current) {
-  const p1 = await modal(
-    `<h2>Which indicators to show on the chart?</h2>
-     ${checkboxList("ov", INDICATORS, current.chart_overlays)}
-     <button data-done="1">Next</button>`);
-  const p2 = await modal(
-    `<h2>Which indicators decide your BUY / SELL?</h2>
-     ${checkboxList("di", INDICATORS, current.decision_indicators)}
-     <button data-done="1">Next</button>`);
-  const p3 = await modal(
-    `<h2>How should they combine?</h2>
-     ${radioList("cm", METHODS, current.combine_method)}
-     <button data-done="1">Done</button>`);
+  const p1 = await modal(stepHtml(1,
+    "Which indicators show on the chart?",
+    "These draw onto each stock's price chart so you can see what the signals are based on. They don't affect your BUY / SELL calls — pick whatever you'd like to see.",
+    checkboxList("ov", INDICATORS, current.chart_overlays), "Next →"));
+  const p2 = await modal(stepHtml(2,
+    "Which indicators decide your BUY / SELL?",
+    "Your verdict is computed right here in your browser from just these. Choose the ones you trust to make the call.",
+    checkboxList("di", INDICATORS, current.decision_indicators), "Next →"));
+  const p3 = await modal(stepHtml(3,
+    "How should they combine?",
+    "When your chosen indicators don't all point the same way, this decides what verdict you get.",
+    radioList("cm", METHODS, current.combine_method), "Done ✓"));
   return {
     chart_overlays: p1.checked.length ? p1.checked : current.chart_overlays,
     decision_indicators: p2.checked.length ? p2.checked : current.decision_indicators,

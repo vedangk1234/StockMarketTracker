@@ -64,8 +64,15 @@ body{background:var(--bg);color:var(--ink);font-family:"Hanken Grotesk",sans-ser
 /* onboarding modal */
 .modal-backdrop{position:fixed;inset:0;background:rgba(20,18,16,.55);display:grid;place-items:center;z-index:50}
 .modal{background:var(--card);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:22px;max-width:420px;width:90%}
-.modal h2{font-family:"Archivo";font-weight:900;font-size:20px;margin:0 0 14px}
-.opt{display:flex;gap:9px;align-items:center;font-size:15px;padding:7px 0;cursor:pointer}
+.modal .step{font-family:"DM Mono";font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.modal h2{font-family:"Archivo";font-weight:900;font-size:20px;margin:0 0 8px;line-height:1.15}
+.modal .sub{font-size:13px;line-height:1.5;color:var(--sub);margin:0 0 16px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 0;cursor:pointer;border-top:1px solid #efe8d3}
+.opt:first-of-type{border-top:none}
+.opt input{margin-top:3px;flex:none}
+.optbody{display:flex;flex-direction:column;gap:2px}
+.optlabel{font-weight:700;font-size:14.5px}
+.optdesc{font-size:12px;line-height:1.4;color:var(--sub)}
 .modal button{margin-top:16px;font-family:"Archivo";font-weight:800;border:3px solid var(--ink);background:var(--hold);padding:8px 16px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
 .topbtn{font-family:"DM Mono";font-size:12.5px;border:3px solid var(--ink);background:var(--card);padding:6px 12px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
 .muted{color:var(--sub)} .center{text-align:center;padding:40px}
