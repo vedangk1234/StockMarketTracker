@@ -53,8 +53,7 @@ export async function loadProfile(userId) {
     .select("chart_overlays, decision_indicators, combine_method, onboarded")
     .eq("id", userId)
     .single();
-  if (error) { console.warn("[loadProfile] error:", error.message); return null; }
-  console.log("[loadProfile] loaded:", data);
+  if (error) return null;
   return data;
 }
 
@@ -65,7 +64,5 @@ export async function saveProfile(userId, prefs) {
   const { error } = await supabase
     .from("profiles")
     .upsert({ id: userId, ...prefs, updated_at: new Date().toISOString() }, { onConflict: "id" });
-  if (error) console.error("[saveProfile] FAILED:", error.message, error);
-  else console.log("[saveProfile] OK", prefs);
   return !error;
 }

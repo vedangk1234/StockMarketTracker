@@ -11,9 +11,14 @@ create table if not exists public.profiles (
 
 alter table public.profiles enable row level security;
 
-create policy "own profile read"  on public.profiles for select using (auth.uid() = id);
-create policy "own profile insert" on public.profiles for insert with check (auth.uid() = id);
-create policy "own profile update" on public.profiles for update using (auth.uid() = id);
+-- Table-level access for API roles (RLS below still restricts rows per user).
+-- Without these grants, logged-in requests get a 403 "permission denied for table".
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.profiles to authenticated;
+
+create policy "own profile read"   on public.profiles for select to authenticated using (auth.uid() = id);
+create policy "own profile insert" on public.profiles for insert to authenticated with check (auth.uid() = id);
+create policy "own profile update" on public.profiles for update to authenticated using (auth.uid() = id) with check (auth.uid() = id);
 
 -- Auto-create a default profile row when a new auth user signs up.
 create or replace function public.handle_new_user()
@@ -37,5 +42,6 @@ create table if not exists public.watchlist (
   unique (user_id, symbol)
 );
 alter table public.watchlist enable row level security;
-create policy "own watchlist" on public.watchlist for all
+grant select, insert, update, delete on public.watchlist to authenticated;
+create policy "own watchlist" on public.watchlist for all to authenticated
   using (auth.uid() = user_id) with check (auth.uid() = user_id);
