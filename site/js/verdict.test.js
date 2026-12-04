@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { combineVerdict } from "./verdict.js";
+import { combineVerdict, combineVerdictPrev } from "./verdict.js";
 
 const S = (st, tr, adx) => ({
   supertrend: st === null ? null : { direction: st },
@@ -49,4 +49,23 @@ test("tiebreak: all neutral is not a clash -> NO_VERDICT (no consult)", () => {
 test("null indicator counts as neutral", () => {
   assert.equal(combineVerdict(S(null,"bullish","bullish"), ALL3, "all"), "NO_VERDICT");
   assert.equal(combineVerdict(S(null,"bullish","bullish"), ALL3, "majority"), "BUY");
+});
+
+// --- prev_direction path (combineVerdictPrev) ---
+const SP = (st, tr, adx) => ({
+  supertrend: { direction: "neutral", prev_direction: st },
+  trend_200d: { direction: "neutral", prev_direction: tr },
+  adx: { direction: "neutral", prev_direction: adx },
+});
+
+test("prev: reads prev_direction, not direction", () => {
+  assert.equal(combineVerdictPrev(SP("bullish","bullish","bullish"), ALL3, "all"), "BUY");
+  assert.equal(combineVerdictPrev(SP("bearish","bearish","bearish"), ALL3, "all"), "SELL");
+});
+test("prev: missing prev_direction counts as neutral", () => {
+  // S() objects only have `direction`, so prev view sees all neutral
+  assert.equal(combineVerdictPrev(S("bullish","bullish","bullish"), ALL3, "majority"), "NO_VERDICT");
+});
+test("prev: respects method (majority)", () => {
+  assert.equal(combineVerdictPrev(SP("bullish","bullish","bearish"), ALL3, "majority"), "BUY");
 });

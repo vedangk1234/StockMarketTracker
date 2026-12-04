@@ -1,53 +1,58 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { bucketStocks, computeCallInfo } from "./analysis.js";
+import { bucketStocks } from "./analysis.js";
 
-const stock = (symbol, close, st) => ({
-  symbol, close,
-  signals: { supertrend: { direction: st }, trend_200d: { direction: st }, adx: { direction: st } },
+// st/prev are the supertrend/trend/adx direction TODAY and on the PRIOR bar.
+// Here we drive all three indicators the same way for simplicity.
+const stock = (symbol, today, prev) => ({
+  symbol,
+  signals: {
+    supertrend: { direction: today, prev_direction: prev },
+    trend_200d: { direction: today, prev_direction: prev },
+    adx: { direction: today, prev_direction: prev },
+  },
 });
-const day = (date, stocks) => ({ date, stocks });
+const day = (stocks) => ({ date: "2026-12-04", stocks });
 const SET = { decisionIndicators: ["supertrend", "trend_200d", "adx"], method: "all" };
 
-test("bucketStocks splits by combined verdict", () => {
-  const d = day("2026-12-03", [stock("A", 100, "bullish"), stock("B", 50, "bearish"),
-    stock("C", 10, "neutral")]);
-  const out = bucketStocks(d, SET);
+test("includes a stock that flipped to BUY today", () => {
+  const out = bucketStocks(day([stock("A", "bullish", "bearish")]), SET);
   assert.deepEqual(out.BUY.map((s) => s.symbol), ["A"]);
-  assert.deepEqual(out.SELL.map((s) => s.symbol), ["B"]);
-  assert.deepEqual(out.NO_VERDICT.map((s) => s.symbol), ["C"]);
+  assert.deepEqual(out.SELL, []);
 });
 
-test("computeCallInfo finds entry date and % since entry", () => {
-  const hist = [
-    day("2026-12-01", [stock("A", 90, "bearish")]),  // was SELL
-    day("2026-12-02", [stock("A", 100, "bullish")]), // turned BUY here (entry)
-    day("2026-12-03", [stock("A", 110, "bullish")]), // still BUY today
-  ];
-  const info = computeCallInfo(hist, "A", SET);
-  assert.equal(info.verdict, "BUY");
-  assert.equal(info.entryDate, "2026-12-02");
-  assert.equal(info.pctSinceEntry, 10);   // (110-100)/100*100
-  assert.equal(info.isNewToday, false);   // same as 12-02
+test("excludes a stock that was already BUY yesterday", () => {
+  const out = bucketStocks(day([stock("A", "bullish", "bullish")]), SET);
+  assert.deepEqual(out.BUY, []);
+  assert.deepEqual(out.SELL, []);
 });
 
-test("computeCallInfo flags a call that turned today", () => {
-  const hist = [
-    day("2026-12-02", [stock("A", 100, "bearish")]),
-    day("2026-12-03", [stock("A", 105, "bullish")]),
-  ];
-  const info = computeCallInfo(hist, "A", SET);
-  assert.equal(info.verdict, "BUY");
-  assert.equal(info.entryDate, "2026-12-03");
-  assert.equal(info.pctSinceEntry, 0);
-  assert.equal(info.isNewToday, true);
+test("includes a stock that flipped to SELL today", () => {
+  const out = bucketStocks(day([stock("A", "bearish", "bullish")]), SET);
+  assert.deepEqual(out.SELL.map((s) => s.symbol), ["A"]);
+  assert.deepEqual(out.BUY, []);
 });
 
-test("computeCallInfo returns nulls for NO_VERDICT today", () => {
-  const hist = [day("2026-12-03", [stock("A", 100, "neutral")])];
-  const info = computeCallInfo(hist, "A", SET);
-  assert.equal(info.verdict, "NO_VERDICT");
-  assert.equal(info.entryDate, null);
-  assert.equal(info.pctSinceEntry, null);
-  assert.equal(info.isNewToday, true); // no previous day
+test("a flip from NO_VERDICT to BUY counts as fresh", () => {
+  // yesterday neutral/mixed -> NO_VERDICT, today unanimous bullish -> BUY
+  const out = bucketStocks(day([stock("A", "bullish", "neutral")]), SET);
+  assert.deepEqual(out.BUY.map((s) => s.symbol), ["A"]);
+});
+
+test("only BUY and SELL buckets are returned (no NO_VERDICT)", () => {
+  const out = bucketStocks(day([stock("A", "neutral", "neutral")]), SET);
+  assert.deepEqual(Object.keys(out).sort(), ["BUY", "SELL"]);
+  assert.deepEqual(out.BUY, []);
+  assert.deepEqual(out.SELL, []);
+});
+
+test("splits a mixed day into the correct fresh buckets", () => {
+  const out = bucketStocks(day([
+    stock("UP", "bullish", "bearish"),   // fresh BUY
+    stock("DOWN", "bearish", "bullish"), // fresh SELL
+    stock("HELD", "bullish", "bullish"), // already BUY -> hidden
+    stock("FLAT", "neutral", "neutral"), // no verdict -> hidden
+  ]), SET);
+  assert.deepEqual(out.BUY.map((s) => s.symbol), ["UP"]);
+  assert.deepEqual(out.SELL.map((s) => s.symbol), ["DOWN"]);
 });

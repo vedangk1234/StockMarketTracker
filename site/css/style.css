@@ -76,3 +76,4 @@ body{background:var(--bg);color:var(--ink);font-family:"Hanken Grotesk",sans-ser
 .modal button{margin-top:16px;font-family:"Archivo";font-weight:800;border:3px solid var(--ink);background:var(--hold);padding:8px 16px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
 .topbtn{font-family:"DM Mono";font-size:12.5px;border:3px solid var(--ink);background:var(--card);padding:6px 12px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
 .muted{color:var(--sub)} .center{text-align:center;padding:40px}
+.empty{border:3px dashed var(--ink);padding:22px;text-align:center;font-family:"DM Mono";font-size:13px;letter-spacing:.03em;margin-bottom:8px}

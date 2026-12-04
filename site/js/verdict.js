@@ -1,11 +1,13 @@
 const ALL = ["supertrend", "trend_200d", "adx"];
 
-function directionOf(sig) {
-  return sig && sig.direction ? sig.direction : "neutral";
+function directionOf(sig, key) {
+  return sig && sig[key] ? sig[key] : "neutral";
 }
 
-export function combineVerdict(signals, decisionIndicators, method) {
-  const dirs = decisionIndicators.map((k) => directionOf(signals ? signals[k] : null));
+// Combine the chosen indicators into a verdict, reading `key` ("direction" for
+// today's state, "prev_direction" for the prior bar's state).
+export function combineVerdictBy(signals, decisionIndicators, method, key) {
+  const dirs = decisionIndicators.map((k) => directionOf(signals ? signals[k] : null, key));
   const bulls = dirs.filter((d) => d === "bullish").length;
   const bears = dirs.filter((d) => d === "bearish").length;
 
@@ -23,10 +25,21 @@ export function combineVerdict(signals, decisionIndicators, method) {
     // genuine nonzero bull/bear tie: consult indicators not in the chosen set
     const unused = ALL.filter((k) => !decisionIndicators.includes(k));
     for (const k of unused) {
-      const d = directionOf(signals ? signals[k] : null);
+      const d = directionOf(signals ? signals[k] : null, key);
       if (d === "bullish") return "BUY";
       if (d === "bearish") return "SELL";
     }
   }
   return "NO_VERDICT";
+}
+
+// Today's verdict (reads each indicator's current `direction`).
+export function combineVerdict(signals, decisionIndicators, method) {
+  return combineVerdictBy(signals, decisionIndicators, method, "direction");
+}
+
+// The prior bar's verdict (reads each indicator's `prev_direction`), used to
+// decide whether a call *flipped* today.
+export function combineVerdictPrev(signals, decisionIndicators, method) {
+  return combineVerdictBy(signals, decisionIndicators, method, "prev_direction");
 }

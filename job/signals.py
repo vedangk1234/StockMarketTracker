@@ -8,16 +8,35 @@ from job.indicators.adx import compute_adx
 def _supertrend_signal(df) -> dict:
     st = compute_supertrend(df)
     direction = st["direction"].iloc[-1]
-    flipped = len(st) >= 2 and st["direction"].iloc[-1] != st["direction"].iloc[-2]
-    return {"direction": direction, "flipped_today": bool(flipped), "value": float(st["supertrend"].iloc[-1])}
+    has_prev = len(st) >= 2
+    prev_direction = st["direction"].iloc[-2] if has_prev else direction
+    flipped = has_prev and direction != prev_direction
+    return {"direction": direction, "prev_direction": prev_direction,
+            "flipped_today": bool(flipped), "value": float(st["supertrend"].iloc[-1])}
+
+
+def _trend_at(close, sma) -> str:
+    if pd.isna(sma):
+        return "neutral"
+    return "bullish" if float(close) > float(sma) else "bearish"
 
 
 def _trend_signal(df) -> dict:
-    sma = compute_trend(df)["sma"].iloc[-1]
-    if pd.isna(sma):
-        return {"direction": "neutral", "sma": None}
-    direction = "bullish" if float(df["close"].iloc[-1]) > float(sma) else "bearish"
-    return {"direction": direction, "sma": float(sma)}
+    sma_series = compute_trend(df)["sma"]
+    sma = sma_series.iloc[-1]
+    direction = _trend_at(df["close"].iloc[-1], sma)
+    if len(df) >= 2:
+        prev_direction = _trend_at(df["close"].iloc[-2], sma_series.iloc[-2])
+    else:
+        prev_direction = direction
+    return {"direction": direction, "prev_direction": prev_direction,
+            "sma": None if pd.isna(sma) else float(sma)}
+
+
+def _adx_dir_at(adx, plus, minus, strength_threshold) -> str:
+    if pd.isna(adx) or float(adx) < strength_threshold:
+        return "neutral"
+    return "bullish" if float(plus) > float(minus) else "bearish"
 
 
 def _adx_signal(df, strength_threshold) -> dict:
@@ -25,16 +44,21 @@ def _adx_signal(df, strength_threshold) -> dict:
     adx = a["adx"].iloc[-1]
     plus = a["plus_di"].iloc[-1]
     minus = a["minus_di"].iloc[-1]
-    if pd.isna(adx) or float(adx) < strength_threshold:
-        return {
-            "direction": "neutral",
-            "adx": None if pd.isna(adx) else float(adx),
-            "plus_di": None if pd.isna(plus) else float(plus),
-            "minus_di": None if pd.isna(minus) else float(minus),
-            "strong": False,
-        }
-    direction = "bullish" if float(plus) > float(minus) else "bearish"
-    return {"direction": direction, "adx": float(adx), "plus_di": float(plus), "minus_di": float(minus), "strong": True}
+    direction = _adx_dir_at(adx, plus, minus, strength_threshold)
+    if len(a) >= 2:
+        prev_direction = _adx_dir_at(
+            a["adx"].iloc[-2], a["plus_di"].iloc[-2], a["minus_di"].iloc[-2], strength_threshold)
+    else:
+        prev_direction = direction
+    strong = direction != "neutral"
+    return {
+        "direction": direction,
+        "prev_direction": prev_direction,
+        "adx": None if pd.isna(adx) else float(adx),
+        "plus_di": None if pd.isna(plus) else float(plus),
+        "minus_di": None if pd.isna(minus) else float(minus),
+        "strong": strong,
+    }
 
 
 def build_signals(df: pd.DataFrame, *, strength_threshold: int = 25) -> dict:
