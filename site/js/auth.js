@@ -58,9 +58,11 @@ export async function loadProfile(userId) {
 }
 
 export async function saveProfile(userId, prefs) {
+  // Upsert (not update): if the signup trigger never created the row, an
+  // update would match nothing and silently save nothing — so onboarding
+  // would repeat forever. Upsert creates or updates the row keyed by id.
   const { error } = await supabase
     .from("profiles")
-    .update({ ...prefs, updated_at: new Date().toISOString() })
-    .eq("id", userId);
+    .upsert({ id: userId, ...prefs, updated_at: new Date().toISOString() }, { onConflict: "id" });
   return !error;
 }

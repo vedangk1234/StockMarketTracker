@@ -1,4 +1,4 @@
-import { getSession, onAuth, signInWithGoogle, signOut, loadProfile, recoverSessionFromUrl } from "./auth.js";
+import { onAuth, signInWithGoogle, signOut, loadProfile, recoverSessionFromUrl } from "./auth.js";
 import { runOnboarding, openSettings } from "./onboarding.js";
 import { fetchLatest, fetchHistoryAsc, fetchDates } from "./data.js";
 import { bucketStocks, computeCallInfo } from "./analysis.js";
@@ -117,29 +117,47 @@ function recentDateGuesses(date, n) {
   return out;
 }
 
+// Guard so onboarding runs once per signed-in user, not once per auth event
+// (getSession + the onAuth INITIAL_SESSION/SIGNED_IN replay would double it).
+let handledUserId = null;
+let handling = false;
+
+async function handleSession(session) {
+  state.session = session;
+  if (!session) {
+    handledUserId = null;
+    state.prefs = DEFAULTS;
+    renderAuth();
+    render();
+    return;
+  }
+  const uid = session.user.id;
+  if (handling || uid === handledUserId) {
+    renderAuth();
+    return;
+  }
+  handling = true;
+  try {
+    const profile = await loadProfile(uid);
+    state.prefs = await runOnboarding(uid, profile);
+    handledUserId = uid;
+  } finally {
+    handling = false;
+  }
+  renderAuth();
+  render();
+}
+
 async function init() {
   // Recover from a returning OAuth redirect even if the client flagged a stale
   // flow-state error — pulls the session straight from the URL hash.
   await recoverSessionFromUrl();
-  state.session = await getSession();
-  if (state.session) {
-    const profile = await loadProfile(state.session.user.id);
-    state.prefs = await runOnboarding(state.session.user.id, profile);
-  }
   renderAuth();
   await loadData();
   render();
-  onAuth(async (session) => {
-    state.session = session;
-    if (session) {
-      const profile = await loadProfile(session.user.id);
-      state.prefs = await runOnboarding(session.user.id, profile);
-    } else {
-      state.prefs = DEFAULTS;
-    }
-    renderAuth();
-    render();
-  });
+  // Single source of truth for auth: onAuth replays the current session
+  // immediately (INITIAL_SESSION) and fires again on real sign-in/out.
+  onAuth((session) => handleSession(session));
 }
 
 init();
