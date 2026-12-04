@@ -1,10 +1,37 @@
 import { supabase } from "./supabaseClient.js";
 
 export async function signInWithGoogle() {
+  // Clear any stale OAuth/flow state so a polluted localStorage (e.g. from a
+  // prior failed attempt) can't poison the new handshake.
+  try {
+    Object.keys(localStorage)
+      .filter((k) => k.startsWith("sb-"))
+      .forEach((k) => localStorage.removeItem(k));
+  } catch (_) {}
   await supabase.auth.signInWithOAuth({
     provider: "google",
     options: { redirectTo: window.location.href.split("#")[0] },
   });
+}
+
+// On return from Google, Supabase puts the tokens in the URL hash. If the
+// client's stored flow-state is stale it refuses to consume them and appends
+// `?error=bad_oauth_state`. Recover by setting the session straight from the
+// hash tokens, then scrub the URL. Safe no-op when there's no token in the URL.
+export async function recoverSessionFromUrl() {
+  const hash = window.location.hash.replace(/^#/, "");
+  const params = new URLSearchParams(hash);
+  const access_token = params.get("access_token");
+  const refresh_token = params.get("refresh_token");
+  let recovered = false;
+  if (access_token && refresh_token) {
+    const { error } = await supabase.auth.setSession({ access_token, refresh_token });
+    recovered = !error;
+  }
+  if (window.location.hash || /[?&]error=/.test(window.location.search)) {
+    history.replaceState(null, "", window.location.pathname);
+  }
+  return recovered;
 }
 
 export async function signOut() {

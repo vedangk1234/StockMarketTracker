@@ -1,4 +1,4 @@
-import { getSession, onAuth, signInWithGoogle, signOut, loadProfile } from "./auth.js";
+import { getSession, onAuth, signInWithGoogle, signOut, loadProfile, recoverSessionFromUrl } from "./auth.js";
 import { runOnboarding, openSettings } from "./onboarding.js";
 import { fetchLatest, fetchHistoryAsc, fetchDates } from "./data.js";
 import { bucketStocks, computeCallInfo } from "./analysis.js";
@@ -118,6 +118,9 @@ function recentDateGuesses(date, n) {
 }
 
 async function init() {
+  // Recover from a returning OAuth redirect even if the client flagged a stale
+  // flow-state error — pulls the session straight from the URL hash.
+  await recoverSessionFromUrl();
   state.session = await getSession();
   if (state.session) {
     const profile = await loadProfile(state.session.user.id);
