@@ -14,12 +14,15 @@ let state = { session: null, prefs: DEFAULTS, latest: null };
 const $ = (sel) => document.querySelector(sel);
 const money = (v) => (v == null ? "—" : Number(v).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
 
+const arrow = (dir) => (dir === "bullish" ? "▲" : dir === "bearish" ? "▼" : "·");
+const cls = (dir) => (dir === "bullish" ? "g" : dir === "bearish" ? "r" : "n");
+
 function whyHtml(stock) {
   const s = stock.signals || {};
   const parts = [
-    `<span class="sig ${s.supertrend?.direction === "bullish" ? "g" : s.supertrend?.direction === "bearish" ? "r" : "n"}">ST ${s.supertrend?.direction?.[0]?.toUpperCase() || "–"}</span>`,
-    `<span class="sig ${s.trend_200d?.direction === "bullish" ? "g" : s.trend_200d?.direction === "bearish" ? "r" : "n"}">200D ${s.trend_200d?.direction?.[0]?.toUpperCase() || "–"}</span>`,
-    `<span class="sig ${s.adx?.strong ? (s.adx.direction === "bullish" ? "g" : "r") : "n"}">ADX ${s.adx?.adx != null ? Math.round(s.adx.adx) : "–"}</span>`,
+    `<span class="sig ${cls(s.supertrend?.direction)}">ST ${arrow(s.supertrend?.direction)}</span>`,
+    `<span class="sig ${cls(s.trend_200d?.direction)}">200D ${arrow(s.trend_200d?.direction)}</span>`,
+    `<span class="sig ${s.adx?.strong ? cls(s.adx.direction) : "n"}">ADX ${s.adx?.adx != null ? Math.round(s.adx.adx) : "–"}${s.adx?.strong ? " " + arrow(s.adx.direction) : ""}</span>`,
   ].join("");
   const f = stock.fundamentals || {};
   const fund = `P/E ${f.pe != null ? Number(f.pe).toFixed(1) : "–"} · MCap ${f.market_cap != null ? (f.market_cap / 1e7).toFixed(0) + " Cr" : "–"}`;
