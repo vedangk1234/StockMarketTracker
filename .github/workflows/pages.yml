@@ -28,6 +28,14 @@ jobs:
           cp -r site/* _site/
           mkdir -p _site/data
           cp -r data/* _site/data/ 2>/dev/null || true
+      - name: Build snapshot date index
+        run: |
+          if [ -d _site/data/snapshots ]; then
+            ls _site/data/snapshots | sed 's/\.json$//' | sort | jq -R . | jq -s . > _site/data/index.json
+          else
+            echo '[]' > _site/data/index.json
+          fi
+          cat _site/data/index.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

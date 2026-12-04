@@ -14,6 +14,12 @@ export async function fetchChart(symbol) {
   return getJSON(`./data/charts/${symbol}.json`);
 }
 
+// List of available snapshot dates (YYYY-MM-DD), newest last. null if no index.
+export async function fetchDates() {
+  const idx = await getJSON("./data/index.json");
+  return Array.isArray(idx) ? idx : null;
+}
+
 // Fetch the given dates (array of YYYY-MM-DD), skip 404s, return oldest->newest.
 export async function fetchHistoryAsc(dates) {
   const days = await Promise.all(dates.map((d) => fetchDay(d)));

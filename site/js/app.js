@@ -1,6 +1,6 @@
 import { getSession, onAuth, signInWithGoogle, signOut, loadProfile } from "./auth.js";
 import { runOnboarding, openSettings } from "./onboarding.js";
-import { fetchLatest, fetchHistoryAsc } from "./data.js";
+import { fetchLatest, fetchHistoryAsc, fetchDates } from "./data.js";
 import { bucketStocks, computeCallInfo } from "./analysis.js";
 import { openChart } from "./chart.js";
 
@@ -94,9 +94,13 @@ function renderAuth() {
 async function loadData() {
   state.latest = await fetchLatest();
   if (state.latest) {
-    // history for % since entry: last ~20 snapshot dates we can discover.
-    // v1: try the last 20 calendar-ish dates ending today by walking snapshots we have.
-    state.historyAsc = await fetchHistoryAsc(recentDateGuesses(state.latest.date, 25));
+    // Prefer the published date index (no 404 probing); fall back to guessing
+    // recent calendar dates if no index.json is present.
+    const dates = await fetchDates();
+    const wanted = dates && dates.length
+      ? dates.slice(-25)
+      : recentDateGuesses(state.latest.date, 25);
+    state.historyAsc = await fetchHistoryAsc(wanted);
     if (!state.historyAsc.length) state.historyAsc = [state.latest];
   }
 }
