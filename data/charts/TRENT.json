@@ -2,30 +2,6 @@
   "symbol": "TRENT",
   "bars": [
     {
-      "date": "2024-12-11",
-      "open": 6893.89990234375,
-      "high": 7100.0,
-      "low": 6834.7998046875,
-      "close": 7063.2998046875,
-      "volume": 1037764.0
-    },
-    {
-      "date": "2024-12-12",
-      "open": 7046.2001953125,
-      "high": 7106.7998046875,
-      "low": 6980.0,
-      "close": 7012.5,
-      "volume": 776145.0
-    },
-    {
-      "date": "2024-12-13",
-      "open": 7000.0,
-      "high": 7027.89990234375,
-      "low": 6870.0,
-      "close": 7000.25,
-      "volume": 526964.0
-    },
-    {
       "date": "2024-12-16",
       "open": 7000.0,
       "high": 7035.0,
@@ -3966,1669 +3942,1670 @@
       "open": 3231.300048828125,
       "high": 3245.699951171875,
       "low": 3206.10009765625,
-      "close": null,
-      "volume": 351820.0
+      "close": 3225.0,
+      "volume": 343588.0
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3267.800048828125,
+      "high": 3267.800048828125,
+      "low": 3151.5,
+      "close": 3164.0,
+      "volume": 620796.0
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3190.0,
+      "high": 3205.5,
+      "low": 3121.300048828125,
+      "close": 3186.0,
+      "volume": 520205.0
     }
   ],
   "supertrend": [
     {
-      "date": "2024-12-11",
-      "value": 7763.00048828125,
-      "direction": "bearish"
-    },
-    {
-      "date": "2024-12-12",
-      "value": 7763.00048828125,
-      "direction": "bearish"
-    },
-    {
-      "date": "2024-12-13",
-      "value": 7674.99234375,
-      "direction": "bearish"
-    },
-    {
       "date": "2024-12-16",
-      "value": 7669.988153320312,
+      "value": 7265.625,
       "direction": "bearish"
     },
     {
       "date": "2024-12-17",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-18",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-19",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-20",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-23",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-24",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-26",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-27",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-30",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2024-12-31",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2025-01-01",
-      "value": 7615.201837988281,
+      "value": 7251.275,
       "direction": "bearish"
     },
     {
       "date": "2025-01-02",
-      "value": 7615.201837988281,
-      "direction": "bearish"
+      "value": 6712.125,
+      "direction": "bullish"
     },
     {
       "date": "2025-01-03",
-      "value": 7615.201837988281,
-      "direction": "bearish"
+      "value": 6812.410685262732,
+      "direction": "bullish"
     },
     {
       "date": "2025-01-06",
-      "value": 7615.201837988281,
-      "direction": "bearish"
+      "value": 6812.410685262732,
+      "direction": "bullish"
     },
     {
       "date": "2025-01-07",
-      "value": 7615.201837988281,
-      "direction": "bearish"
+      "value": 6812.410685262732,
+      "direction": "bullish"
     },
     {
       "date": "2025-01-08",
-      "value": 7475.21456682158,
+      "value": 7400.285258148547,
       "direction": "bearish"
     },
     {
       "date": "2025-01-09",
-      "value": 7358.600605256609,
+      "value": 7291.1642274508795,
       "direction": "bearish"
     },
     {
       "date": "2025-01-10",
-      "value": 7238.500456840324,
+      "value": 7177.807716815167,
       "direction": "bearish"
     },
     {
       "date": "2025-01-13",
-      "value": 7085.105489281291,
+      "value": 7030.48202325865,
       "direction": "bearish"
     },
     {
       "date": "2025-01-14",
-      "value": 6952.3123964078495,
+      "value": 6903.151276987473,
       "direction": "bearish"
     },
     {
       "date": "2025-01-15",
-      "value": 6952.3123964078495,
+      "value": 6903.151276987473,
       "direction": "bearish"
     },
     {
       "date": "2025-01-16",
-      "value": 6952.3123964078495,
+      "value": 6903.151276987473,
       "direction": "bearish"
     },
     {
       "date": "2025-01-17",
-      "value": 6952.3123964078495,
+      "value": 6903.151276987473,
       "direction": "bearish"
     },
     {
       "date": "2025-01-20",
-      "value": 6895.1636905781115,
+      "value": 6862.909080126403,
       "direction": "bearish"
     },
     {
       "date": "2025-01-21",
-      "value": 6702.934870348426,
+      "value": 6673.905720941887,
       "direction": "bearish"
     },
     {
       "date": "2025-01-22",
-      "value": 6420.106471204208,
+      "value": 6393.980236738324,
       "direction": "bearish"
     },
     {
       "date": "2025-01-23",
-      "value": 6420.106471204208,
+      "value": 6393.980236738324,
       "direction": "bearish"
     },
     {
       "date": "2025-01-24",
-      "value": 6365.234229956659,
+      "value": 6344.071980039292,
       "direction": "bearish"
     },
     {
       "date": "2025-01-27",
-      "value": 6185.395963210993,
+      "value": 6166.349938285362,
       "direction": "bearish"
     },
     {
       "date": "2025-01-28",
-      "value": 6158.463739936768,
+      "value": 6141.322317503702,
       "direction": "bearish"
     },
     {
       "date": "2025-01-29",
-      "value": 6158.463739936768,
+      "value": 6141.322317503702,
       "direction": "bearish"
     },
     {
       "date": "2025-01-30",
-      "value": 6158.463739936768,
+      "value": 6141.322317503702,
       "direction": "bearish"
     },
     {
       "date": "2025-01-31",
-      "value": 6158.463739936768,
+      "value": 6141.322317503702,
       "direction": "bearish"
     },
     {
       "date": "2025-02-01",
-      "value": 5139.03745719526,
+      "value": 5150.283944453595,
       "direction": "bullish"
     },
     {
       "date": "2025-02-03",
-      "value": 5324.041499561671,
+      "value": 5334.163338094173,
       "direction": "bullish"
     },
     {
       "date": "2025-02-04",
-      "value": 5324.041499561671,
+      "value": 5334.163338094173,
       "direction": "bullish"
     },
     {
       "date": "2025-02-05",
-      "value": 5324.041499561671,
+      "value": 5334.163338094173,
       "direction": "bullish"
     },
     {
       "date": "2025-02-06",
-      "value": 6494.821524651573,
+      "value": 6487.44270436138,
       "direction": "bearish"
     },
     {
       "date": "2025-02-07",
-      "value": 6320.039372186416,
+      "value": 6313.398433925241,
       "direction": "bearish"
     },
     {
       "date": "2025-02-10",
-      "value": 6266.297934967774,
+      "value": 6260.321090532718,
       "direction": "bearish"
     },
     {
       "date": "2025-02-11",
-      "value": 6069.6681414709965,
+      "value": 6064.288981479445,
       "direction": "bearish"
     },
     {
       "date": "2025-02-12",
-      "value": 6044.111288261397,
+      "value": 6039.270044269001,
       "direction": "bearish"
     },
     {
       "date": "2025-02-13",
-      "value": 6044.111288261397,
+      "value": 6039.270044269001,
       "direction": "bearish"
     },
     {
       "date": "2025-02-14",
-      "value": 5995.932814390169,
+      "value": 5992.011406756328,
       "direction": "bearish"
     },
     {
       "date": "2025-02-17",
-      "value": 5862.219269279278,
+      "value": 5858.690002408821,
       "direction": "bearish"
     },
     {
       "date": "2025-02-18",
-      "value": 5786.355130437287,
+      "value": 5783.178790253876,
       "direction": "bearish"
     },
     {
       "date": "2025-02-19",
-      "value": 5756.894373252933,
+      "value": 5754.035667087864,
       "direction": "bearish"
     },
     {
       "date": "2025-02-20",
-      "value": 5756.894373252933,
+      "value": 5754.035667087864,
       "direction": "bearish"
     },
     {
       "date": "2025-02-21",
-      "value": 5756.894373252933,
+      "value": 5754.035667087864,
       "direction": "bearish"
     },
     {
       "date": "2025-02-24",
-      "value": 5669.941227105295,
+      "value": 5667.857230310959,
       "direction": "bearish"
     },
     {
       "date": "2025-02-25",
-      "value": 5669.941227105295,
+      "value": 5667.857230310959,
       "direction": "bearish"
     },
     {
       "date": "2025-02-27",
-      "value": 5512.897686924039,
+      "value": 5511.209649520627,
       "direction": "bearish"
     },
     {
       "date": "2025-02-28",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-03",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-04",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-05",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-06",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-07",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-10",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-11",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-12",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-13",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-17",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-18",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-19",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-20",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-21",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-24",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-25",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-26",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-27",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-03-28",
-      "value": 5427.632796161322,
+      "value": 5426.113562498252,
       "direction": "bearish"
     },
     {
       "date": "2025-04-01",
-      "value": 4895.704352700201,
+      "value": 4895.889056046498,
       "direction": "bullish"
     },
     {
       "date": "2025-04-02",
-      "value": 5032.05608539893,
+      "value": 5032.222318410598,
       "direction": "bullish"
     },
     {
       "date": "2025-04-03",
-      "value": 5119.040564749663,
+      "value": 5119.190174460164,
       "direction": "bullish"
     },
     {
       "date": "2025-04-04",
-      "value": 5119.040564749663,
+      "value": 5119.190174460164,
       "direction": "bullish"
     },
     {
       "date": "2025-04-07",
-      "value": 5563.309247044961,
+      "value": 5563.188063179456,
       "direction": "bearish"
     },
     {
       "date": "2025-04-08",
-      "value": 5563.309247044961,
+      "value": 5563.188063179456,
       "direction": "bearish"
     },
     {
       "date": "2025-04-09",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-11",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-15",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-16",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-17",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-21",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-22",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-23",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-24",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-25",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-28",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-29",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-04-30",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-02",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-05",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-06",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-07",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-08",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-09",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-12",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-13",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-14",
-      "value": 5471.287001336887,
+      "value": 5471.188842405827,
       "direction": "bearish"
     },
     {
       "date": "2025-05-15",
-      "value": 4833.263747189812,
+      "value": 4833.273413595722,
       "direction": "bullish"
     },
     {
       "date": "2025-05-16",
-      "value": 4984.362372470831,
+      "value": 4984.37107223615,
       "direction": "bullish"
     },
     {
       "date": "2025-05-19",
-      "value": 5017.751135223748,
+      "value": 5017.758965012535,
       "direction": "bullish"
     },
     {
       "date": "2025-05-20",
-      "value": 5017.751135223748,
+      "value": 5017.758965012535,
       "direction": "bullish"
     },
     {
       "date": "2025-05-21",
-      "value": 5017.751135223748,
+      "value": 5017.758965012535,
       "direction": "bullish"
     },
     {
       "date": "2025-05-22",
-      "value": 5017.751135223748,
+      "value": 5017.758965012535,
       "direction": "bullish"
     },
     {
       "date": "2025-05-23",
-      "value": 5017.751135223748,
+      "value": 5017.758965012535,
       "direction": "bullish"
     },
     {
       "date": "2025-05-26",
-      "value": 5017.751135223748,
+      "value": 5017.758965012535,
       "direction": "bullish"
     },
     {
       "date": "2025-05-27",
-      "value": 5043.605954554444,
+      "value": 5043.610115625226,
       "direction": "bullish"
     },
     {
       "date": "2025-05-28",
-      "value": 5084.245359098999,
+      "value": 5084.249104062704,
       "direction": "bullish"
     },
     {
       "date": "2025-05-29",
-      "value": 5154.445823189099,
+      "value": 5154.449193656434,
       "direction": "bullish"
     },
     {
       "date": "2025-05-30",
-      "value": 5218.72624087019,
+      "value": 5218.72927429079,
       "direction": "bullish"
     },
     {
       "date": "2025-06-02",
-      "value": 5218.72624087019,
+      "value": 5218.72927429079,
       "direction": "bullish"
     },
     {
       "date": "2025-06-03",
-      "value": 5218.72624087019,
+      "value": 5218.72927429079,
       "direction": "bullish"
     },
     {
       "date": "2025-06-04",
-      "value": 5218.72624087019,
+      "value": 5218.72927429079,
       "direction": "bullish"
     },
     {
       "date": "2025-06-05",
-      "value": 5218.72624087019,
+      "value": 5218.72927429079,
       "direction": "bullish"
     },
     {
       "date": "2025-06-06",
-      "value": 5255.449142971438,
+      "value": 5255.4509341759685,
       "direction": "bullish"
     },
     {
       "date": "2025-06-09",
-      "value": 5386.954228674294,
+      "value": 5386.955840758372,
       "direction": "bullish"
     },
     {
       "date": "2025-06-10",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-11",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-12",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-13",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-16",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-17",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-18",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-19",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-20",
-      "value": 5423.208805806865,
+      "value": 5423.210256682534,
       "direction": "bullish"
     },
     {
       "date": "2025-06-23",
-      "value": 5474.148504039302,
+      "value": 5474.149066138263,
       "direction": "bullish"
     },
     {
       "date": "2025-06-24",
-      "value": 5576.133653635371,
+      "value": 5576.134159524437,
       "direction": "bullish"
     },
     {
       "date": "2025-06-25",
-      "value": 5599.870288271834,
+      "value": 5599.870743571993,
       "direction": "bullish"
     },
     {
       "date": "2025-06-26",
-      "value": 5599.870288271834,
+      "value": 5599.870743571993,
       "direction": "bullish"
     },
     {
       "date": "2025-06-27",
-      "value": 5599.870288271834,
+      "value": 5599.870743571993,
       "direction": "bullish"
     },
     {
       "date": "2025-06-30",
-      "value": 5599.870288271834,
+      "value": 5599.870743571993,
       "direction": "bullish"
     },
     {
       "date": "2025-07-01",
-      "value": 5660.552696135151,
+      "value": 5660.552994857584,
       "direction": "bullish"
     },
     {
       "date": "2025-07-02",
-      "value": 5660.552696135151,
+      "value": 5660.552994857584,
       "direction": "bullish"
     },
     {
       "date": "2025-07-03",
-      "value": 5695.235183869472,
+      "value": 5695.235425834643,
       "direction": "bullish"
     },
     {
       "date": "2025-07-04",
-      "value": 6274.313334517476,
+      "value": 6274.313116748821,
       "direction": "bearish"
     },
     {
       "date": "2025-07-07",
-      "value": 6142.232001065728,
+      "value": 6142.231805073939,
       "direction": "bearish"
     },
     {
       "date": "2025-07-08",
-      "value": 6082.658800959155,
+      "value": 6082.658624566545,
       "direction": "bearish"
     },
     {
       "date": "2025-07-09",
-      "value": 6058.617920863239,
+      "value": 6058.6177621098905,
       "direction": "bearish"
     },
     {
       "date": "2025-07-10",
-      "value": 5979.131128776916,
+      "value": 5979.130985898902,
       "direction": "bearish"
     },
     {
       "date": "2025-07-11",
-      "value": 5913.518015899224,
+      "value": 5913.517887309012,
       "direction": "bearish"
     },
     {
       "date": "2025-07-14",
-      "value": 5852.7412143093015,
+      "value": 5852.74109857811,
       "direction": "bearish"
     },
     {
       "date": "2025-07-15",
-      "value": 5847.0420928783715,
+      "value": 5847.041988720299,
       "direction": "bearish"
     },
     {
       "date": "2025-07-16",
-      "value": 5847.0420928783715,
+      "value": 5847.041988720299,
       "direction": "bearish"
     },
     {
       "date": "2025-07-17",
-      "value": 5847.0420928783715,
+      "value": 5847.041988720299,
       "direction": "bearish"
     },
     {
       "date": "2025-07-18",
-      "value": 5828.025685708333,
+      "value": 5828.025609777098,
       "direction": "bearish"
     },
     {
       "date": "2025-07-21",
-      "value": 5773.8231171375,
+      "value": 5773.823048799388,
       "direction": "bearish"
     },
     {
       "date": "2025-07-22",
-      "value": 5773.8231171375,
+      "value": 5773.823048799388,
       "direction": "bearish"
     },
     {
       "date": "2025-07-23",
-      "value": 5728.269224881375,
+      "value": 5728.269169527504,
       "direction": "bearish"
     },
     {
       "date": "2025-07-24",
-      "value": 5635.867302393237,
+      "value": 5635.867252574754,
       "direction": "bearish"
     },
     {
       "date": "2025-07-25",
-      "value": 5504.805572153914,
+      "value": 5504.805527317279,
       "direction": "bearish"
     },
     {
       "date": "2025-07-28",
-      "value": 5446.000014938522,
+      "value": 5445.999974585551,
       "direction": "bearish"
     },
     {
       "date": "2025-07-29",
-      "value": 5394.00001344467,
+      "value": 5393.999977126996,
       "direction": "bearish"
     },
     {
       "date": "2025-07-30",
-      "value": 5394.00001344467,
+      "value": 5393.999977126996,
       "direction": "bearish"
     },
     {
       "date": "2025-07-31",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-01",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-04",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-05",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-06",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-07",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-08",
-      "value": 5393.012510890183,
+      "value": 5393.012481472867,
       "direction": "bearish"
     },
     {
       "date": "2025-08-11",
-      "value": 4963.990716604952,
+      "value": 4963.990735905652,
       "direction": "bullish"
     },
     {
       "date": "2025-08-12",
-      "value": 4977.139759164508,
+      "value": 4977.1397718276985,
       "direction": "bullish"
     },
     {
       "date": "2025-08-13",
-      "value": 4988.550783248058,
+      "value": 4988.550794644929,
       "direction": "bullish"
     },
     {
       "date": "2025-08-14",
-      "value": 5003.4457049232515,
+      "value": 5003.445715180435,
       "direction": "bullish"
     },
     {
       "date": "2025-08-18",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-19",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-20",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-21",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-22",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-25",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-26",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-28",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-08-29",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-09-01",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-09-02",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-09-03",
-      "value": 5129.351134430926,
+      "value": 5129.351143662392,
       "direction": "bullish"
     },
     {
       "date": "2025-09-04",
-      "value": 5181.681081897411,
+      "value": 5181.681084504649,
       "direction": "bullish"
     },
     {
       "date": "2025-09-05",
-      "value": 5181.681081897411,
+      "value": 5181.681084504649,
       "direction": "bullish"
     },
     {
       "date": "2025-09-08",
-      "value": 5181.681081897411,
+      "value": 5181.681084504649,
       "direction": "bullish"
     },
     {
       "date": "2025-09-09",
-      "value": 5181.681081897411,
+      "value": 5181.681084504649,
       "direction": "bullish"
     },
     {
       "date": "2025-09-10",
-      "value": 5181.681081897411,
+      "value": 5181.681084504649,
       "direction": "bullish"
     },
     {
       "date": "2025-09-11",
-      "value": 5580.3384429503985,
+      "value": 5580.33844141085,
       "direction": "bearish"
     },
     {
       "date": "2025-09-12",
-      "value": 5544.879598655359,
+      "value": 5544.879597269764,
       "direction": "bearish"
     },
     {
       "date": "2025-09-15",
-      "value": 5505.041638789822,
+      "value": 5505.0416375427885,
       "direction": "bearish"
     },
     {
       "date": "2025-09-16",
-      "value": 5474.93747491084,
+      "value": 5474.937473788509,
       "direction": "bearish"
     },
     {
       "date": "2025-09-17",
-      "value": 5474.93747491084,
+      "value": 5474.937473788509,
       "direction": "bearish"
     },
     {
       "date": "2025-09-18",
-      "value": 5474.93747491084,
+      "value": 5474.937473788509,
       "direction": "bearish"
     },
     {
       "date": "2025-09-19",
-      "value": 5437.459169210003,
+      "value": 5437.459168391823,
       "direction": "bearish"
     },
     {
       "date": "2025-09-22",
-      "value": 5397.713252289002,
+      "value": 5397.713251552641,
       "direction": "bearish"
     },
     {
       "date": "2025-09-23",
-      "value": 5285.141927060102,
+      "value": 5285.141926397377,
       "direction": "bearish"
     },
     {
       "date": "2025-09-24",
-      "value": 5263.852734354092,
+      "value": 5263.85273375764,
       "direction": "bearish"
     },
     {
       "date": "2025-09-25",
-      "value": 5192.917460918683,
+      "value": 5192.917460381876,
       "direction": "bearish"
     },
     {
       "date": "2025-09-26",
-      "value": 5088.300714826814,
+      "value": 5088.300714343688,
       "direction": "bearish"
     },
     {
       "date": "2025-09-29",
-      "value": 5070.620643344133,
+      "value": 5070.620642909319,
       "direction": "bearish"
     },
     {
       "date": "2025-09-30",
-      "value": 5048.70857900972,
+      "value": 5048.708578618387,
       "direction": "bearish"
     },
     {
       "date": "2025-10-01",
-      "value": 5048.70857900972,
+      "value": 5048.708578618387,
       "direction": "bearish"
     },
     {
       "date": "2025-10-03",
-      "value": 5048.70857900972,
+      "value": 5048.708578618387,
       "direction": "bearish"
     },
     {
       "date": "2025-10-06",
-      "value": 5048.70857900972,
+      "value": 5048.708578618387,
       "direction": "bearish"
     },
     {
       "date": "2025-10-07",
-      "value": 5048.70857900972,
+      "value": 5048.708578618387,
       "direction": "bearish"
     },
     {
       "date": "2025-10-08",
-      "value": 5048.70857900972,
+      "value": 5048.708578618387,
       "direction": "bearish"
     },
     {
       "date": "2025-10-09",
-      "value": 5024.787168924321,
+      "value": 5024.787168716351,
       "direction": "bearish"
     },
     {
       "date": "2025-10-10",
-      "value": 5024.787168924321,
+      "value": 5024.787168716351,
       "direction": "bearish"
     },
     {
       "date": "2025-10-13",
-      "value": 5014.653014543544,
+      "value": 5014.653014375088,
       "direction": "bearish"
     },
     {
       "date": "2025-10-14",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-15",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-16",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-17",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-20",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-21",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-23",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-24",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-27",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-28",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-29",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-30",
-      "value": 4998.45773262044,
+      "value": 4998.457732468829,
       "direction": "bearish"
     },
     {
       "date": "2025-10-31",
-      "value": 4981.171586292,
+      "value": 4981.171586249181,
       "direction": "bearish"
     },
     {
       "date": "2025-11-03",
-      "value": 4944.749422779988,
+      "value": 4944.749422741451,
       "direction": "bearish"
     },
     {
       "date": "2025-11-04",
-      "value": 4940.554314486364,
+      "value": 4940.5543144516805,
       "direction": "bearish"
     },
     {
       "date": "2025-11-06",
-      "value": 4919.87400510804,
+      "value": 4919.874005076825,
       "direction": "bearish"
     },
     {
       "date": "2025-11-07",
-      "value": 4914.011677839424,
+      "value": 4914.01167781133,
       "direction": "bearish"
     },
     {
       "date": "2025-11-10",
-      "value": 4759.585290328919,
+      "value": 4759.585290303635,
       "direction": "bearish"
     },
     {
       "date": "2025-11-11",
-      "value": 4649.121780827277,
+      "value": 4649.121780804521,
       "direction": "bearish"
     },
     {
       "date": "2025-11-12",
-      "value": 4649.121780827277,
+      "value": 4649.121780804521,
       "direction": "bearish"
     },
     {
       "date": "2025-11-13",
-      "value": 4649.121780827277,
+      "value": 4649.121780804521,
       "direction": "bearish"
     },
     {
       "date": "2025-11-14",
-      "value": 4649.121780827277,
+      "value": 4649.121780804521,
       "direction": "bearish"
     },
     {
       "date": "2025-11-17",
-      "value": 4649.121780827277,
+      "value": 4649.121780804521,
       "direction": "bearish"
     },
     {
       "date": "2025-11-18",
-      "value": 4649.121780827277,
+      "value": 4649.121780804521,
       "direction": "bearish"
     },
     {
       "date": "2025-11-19",
-      "value": 4630.177116898603,
+      "value": 4630.17711688651,
       "direction": "bearish"
     },
     {
       "date": "2025-11-20",
-      "value": 4630.177116898603,
+      "value": 4630.17711688651,
       "direction": "bearish"
     },
     {
       "date": "2025-11-21",
-      "value": 4625.263464687869,
+      "value": 4625.263464678073,
       "direction": "bearish"
     },
     {
       "date": "2025-11-24",
-      "value": 4580.1371182190815,
+      "value": 4580.137118210266,
       "direction": "bearish"
     },
     {
       "date": "2025-11-25",
-      "value": 4523.833367334673,
+      "value": 4523.833367326739,
       "direction": "bearish"
     },
     {
       "date": "2025-11-26",
-      "value": 4523.833367334673,
+      "value": 4523.833367326739,
       "direction": "bearish"
     },
     {
       "date": "2025-11-27",
-      "value": 4523.833367334673,
+      "value": 4523.833367326739,
       "direction": "bearish"
     },
     {
       "date": "2025-11-28",
-      "value": 4500.349036994008,
+      "value": 4500.349036988224,
       "direction": "bearish"
     },
     {
       "date": "2025-12-01",
-      "value": 4484.294113763358,
+      "value": 4484.294113758152,
       "direction": "bearish"
     },
     {
       "date": "2025-12-02",
-      "value": 4449.939824457334,
+      "value": 4449.939824452649,
       "direction": "bearish"
     },
     {
       "date": "2025-12-03",
-      "value": 4418.475700410038,
+      "value": 4418.475700405822,
       "direction": "bearish"
     },
     {
       "date": "2025-12-04",
-      "value": 4418.475700410038,
+      "value": 4418.475700405822,
       "direction": "bearish"
     },
     {
       "date": "2025-12-05",
-      "value": 4416.222817332131,
+      "value": 4416.222817328716,
       "direction": "bearish"
     },
     {
       "date": "2025-12-08",
-      "value": 4375.720555130168,
+      "value": 4375.7205551270945,
       "direction": "bearish"
     },
     {
       "date": "2025-12-09",
-      "value": 4305.533533796839,
+      "value": 4305.533533794072,
       "direction": "bearish"
     },
     {
       "date": "2025-12-10",
-      "value": 4305.533533796839,
+      "value": 4305.533533794072,
       "direction": "bearish"
     },
     {
       "date": "2025-12-11",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-12",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-15",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-16",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-17",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-18",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-19",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-22",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-23",
-      "value": 4273.544694113721,
+      "value": 4273.54469411148,
       "direction": "bearish"
     },
     {
       "date": "2025-12-24",
-      "value": 3976.3005831954847,
+      "value": 3976.300583196353,
       "direction": "bullish"
     },
     {
       "date": "2025-12-26",
-      "value": 4033.3705492899985,
+      "value": 4033.3705492907798,
       "direction": "bullish"
     },
     {
       "date": "2025-12-29",
-      "value": 4033.3705492899985,
+      "value": 4033.3705492907798,
       "direction": "bullish"
     },
     {
       "date": "2025-12-30",
-      "value": 4033.3705492899985,
+      "value": 4033.3705492907798,
       "direction": "bullish"
     },
     {
       "date": "2025-12-31",
-      "value": 4033.3705492899985,
+      "value": 4033.3705492907798,
       "direction": "bullish"
     },
     {
       "date": "2026-01-01",
-      "value": 3525.023096648918,
+      "value": 3525.023096648405,
       "direction": "bearish"
     },
     {
       "date": "2026-01-02",
-      "value": 3525.023096648918,
+      "value": 3525.023096648405,
       "direction": "bearish"
     },
     {
       "date": "2026-01-05",
-      "value": 3525.023096648918,
+      "value": 3525.023096648405,
       "direction": "bearish"
     },
     {
       "date": "2026-01-06",
-      "value": 3352.0230778135065,
+      "value": 3352.0230778131327,
       "direction": "bearish"
     },
     {
       "date": "2026-01-07",
-      "value": 3259.357293469656,
+      "value": 3259.3572934693198,
       "direction": "bearish"
     },
     {
       "date": "2026-01-08",
-      "value": 3229.911627599253,
+      "value": 3229.91162759895,
       "direction": "bearish"
     },
     {
       "date": "2026-01-09",
-      "value": 3149.5038632768274,
+      "value": 3149.503863276555,
       "direction": "bearish"
     },
     {
       "date": "2026-01-12",
-      "value": 3142.9401590780512,
+      "value": 3142.940159077806,
       "direction": "bearish"
     },
     {
       "date": "2026-01-13",
-      "value": 3096.8828741272773,
+      "value": 3096.8828741270563,
       "direction": "bearish"
     },
     {
       "date": "2026-01-14",
-      "value": 3045.681146773143,
+      "value": 3045.6811467729444,
       "direction": "bearish"
     },
     {
       "date": "2026-01-15",
-      "value": 3011.7195994786416,
+      "value": 3011.7195994784624,
       "direction": "bearish"
     },
     {
       "date": "2026-01-16",
-      "value": 2991.3877518354648,
+      "value": 2991.387751835304,
       "direction": "bearish"
     },
     {
       "date": "2026-01-19",
-      "value": 2959.1889302652,
+      "value": 2959.1889302650548,
       "direction": "bearish"
     },
     {
       "date": "2026-01-20",
-      "value": 2935.5201715160233,
+      "value": 2935.520171515893,
       "direction": "bearish"
     },
     {
       "date": "2026-01-21",
-      "value": 2850.6747827823897,
+      "value": 2850.6747827822724,
       "direction": "bearish"
     },
     {
       "date": "2026-01-22",
-      "value": 2850.6747827823897,
+      "value": 2850.6747827822724,
       "direction": "bearish"
     },
     {
       "date": "2026-01-23",
-      "value": 2835.8725652646735,
+      "value": 2835.872565264578,
       "direction": "bearish"
     },
     {
       "date": "2026-01-27",
-      "value": 2809.098589988206,
+      "value": 2809.0985899881202,
       "direction": "bearish"
     },
     {
       "date": "2026-01-28",
-      "value": 2809.098589988206,
+      "value": 2809.0985899881202,
       "direction": "bearish"
     },
     {
       "date": "2026-01-29",
-      "value": 2809.098589988206,
+      "value": 2809.0985899881202,
       "direction": "bearish"
     },
     {
       "date": "2026-01-30",
-      "value": 2797.6100445867537,
+      "value": 2797.6100445866914,
       "direction": "bearish"
     },
     {
       "date": "2026-02-02",
-      "value": 2726.379106046047,
+      "value": 2726.3791060459907,
       "direction": "bearish"
     },
     {
       "date": "2026-02-03",
-      "value": 2726.379106046047,
+      "value": 2726.3791060459907,
       "direction": "bearish"
     },
     {
       "date": "2026-02-04",
-      "value": 2726.379106046047,
+      "value": 2726.3791060459907,
       "direction": "bearish"
     },
     {
       "date": "2026-02-05",
-      "value": 2348.2633119780485,
+      "value": 2348.2633119784637,
       "direction": "bullish"
     },
     {
       "date": "2026-02-06",
-      "value": 2416.043918327876,
+      "value": 2416.0439183279127,
       "direction": "bullish"
     },
     {
       "date": "2026-02-09",
-      "value": 2464.712951788057,
+      "value": 2464.7129517880903,
       "direction": "bullish"
     },
     {
       "date": "2026-02-10",
-      "value": 2495.3316590506574,
+      "value": 2495.3316590506874,
       "direction": "bullish"
     },
     {
       "date": "2026-02-11",
-      "value": 2504.888483379967,
+      "value": 2504.888483379994,
       "direction": "bullish"
     },
     {
       "date": "2026-02-12",
-      "value": 2550.136390413064,
+      "value": 2550.136390413088,
       "direction": "bullish"
     },
     {
       "date": "2026-02-13",
-      "value": 2561.349374906914,
+      "value": 2561.3493749069357,
       "direction": "bullish"
     },
     {
       "date": "2026-02-16",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-17",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-18",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-19",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-20",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-23",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-24",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-25",
-      "value": 2571.3844569474722,
+      "value": 2571.384456947492,
       "direction": "bullish"
     },
     {
       "date": "2026-02-26",
-      "value": 2822.4211013194213,
+      "value": 2822.421101319413,
       "direction": "bearish"
     },
     {
       "date": "2026-02-27",
-      "value": 2811.298998511698,
+      "value": 2811.2989985116906,
       "direction": "bearish"
     },
     {
       "date": "2026-03-02",
-      "value": 2775.6024726839655,
+      "value": 2775.6024726839587,
       "direction": "bearish"
     },
     {
       "date": "2026-03-04",
-      "value": 2737.0956067632255,
+      "value": 2737.095606763219,
       "direction": "bearish"
     },
     {
       "date": "2026-03-05",
-      "value": 2732.046116887684,
+      "value": 2732.0461168876786,
       "direction": "bearish"
     },
     {
       "date": "2026-03-06",
-      "value": 2732.046116887684,
+      "value": 2732.0461168876786,
       "direction": "bearish"
     },
     {
       "date": "2026-03-09",
-      "value": 2659.119044132149,
+      "value": 2659.1190441321446,
       "direction": "bearish"
     },
     {
       "date": "2026-03-10",
-      "value": 2659.119044132149,
+      "value": 2659.1190441321446,
       "direction": "bearish"
     },
     {
       "date": "2026-03-11",
-      "value": 2659.119044132149,
+      "value": 2659.1190441321446,
       "direction": "bearish"
     },
     {
       "date": "2026-03-12",
-      "value": 2593.719514129368,
+      "value": 2593.7195141293646,
       "direction": "bearish"
     },
     {
       "date": "2026-03-13",
-      "value": 2576.614200900025,
+      "value": 2576.614200900022,
       "direction": "bearish"
     },
     {
       "date": "2026-03-16",
-      "value": 2576.614200900025,
+      "value": 2576.614200900022,
       "direction": "bearish"
     },
     {
       "date": "2026-03-17",
-      "value": 2576.614200900025,
+      "value": 2576.614200900022,
       "direction": "bearish"
     },
     {
       "date": "2026-03-18",
-      "value": 2576.614200900025,
+      "value": 2576.614200900022,
       "direction": "bearish"
     },
     {
       "date": "2026-03-19",
-      "value": 2576.614200900025,
+      "value": 2576.614200900022,
       "direction": "bearish"
     },
     {
       "date": "2026-03-20",
-      "value": 2576.614200900025,
+      "value": 2576.614200900022,
       "direction": "bearish"
     },
     {
       "date": "2026-03-23",
-      "value": 2542.3538495639477,
+      "value": 2542.353849563946,
       "direction": "bearish"
     },
     {
       "date": "2026-03-24",
-      "value": 2521.381806892709,
+      "value": 2521.3818068927076,
       "direction": "bearish"
     },
     {
       "date": "2026-03-25",
-      "value": 2521.381806892709,
+      "value": 2521.3818068927076,
       "direction": "bearish"
     },
     {
       "date": "2026-03-27",
-      "value": 2521.381806892709,
+      "value": 2521.3818068927076,
       "direction": "bearish"
     },
     {
       "date": "2026-03-30",
-      "value": 2482.9464415949024,
+      "value": 2482.946441594901,
       "direction": "bearish"
     },
     {
       "date": "2026-04-01",
-      "value": 2482.9464415949024,
+      "value": 2482.946441594901,
       "direction": "bearish"
     },
     {
       "date": "2026-04-02",
-      "value": 2482.9464415949024,
+      "value": 2482.946441594901,
       "direction": "bearish"
     },
     {
       "date": "2026-04-06",
-      "value": 2176.1398579200895,
+      "value": 2176.1398579200904,
       "direction": "bullish"
     },
     {
       "date": "2026-04-07",
-      "value": 2241.072612850737,
+      "value": 2241.0726128507376,
       "direction": "bullish"
     },
     {
       "date": "2026-04-08",
-      "value": 2309.5020703156633,
+      "value": 2309.502070315664,
       "direction": "bullish"
     },
     {
       "date": "2026-04-09",
-      "value": 2309.5020703156633,
+      "value": 2309.502070315664,
       "direction": "bullish"
     },
     {
       "date": "2026-04-10",
-      "value": 2312.4399618677967,
+      "value": 2312.439961867797,
       "direction": "bullish"
     },
     {
       "date": "2026-04-13",
-      "value": 2312.4399618677967,
+      "value": 2312.439961867797,
       "direction": "bullish"
     },
     {
       "date": "2026-04-15",
-      "value": 2349.178759249634,
+      "value": 2349.1787592496344,
       "direction": "bullish"
     },
     {
@@ -5638,7 +5615,7 @@
     },
     {
       "date": "2026-04-17",
-      "value": 2476.0421106660315,
+      "value": 2476.042110666032,
       "direction": "bullish"
     },
     {
@@ -5653,112 +5630,112 @@
     },
     {
       "date": "2026-04-22",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-04-23",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-04-24",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-04-27",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-04-28",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-04-29",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-04-30",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-04",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-05",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-06",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-07",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-08",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-11",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-12",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-13",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-14",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-15",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-18",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-19",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-20",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-21",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
       "date": "2026-05-22",
-      "value": 2647.2919973815915,
+      "value": 2647.291997381592,
       "direction": "bullish"
     },
     {
@@ -6448,23 +6425,21 @@
     },
     {
       "date": "2026-12-11",
-      "value": 3468.319240779487,
-      "direction": "bearish"
+      "value": 3148.9856643851053,
+      "direction": "bullish"
+    },
+    {
+      "date": "2026-12-14",
+      "value": 3148.9856643851053,
+      "direction": "bullish"
+    },
+    {
+      "date": "2026-12-15",
+      "value": 3148.9856643851053,
+      "direction": "bullish"
     }
   ],
   "sma200": [
-    {
-      "date": "2024-12-11",
-      "value": null
-    },
-    {
-      "date": "2024-12-12",
-      "value": null
-    },
-    {
-      "date": "2024-12-13",
-      "value": null
-    },
     {
       "date": "2024-12-16",
       "value": null
@@ -7251,15 +7226,15 @@
     },
     {
       "date": "2025-09-29",
-      "value": 5565.470251464843
+      "value": null
     },
     {
       "date": "2025-09-30",
-      "value": 5553.541252441406
+      "value": null
     },
     {
       "date": "2025-10-01",
-      "value": 5542.638752441406
+      "value": null
     },
     {
       "date": "2025-10-03",
@@ -8435,2985 +8410,2987 @@
     },
     {
       "date": "2026-12-11",
-      "value": null
+      "value": 2863.339835205078
+    },
+    {
+      "date": "2026-12-14",
+      "value": 2865.202502441406
+    },
+    {
+      "date": "2026-12-15",
+      "value": 2867.5728356933596
     }
   ],
   "adx": [
     {
-      "date": "2024-12-11",
+      "date": "2024-12-16",
       "adx": null,
       "plus_di": null,
       "minus_di": null
     },
     {
-      "date": "2024-12-12",
-      "adx": 99.99999999999999,
-      "plus_di": 2.6633058192639285,
-      "minus_di": -0.0
-    },
-    {
-      "date": "2024-12-13",
-      "adx": 93.63489399224954,
-      "plus_di": 2.5423575290157623,
-      "minus_di": 3.1636579289247053
-    },
-    {
-      "date": "2024-12-16",
-      "adx": 87.43050554122586,
-      "plus_di": 2.6855355618414762,
-      "minus_di": 3.0757754067672116
-    },
-    {
       "date": "2024-12-17",
-      "adx": 83.1714237921319,
-      "plus_di": 2.569703415526774,
-      "minus_di": 4.548919980350737
+      "adx": 100.0,
+      "plus_di": -0.0,
+      "minus_di": 54.13786661685036
     },
     {
       "date": "2024-12-18",
-      "adx": 78.97200601746371,
-      "plus_di": 6.742524319765795,
-      "minus_di": 4.099327041522371
+      "adx": 97.43824336688014,
+      "plus_di": 9.357925905585033,
+      "minus_di": 42.82683437402947
     },
     {
       "date": "2024-12-19",
-      "adx": 75.18951878303123,
-      "plus_di": 6.571609456424374,
-      "minus_di": 3.858094191093858
+      "adx": 94.9465932694029,
+      "plus_di": 8.713515265402007,
+      "minus_di": 37.82700181127452
     },
     {
       "date": "2024-12-20",
-      "adx": 71.46393238440962,
-      "plus_di": 5.810336099564065,
-      "minus_di": 9.287584988473599
+      "adx": 93.22339001380628,
+      "plus_di": 6.915877204106302,
+      "minus_di": 40.488450723957996
     },
     {
       "date": "2024-12-23",
-      "adx": 68.00445929997527,
-      "plus_di": 5.406824414290473,
-      "minus_di": 8.642588037074889
+      "adx": 91.62327270503799,
+      "plus_di": 6.1045311345924596,
+      "minus_di": 35.738489961773936
     },
     {
       "date": "2024-12-24",
-      "adx": 64.61900046366013,
-      "plus_di": 5.389884453277377,
-      "minus_di": 8.18802483121594
+      "adx": 89.99996329621419,
+      "plus_di": 6.0170937482769675,
+      "minus_di": 32.67423718929364
     },
     {
       "date": "2024-12-26",
-      "adx": 61.47536011565322,
-      "plus_di": 5.1794676667336725,
-      "minus_di": 7.868370877952269
+      "adx": 88.49260455944923,
+      "plus_di": 5.643353043876164,
+      "minus_di": 30.644737079480258
     },
     {
       "date": "2024-12-27",
-      "adx": 58.08926748680017,
-      "plus_di": 9.887449979415198,
-      "minus_di": 7.448299107348301
+      "adx": 84.83009735419876,
+      "plus_di": 12.866639064994283,
+      "minus_di": 28.121342682757042
     },
     {
       "date": "2024-12-30",
-      "adx": 54.8683931122957,
-      "plus_di": 9.175592608017697,
-      "minus_di": 11.91700276400484
+      "adx": 82.18576569528531,
+      "plus_di": 11.491557901029775,
+      "minus_di": 32.5453752612483
     },
     {
       "date": "2024-12-31",
-      "adx": 52.71566781692196,
-      "plus_di": 8.26083411245791,
-      "minus_di": 13.689107006501184
+      "adx": 80.10226048149015,
+      "plus_di": 9.869288673494443,
+      "minus_di": 32.14260551236557
     },
     {
       "date": "2025-01-01",
-      "adx": 50.28944184164267,
-      "plus_di": 8.985007377148241,
-      "minus_di": 13.131526686851114
+      "adx": 77.77488534709377,
+      "plus_di": 10.786425478425752,
+      "minus_di": 30.319602402036864
     },
     {
       "date": "2025-01-02",
-      "adx": 46.992528934466016,
-      "plus_di": 13.03046453466173,
-      "minus_di": 11.996197401878481
+      "adx": 74.01541196092121,
+      "plus_di": 16.02484743626011,
+      "minus_di": 26.78928773645453
     },
     {
       "date": "2025-01-03",
-      "adx": 45.11316402276571,
-      "plus_di": 17.045146399139682,
-      "minus_di": 11.203023658911142
+      "adx": 69.26345380529345,
+      "plus_di": 21.049740105862206,
+      "minus_di": 24.457306766368845
     },
     {
       "date": "2025-01-06",
-      "adx": 42.9122882123947,
-      "plus_di": 15.019473831408085,
-      "minus_di": 20.03217618749433
+      "adx": 66.5039040813913,
+      "plus_di": 17.875673402024816,
+      "minus_di": 33.6613338269818
     },
     {
       "date": "2025-01-07",
-      "adx": 41.362266547499246,
-      "plus_di": 13.929333720997505,
-      "minus_di": 21.42968301270274
+      "adx": 64.29014853899227,
+      "plus_di": 16.260948136683687,
+      "minus_di": 34.16945227652579
     },
     {
       "date": "2025-01-08",
-      "adx": 40.94636551063072,
-      "plus_di": 12.77937469789277,
-      "minus_di": 26.87096880973446
+      "adx": 62.982803261135665,
+      "plus_di": 14.62327902897282,
+      "minus_di": 39.52429365305089
     },
     {
       "date": "2025-01-09",
-      "adx": 40.62523061500245,
-      "plus_di": 12.217792288754842,
-      "minus_di": 26.23345551475721
+      "adx": 61.81761077254351,
+      "plus_di": 13.846852959847624,
+      "minus_di": 38.08219677127929
     },
     {
       "date": "2025-01-10",
-      "adx": 40.65274441240409,
-      "plus_di": 11.668587590848649,
-      "minus_di": 27.892936116523153
+      "adx": 60.9820443328582,
+      "plus_di": 13.10178177978273,
+      "minus_di": 39.4310886662501
     },
     {
       "date": "2025-01-13",
-      "adx": 41.580304861373044,
-      "plus_di": 10.215207696084454,
-      "minus_di": 33.85251090813422
+      "adx": 60.9085419244289,
+      "plus_di": 11.195149194484292,
+      "minus_di": 44.714917286743194
     },
     {
       "date": "2025-01-14",
-      "adx": 42.48106925854859,
-      "plus_di": 9.673903127393135,
-      "minus_di": 32.561921638699545
+      "adx": 60.871706866374886,
+      "plus_di": 10.508171104513442,
+      "minus_di": 42.553820982527746
     },
     {
       "date": "2025-01-15",
-      "adx": 41.860370027340146,
-      "plus_di": 14.463693566656358,
-      "minus_di": 29.227510768306335
+      "adx": 59.425754239488576,
+      "plus_di": 15.869190931062107,
+      "minus_di": 37.587960085707614
     },
     {
       "date": "2025-01-16",
-      "adx": 41.33090418825165,
-      "plus_di": 13.064609322315942,
-      "minus_di": 26.79559047140068
+      "adx": 58.12228035284069,
+      "plus_di": 14.143187555822651,
+      "minus_di": 33.94418087662128
     },
     {
       "date": "2025-01-17",
-      "adx": 41.07501523320111,
-      "plus_di": 12.221930328734432,
-      "minus_di": 27.04434355487142
+      "adx": 57.10976584754852,
+      "plus_di": 13.1256175187519,
+      "minus_di": 33.707328495590254
     },
     {
       "date": "2025-01-20",
-      "adx": 40.85766096944562,
-      "plus_di": 11.689043199515574,
-      "minus_di": 26.037053095895807
+      "adx": 56.18663734051612,
+      "plus_di": 12.490453701201497,
+      "minus_di": 32.26694143292977
     },
     {
       "date": "2025-01-21",
-      "adx": 41.648765395267354,
-      "plus_di": 10.436864439865028,
-      "minus_di": 32.98956588500102
+      "adx": 56.17837876520532,
+      "plus_di": 11.022695013855254,
+      "minus_di": 39.16146283773891
     },
     {
       "date": "2025-01-22",
-      "adx": 42.71512174628084,
-      "plus_di": 9.903663886538366,
-      "minus_di": 35.711958838820166
+      "adx": 56.45993811204425,
+      "plus_di": 10.40801153543098,
+      "minus_di": 41.78891044688048
     },
     {
       "date": "2025-01-23",
-      "adx": 43.3818290713875,
-      "plus_di": 10.652154454408457,
-      "minus_di": 33.777199895158915
+      "adx": 56.40540897915256,
+      "plus_di": 11.191315142145626,
+      "minus_di": 39.329852638578124
     },
     {
       "date": "2025-01-24",
-      "adx": 44.30411760158875,
-      "plus_di": 9.77395445587619,
-      "minus_di": 34.95182711818177
+      "adx": 56.62342747723957,
+      "plus_di": 10.196236257244754,
+      "minus_di": 40.10297319753532
     },
     {
       "date": "2025-01-27",
-      "adx": 45.39204275596748,
-      "plus_di": 9.219593297311086,
-      "minus_di": 36.34872100985703
+      "adx": 57.03245124184308,
+      "plus_di": 9.57529085817265,
+      "minus_di": 41.28914402659888
     },
     {
       "date": "2025-01-28",
-      "adx": 46.465846077579435,
-      "plus_di": 8.622207816870432,
-      "minus_di": 34.952123645450705
+      "adx": 57.46921794539366,
+      "plus_di": 8.912286537893628,
+      "minus_di": 39.45463772574193
     },
     {
       "date": "2025-01-29",
-      "adx": 46.598221731965396,
-      "plus_di": 11.336093431487955,
-      "minus_di": 32.53347765046923
+      "adx": 57.02577670863888,
+      "plus_di": 11.777332867287653,
+      "minus_di": 36.5508752837327
     },
     {
       "date": "2025-01-30",
-      "adx": 46.72114198246664,
-      "plus_di": 10.735879733990195,
-      "minus_di": 30.81092313633572
+      "adx": 56.614009845938014,
+      "plus_di": 11.11634345201474,
+      "minus_di": 34.49949897011818
     },
     {
       "date": "2025-01-31",
-      "adx": 45.51602806584562,
-      "plus_di": 15.15134168839333,
-      "minus_di": 28.04536217534841
+      "adx": 54.927112200713786,
+      "plus_di": 15.73564884740603,
+      "minus_di": 31.23464455032669
     },
     {
       "date": "2025-02-01",
-      "adx": 42.43726093682298,
-      "plus_di": 24.792316743703978,
-      "minus_di": 23.623894013784827
+      "adx": 51.05465981665227,
+      "plus_di": 25.7177163714031,
+      "minus_di": 26.0869691999189
     },
     {
       "date": "2025-02-03",
-      "adx": 39.57840574558767,
-      "plus_di": 23.472219601961783,
-      "minus_di": 22.366010965306206
+      "adx": 47.45881117430943,
+      "plus_di": 24.28966947963314,
+      "minus_di": 24.638418529880912
     },
     {
       "date": "2025-02-04",
-      "adx": 38.01120484975767,
-      "plus_di": 20.295299127918863,
-      "minus_di": 28.9876199061969
+      "adx": 45.48248964454154,
+      "plus_di": 20.881009614124874,
+      "minus_di": 31.185042632206265
     },
     {
       "date": "2025-02-05",
-      "adx": 36.555946875058375,
-      "plus_di": 19.345136896639286,
-      "minus_di": 27.63051048711633
+      "adx": 43.647333938328494,
+      "plus_di": 19.869161395186953,
+      "minus_di": 29.673883429274035
     },
     {
       "date": "2025-02-06",
-      "adx": 36.510070947421696,
-      "plus_di": 16.572313276080965,
-      "minus_di": 35.14641322133831
+      "adx": 43.196112532267385,
+      "plus_di": 16.93614065518911,
+      "minus_di": 37.11269917513253
     },
     {
       "date": "2025-02-07",
-      "adx": 36.46747187175906,
-      "plus_di": 15.523006596824763,
-      "minus_di": 32.921053035909196
+      "adx": 42.77712122663921,
+      "plus_di": 15.833844886570592,
+      "minus_di": 34.69720369150082
     },
     {
       "date": "2025-02-10",
-      "adx": 36.6272758516517,
-      "plus_di": 14.33274957372747,
-      "minus_di": 32.4334984915933
+      "adx": 42.58030184804039,
+      "plus_di": 14.588508921201614,
+      "minus_di": 34.05740715773297
     },
     {
       "date": "2025-02-11",
-      "adx": 36.85861724762887,
-      "plus_di": 13.919676766092048,
-      "minus_di": 32.37589508638712
+      "adx": 42.477603668768445,
+      "plus_di": 14.157564523140227,
+      "minus_di": 33.950394867161
     },
     {
       "date": "2025-02-12",
-      "adx": 36.845778912532246,
-      "plus_di": 14.316486420328012,
-      "minus_di": 30.902191158648353
+      "adx": 42.15557100589025,
+      "plus_di": 14.552736485184758,
+      "minus_di": 32.36822506186267
     },
     {
       "date": "2025-02-13",
-      "adx": 36.333778796504035,
-      "plus_di": 15.987377755309357,
-      "minus_di": 29.481542704772814
+      "adx": 41.35813099569957,
+      "plus_di": 16.250435482931245,
+      "minus_di": 30.8464134345908
     },
     {
       "date": "2025-02-14",
-      "adx": 36.34490646578279,
-      "plus_di": 14.759804737929326,
-      "minus_di": 31.72013201262786
+      "adx": 41.08965316016808,
+      "plus_di": 14.976569521538302,
+      "minus_di": 33.024826084941694
     },
     {
       "date": "2025-02-17",
-      "adx": 36.45015324857424,
-      "plus_di": 14.115209406405455,
-      "minus_di": 31.284718063660762
+      "adx": 40.932562254678636,
+      "plus_di": 14.309438618655259,
+      "minus_di": 32.52259447802758
     },
     {
       "date": "2025-02-18",
-      "adx": 36.73887983837526,
-      "plus_di": 13.369182707207178,
-      "minus_di": 31.563451010508185
+      "adx": 40.97238219001199,
+      "plus_di": 13.538848545730522,
+      "minus_di": 32.73993495697871
     },
     {
       "date": "2025-02-19",
-      "adx": 37.00698310033336,
-      "plus_di": 12.749400878700637,
-      "minus_di": 30.10020125099047
+      "adx": 41.009357844250104,
+      "plus_di": 12.899895389955658,
+      "minus_di": 31.194804683162157
     },
     {
       "date": "2025-02-20",
-      "adx": 37.018263000866426,
-      "plus_di": 13.047521812818896,
-      "minus_di": 28.481885055118678
+      "adx": 40.80684015338362,
+      "plus_di": 13.194863723809435,
+      "minus_di": 29.48907907278626
     },
     {
       "date": "2025-02-21",
-      "adx": 36.80852591541954,
-      "plus_di": 13.397409342294191,
-      "minus_di": 27.251269079237098
+      "adx": 40.3992298040062,
+      "plus_di": 13.543977690357835,
+      "minus_di": 28.19420199799562
     },
     {
       "date": "2025-02-24",
-      "adx": 36.941556263107465,
-      "plus_di": 12.775091275454205,
-      "minus_di": 28.885725054056273
+      "adx": 40.340377625868264,
+      "plus_di": 12.905092204416269,
+      "minus_di": 29.809532963989543
     },
     {
       "date": "2025-02-25",
-      "adx": 36.69356577624527,
-      "plus_di": 13.53753872522171,
-      "minus_di": 27.15831437603442
+      "adx": 39.91522291472385,
+      "plus_di": 13.670761871770663,
+      "minus_di": 28.00090177190395
     },
     {
       "date": "2025-02-27",
-      "adx": 37.03335611831146,
-      "plus_di": 12.731026472001416,
-      "minus_di": 30.757149728333033
+      "adx": 40.078083051137185,
+      "plus_di": 12.845161936187925,
+      "minus_di": 31.598124231255916
     },
     {
       "date": "2025-02-28",
-      "adx": 37.52063582793608,
-      "plus_di": 12.072374283316964,
-      "minus_di": 30.93210618981042
+      "adx": 40.397569429687316,
+      "plus_di": 12.171983087492789,
+      "minus_di": 31.731277410431396
     },
     {
       "date": "2025-03-03",
-      "adx": 36.89156691841201,
-      "plus_di": 15.78061789724031,
-      "minus_di": 28.493279046398488
+      "adx": 39.615018079145756,
+      "plus_di": 15.916550428229023,
+      "minus_di": 29.199571652652917
     },
     {
       "date": "2025-03-04",
-      "adx": 35.98526374731838,
-      "plus_di": 16.25193625735702,
-      "minus_di": 26.631041726236617
+      "adx": 38.56654694091206,
+      "plus_di": 16.38414058911151,
+      "minus_di": 27.269895248388618
     },
     {
       "date": "2025-03-05",
-      "adx": 33.65877312845212,
-      "plus_di": 22.311582597434477,
-      "minus_di": 23.889054892286264
+      "adx": 36.10763336116706,
+      "plus_di": 22.490575624120417,
+      "minus_di": 24.434080783236865
     },
     {
       "date": "2025-03-06",
-      "adx": 31.577351680503707,
-      "plus_di": 20.895339574709386,
-      "minus_di": 22.87318348315741
+      "adx": 33.902220658506145,
+      "plus_di": 21.049622678931097,
+      "minus_di": 23.373791529084492
     },
     {
       "date": "2025-03-07",
-      "adx": 29.644603193123036,
-      "plus_di": 20.118680179224935,
-      "minus_di": 22.02300955832991
+      "adx": 31.85433743460673,
+      "plus_di": 20.260187640551504,
+      "minus_di": 22.497191967453947
     },
     {
       "date": "2025-03-10",
-      "adx": 28.805725036587937,
-      "plus_di": 18.73495554611501,
-      "minus_di": 26.904572004572977
+      "adx": 30.89689683468071,
+      "plus_di": 18.855059810299025,
+      "minus_di": 27.386752312009076
     },
     {
       "date": "2025-03-11",
-      "adx": 28.303794674688408,
-      "plus_di": 16.840940667635326,
-      "minus_di": 26.218790278220034
+      "adx": 30.28176956013034,
+      "plus_di": 16.934564464820742,
+      "minus_di": 26.64669918333174
     },
     {
       "date": "2025-03-12",
-      "adx": 27.44640271434296,
-      "plus_di": 17.987569627302094,
-      "minus_di": 24.99363862324356
+      "adx": 29.31934097140421,
+      "plus_di": 18.085006460525925,
+      "minus_di": 25.392626756565342
     },
     {
       "date": "2025-03-13",
-      "adx": 26.630847049722064,
-      "plus_di": 17.262648738114986,
-      "minus_di": 23.852906202302403
+      "adx": 28.406250848457756,
+      "plus_di": 17.350650474477852,
+      "minus_di": 24.22575839440416
     },
     {
       "date": "2025-03-17",
-      "adx": 25.38630823932149,
-      "plus_di": 18.722890875988064,
-      "minus_di": 22.52027435609556
+      "adx": 27.071004367710742,
+      "plus_di": 18.815369093921376,
+      "minus_di": 22.86356018622431
     },
     {
       "date": "2025-03-18",
-      "adx": 24.230665058235243,
-      "plus_di": 18.722890875988064,
-      "minus_di": 22.52027435609556
+      "adx": 25.831132635588514,
+      "plus_di": 18.81536909392138,
+      "minus_di": 22.863560186224312
     },
     {
       "date": "2025-03-19",
-      "adx": 22.757366324411702,
-      "plus_di": 22.946624411406845,
-      "minus_di": 21.349961594607702
+      "adx": 24.20834063454002,
+      "plus_di": 23.06010308105437,
+      "minus_di": 21.668140192240443
     },
     {
       "date": "2025-03-20",
-      "adx": 21.15826067299064,
-      "plus_di": 21.925886424745375,
-      "minus_di": 21.76428208180781
+      "adx": 22.48602846176464,
+      "plus_di": 22.028323435584635,
+      "minus_di": 22.070645311005467
     },
     {
       "date": "2025-03-21",
-      "adx": 19.837947383101127,
-      "plus_di": 20.512312876724263,
-      "minus_di": 21.639396739752787
+      "adx": 21.10241049329201,
+      "plus_di": 20.600385392138577,
+      "minus_di": 21.92521822515597
     },
     {
       "date": "2025-03-24",
-      "adx": 19.12179674785866,
-      "plus_di": 19.517090802901883,
-      "minus_di": 23.763735585103234
+      "adx": 20.323575930728456,
+      "plus_di": 19.595694978600395,
+      "minus_di": 24.046659390057734
     },
     {
       "date": "2025-03-25",
-      "adx": 17.882966772580982,
-      "plus_di": 21.191058436554325,
-      "minus_di": 21.958330995625776
+      "adx": 19.026188192926742,
+      "plus_di": 21.271698932998056,
+      "minus_di": 22.21098917728194
     },
     {
       "date": "2025-03-26",
-      "adx": 17.467666760968257,
-      "plus_di": 24.923550039608045,
-      "minus_di": 19.555479744562835
+      "adx": 18.50316877181645,
+      "plus_di": 25.011279066649085,
+      "minus_di": 19.770103530650456
     },
     {
       "date": "2025-03-27",
-      "adx": 17.275406662581137,
-      "plus_di": 25.08893009390338,
-      "minus_di": 18.629137351041447
+      "adx": 18.211213989537285,
+      "plus_di": 25.173159611426623,
+      "minus_di": 18.829782658819383
     },
     {
       "date": "2025-03-28",
-      "adx": 17.531277500664814,
-      "plus_di": 25.912583631813412,
-      "minus_di": 16.968598810620556
+      "adx": 18.375362657243066,
+      "plus_di": 25.9923298738374,
+      "minus_di": 17.145138984578146
     },
     {
       "date": "2025-04-01",
-      "adx": 18.20904121827423,
-      "plus_di": 26.418636656156274,
-      "minus_di": 15.17897472783944
+      "adx": 18.968972599548607,
+      "plus_di": 26.491621439009666,
+      "minus_di": 15.330903486418578
     },
     {
       "date": "2025-04-02",
-      "adx": 19.233526181242897,
-      "plus_di": 27.80147725595216,
-      "minus_di": 14.146607669270452
+      "adx": 19.91635967961374,
+      "plus_di": 27.873752720172362,
+      "minus_di": 14.284983664324896
     },
     {
       "date": "2025-04-03",
-      "adx": 20.396480411208703,
-      "plus_di": 28.166714458528386,
-      "minus_di": 13.403205148796989
+      "adx": 21.008334141021194,
+      "plus_di": 28.23624908398476,
+      "minus_di": 13.532113741383853
     },
     {
       "date": "2025-04-04",
-      "adx": 20.89979875604637,
-      "plus_di": 26.631772031636636,
-      "minus_di": 15.162261609797941
+      "adx": 21.448060850694873,
+      "plus_di": 26.693262457300804,
+      "minus_di": 15.288990076955875
     },
     {
       "date": "2025-04-07",
-      "adx": 22.072158773344903,
-      "plus_di": 18.50363780885739,
-      "minus_di": 40.5312188130072
+      "adx": 22.587109787198713,
+      "plus_di": 18.530722000882538,
+      "minus_di": 40.66789410747279
     },
     {
       "date": "2025-04-08",
-      "adx": 23.16077878940783,
-      "plus_di": 17.044994340636283,
-      "minus_di": 37.33613911076976
+      "adx": 23.644798085380845,
+      "plus_di": 17.06736076362768,
+      "minus_di": 37.456372190796976
     },
     {
       "date": "2025-04-09",
-      "adx": 24.361094775129253,
-      "plus_di": 16.245638471443947,
-      "minus_di": 37.87510207295477
+      "adx": 24.815989841081315,
+      "plus_di": 16.26560730807403,
+      "minus_di": 37.99059525025719
     },
     {
       "date": "2025-04-11",
-      "adx": 25.12705666446434,
-      "plus_di": 17.084954790363525,
-      "minus_di": 35.55261529461034
+      "adx": 25.554992494143917,
+      "plus_di": 17.105024589301046,
+      "minus_di": 35.65734225726554
     },
     {
       "date": "2025-04-15",
-      "adx": 25.019847583350348,
-      "plus_di": 20.635762797813967,
-      "minus_di": 33.403040448681296
+      "adx": 25.42287072376507,
+      "plus_di": 20.659892912798053,
+      "minus_di": 33.49823231599805
     },
     {
       "date": "2025-04-16",
-      "adx": 24.5969174474309,
-      "plus_di": 21.347216601606338,
-      "minus_di": 31.426347641836596
+      "adx": 24.976825005176426,
+      "plus_di": 21.37091116740703,
+      "minus_di": 31.513135650315995
     },
     {
       "date": "2025-04-17",
-      "adx": 23.739499713002473,
-      "plus_di": 22.987210285993054,
-      "minus_di": 29.61093053993383
+      "adx": 24.097938242553578,
+      "plus_di": 23.01169389809175,
+      "minus_di": 29.69030780524928
     },
     {
       "date": "2025-04-21",
-      "adx": 22.153490849925497,
-      "plus_di": 28.23688080497583,
-      "minus_di": 27.382908120399996
+      "adx": 22.48079072273771,
+      "plus_di": 28.26591217098512,
+      "minus_di": 27.45359257498847
     },
     {
       "date": "2025-04-22",
-      "adx": 20.857632725776742,
-      "plus_di": 28.56776200954306,
-      "minus_di": 26.36417973920129
+      "adx": 21.156058272987085,
+      "plus_di": 28.596099941933954,
+      "minus_di": 26.431037187274285
     },
     {
       "date": "2025-04-23",
-      "adx": 19.469157677619588,
-      "plus_di": 27.002069940886795,
-      "minus_di": 27.77940929888735
+      "adx": 19.75127031821327,
+      "plus_di": 27.027118317256093,
+      "minus_di": 27.84416651211768
     },
     {
       "date": "2025-04-24",
-      "adx": 18.103309725417613,
-      "plus_di": 26.293143857945108,
-      "minus_di": 26.47640529742538
+      "adx": 18.37026200677269,
+      "plus_di": 26.31626750288046,
+      "minus_di": 26.536745940405275
     },
     {
       "date": "2025-04-25",
-      "adx": 17.488464570431926,
-      "plus_di": 24.15176285365041,
-      "minus_di": 29.219631638801513
+      "adx": 17.74056993831489,
+      "plus_di": 24.170924577559752,
+      "minus_di": 29.27771377202661
     },
     {
       "date": "2025-04-28",
-      "adx": 16.917536926516643,
-      "plus_di": 23.04838695353466,
-      "minus_di": 27.884729604698425
+      "adx": 17.155855874746933,
+      "plus_di": 23.065651272583175,
+      "minus_di": 27.938920323760712
     },
     {
       "date": "2025-04-29",
-      "adx": 16.234658039915296,
-      "plus_di": 28.843633001306838,
-      "minus_di": 24.890302432468786
+      "adx": 16.45189693045285,
+      "plus_di": 28.86382897385219,
+      "minus_di": 24.93619549530735
     },
     {
       "date": "2025-04-30",
-      "adx": 15.33884415291287,
-      "plus_di": 26.01473579261281,
-      "minus_di": 24.161591741017226
+      "adx": 15.536749090546511,
+      "plus_di": 26.03084209128368,
+      "minus_di": 24.20243753034731
     },
     {
       "date": "2025-05-02",
-      "adx": 14.507016972124903,
-      "plus_di": 24.856247369320005,
-      "minus_di": 23.085627543516367
+      "adx": 14.686968953490625,
+      "plus_di": 24.870811335037,
+      "minus_di": 23.12388725475931
     },
     {
       "date": "2025-05-05",
-      "adx": 14.254066231933791,
-      "plus_di": 26.67392311699812,
-      "minus_di": 21.402052663300644
+      "adx": 14.417448614751779,
+      "plus_di": 26.688623622435955,
+      "minus_di": 21.43640948281863
     },
     {
       "date": "2025-05-06",
-      "adx": 14.202822265506688,
-      "plus_di": 26.178225513766286,
-      "minus_di": 19.93591534192424
+      "adx": 14.350861614068126,
+      "plus_di": 26.191613694113954,
+      "minus_di": 19.967016031432546
     },
     {
       "date": "2025-05-07",
-      "adx": 13.764798189248882,
-      "plus_di": 25.065260837356565,
-      "minus_di": 21.32161489741478
+      "adx": 13.898897213920405,
+      "plus_di": 25.07742455738016,
+      "minus_di": 21.352207986162966
     },
     {
       "date": "2025-05-08",
-      "adx": 13.591553341117342,
-      "plus_di": 25.507678071329707,
-      "minus_di": 20.312013559888214
+      "adx": 13.712752449100115,
+      "plus_di": 25.519513510973653,
+      "minus_di": 20.340591264556956
     },
     {
       "date": "2025-05-09",
-      "adx": 12.757042771013648,
-      "plus_di": 24.07330033267533,
-      "minus_di": 23.171674697035638
+      "adx": 12.866742659387572,
+      "plus_di": 24.08371104034707,
+      "minus_di": 23.200157396275596
     },
     {
       "date": "2025-05-12",
-      "adx": 13.211122826102384,
-      "plus_di": 30.048322604076887,
-      "minus_di": 20.404657479046808
+      "adx": 13.310345362628116,
+      "plus_di": 30.060272902453626,
+      "minus_di": 20.428448404234032
     },
     {
       "date": "2025-05-13",
-      "adx": 13.632768591541925,
-      "plus_di": 28.669528372971186,
-      "minus_di": 19.468371470989222
+      "adx": 13.722262158494335,
+      "plus_di": 28.680317277054073,
+      "minus_di": 19.490654113906537
     },
     {
       "date": "2025-05-14",
-      "adx": 13.845765515154119,
-      "plus_di": 27.471146877913146,
-      "minus_di": 19.643223549866203
+      "adx": 13.926322825636293,
+      "plus_di": 27.48097427172768,
+      "minus_di": 19.664648848046358
     },
     {
       "date": "2025-05-15",
-      "adx": 14.921343708376677,
-      "plus_di": 31.828012736309887,
-      "minus_di": 17.55454676489112
+      "adx": 14.993800276864963,
+      "plus_di": 31.838452835116392,
+      "minus_di": 17.572898159956342
     },
     {
       "date": "2025-05-16",
-      "adx": 15.920094887797623,
-      "plus_di": 31.095734961362567,
-      "minus_di": 17.150663413715442
+      "adx": 15.985029338720159,
+      "plus_di": 31.10566250919382,
+      "minus_di": 17.16844227019541
     },
     {
       "date": "2025-05-19",
-      "adx": 16.958503374819593,
-      "plus_di": 30.899759657970538,
-      "minus_di": 16.47150739021315
+      "adx": 17.01648231363724,
+      "plus_di": 30.90922396273593,
+      "minus_di": 16.488339454099933
     },
     {
       "date": "2025-05-20",
-      "adx": 17.231583357527732,
-      "plus_di": 28.962118901146198,
-      "minus_di": 18.995704731209088
+      "adx": 17.283402108926236,
+      "plus_di": 28.970341045198058,
+      "minus_di": 19.012325735595848
     },
     {
       "date": "2025-05-21",
-      "adx": 17.059662056737558,
-      "plus_di": 27.16517681652386,
-      "minus_di": 20.150740979154254
+      "adx": 17.10593431275645,
+      "plus_di": 27.172324593335667,
+      "minus_di": 20.1666929876154
     },
     {
       "date": "2025-05-22",
-      "adx": 16.35157353078826,
-      "plus_di": 25.49712808749617,
-      "minus_di": 22.0959271849977
+      "adx": 16.39290799319195,
+      "plus_di": 25.503345386840223,
+      "minus_di": 22.11147248657716
     },
     {
       "date": "2025-05-23",
-      "adx": 15.966183049594214,
-      "plus_di": 25.889233131933334,
-      "minus_di": 20.77648699824809
+      "adx": 16.002956969826343,
+      "plus_di": 25.89518769060037,
+      "minus_di": 20.79073824910862
     },
     {
       "date": "2025-05-26",
-      "adx": 15.807766191273489,
-      "plus_di": 26.120160909867934,
-      "minus_di": 19.806064114336095
+      "adx": 15.840325622757407,
+      "plus_di": 26.12589825514301,
+      "minus_di": 19.81939327353689
     },
     {
       "date": "2025-05-27",
-      "adx": 16.159364361351372,
-      "plus_di": 28.40311420984225,
-      "minus_di": 18.649119930178234
+      "adx": 16.18806963361189,
+      "plus_di": 28.40908399577923,
+      "minus_di": 18.661382613506397
     },
     {
       "date": "2025-05-28",
-      "adx": 16.485848376423693,
-      "plus_di": 27.633773544116355,
-      "minus_di": 18.143980731839424
+      "adx": 16.510974786548193,
+      "plus_di": 27.639395474393808,
+      "minus_di": 18.155788980394842
     },
     {
       "date": "2025-05-29",
-      "adx": 17.24019108748614,
-      "plus_di": 29.861845181104268,
-      "minus_di": 17.14741644589517
+      "adx": 17.262058419125072,
+      "plus_di": 29.867667649162637,
+      "minus_di": 17.158348133749286
     },
     {
       "date": "2025-05-30",
-      "adx": 18.127166353779547,
-      "plus_di": 30.197119722885226,
-      "minus_di": 16.382583596776062
+      "adx": 18.14603683350184,
+      "plus_di": 30.202755665149482,
+      "minus_di": 16.39286052833224
     },
     {
       "date": "2025-06-02",
-      "adx": 18.467424227009403,
-      "plus_di": 28.710893295122858,
-      "minus_di": 18.014978400653632
+      "adx": 18.483643220377,
+      "plus_di": 28.715943142964022,
+      "minus_di": 18.02508842758446
     },
     {
       "date": "2025-06-03",
-      "adx": 18.765473628628296,
-      "plus_di": 27.502678944603655,
-      "minus_di": 17.348353287484365
+      "adx": 18.779235271897637,
+      "plus_di": 27.507275888980235,
+      "minus_di": 17.357905165361803
     },
     {
       "date": "2025-06-04",
-      "adx": 18.28221037511704,
-      "plus_di": 25.90142044473535,
-      "minus_di": 20.351203580511395
+      "adx": 18.293883727264696,
+      "plus_di": 25.905449703418494,
+      "minus_di": 20.360761803793014
     },
     {
       "date": "2025-06-05",
-      "adx": 18.457279229840022,
-      "plus_di": 28.1495085740418,
-      "minus_di": 18.48143396123913
+      "adx": 18.467063358523742,
+      "plus_di": 28.15355005390426,
+      "minus_di": 18.4897957634618
     },
     {
       "date": "2025-06-06",
-      "adx": 19.14465811488469,
-      "plus_di": 30.090546993758217,
-      "minus_di": 16.896351633943226
+      "adx": 19.15274015277894,
+      "plus_di": 30.094543703768444,
+      "minus_di": 16.903749623126735
     },
     {
       "date": "2025-06-09",
-      "adx": 20.336659198283748,
-      "plus_di": 33.210833090573466,
-      "minus_di": 15.688790671538191
+      "adx": 20.343225895030944,
+      "plus_di": 33.214994753900854,
+      "minus_di": 15.695485462405678
     },
     {
       "date": "2025-06-10",
-      "adx": 21.5770299505554,
-      "plus_di": 32.344179221841834,
-      "minus_di": 14.632937331407877
+      "adx": 21.582206812147643,
+      "plus_di": 32.34794402978659,
+      "minus_di": 14.63903927963493
     },
     {
       "date": "2025-06-11",
-      "adx": 22.28907773731784,
-      "plus_di": 31.162211854156652,
-      "minus_di": 16.21632214472918
+      "adx": 22.293036838128177,
+      "plus_di": 31.16568567305153,
+      "minus_di": 16.222406564817597
     },
     {
       "date": "2025-06-12",
-      "adx": 21.67431306058881,
-      "plus_di": 27.97823073990593,
-      "minus_di": 21.24352665824529
+      "adx": 21.677335868327898,
+      "plus_di": 27.98097859861966,
+      "minus_di": 21.24957508136605
     },
     {
       "date": "2025-06-13",
-      "adx": 20.18187707174925,
-      "plus_di": 26.123144472744542,
-      "minus_di": 25.718669859152612
+      "adx": 20.18415542934905,
+      "plus_di": 26.12550830251447,
+      "minus_di": 25.72480404746291
     },
     {
       "date": "2025-06-16",
-      "adx": 19.277368265588017,
-      "plus_di": 28.073814554441533,
-      "minus_di": 24.14742790982829
+      "adx": 19.278966511270536,
+      "plus_di": 28.076233200750654,
+      "minus_di": 24.153026811066024
     },
     {
       "date": "2025-06-17",
-      "adx": 18.48081980395242,
-      "plus_di": 27.084012257513695,
-      "minus_di": 23.01326306519128
+      "adx": 18.481787699527597,
+      "plus_di": 27.086220941323305,
+      "minus_di": 23.01848856519098
     },
     {
       "date": "2025-06-18",
-      "adx": 18.09828882455312,
-      "plus_di": 28.084890730928347,
-      "minus_di": 21.567785297064507
+      "adx": 18.09868224749472,
+      "plus_di": 28.087051982869646,
+      "minus_di": 21.5725506799289
     },
     {
       "date": "2025-06-19",
-      "adx": 17.994082797437617,
-      "plus_di": 28.23224697829564,
-      "minus_di": 20.17720283439389
+      "adx": 17.99395159640175,
+      "plus_di": 28.234281448083436,
+      "minus_di": 20.181542261089945
     },
     {
       "date": "2025-06-20",
-      "adx": 19.06661650374177,
-      "plus_di": 34.55268164973172,
-      "minus_di": 17.402505677044008
+      "adx": 19.066052134333795,
+      "plus_di": 34.55490156985823,
+      "minus_di": 17.40604407324544
     },
     {
       "date": "2025-06-23",
-      "adx": 20.742042229135492,
-      "plus_di": 36.52173807908936,
-      "minus_di": 14.728721932458614
+      "adx": 20.741116774148562,
+      "plus_di": 36.523739571990816,
+      "minus_di": 14.731550068356869
     },
     {
       "date": "2025-06-24",
-      "adx": 22.29779468842966,
-      "plus_di": 33.97707648036811,
-      "minus_di": 13.702494401375423
+      "adx": 22.296533939690846,
+      "plus_di": 33.97879102664977,
+      "minus_di": 13.705065996451085
     },
     {
       "date": "2025-06-25",
-      "adx": 23.74242197205996,
-      "plus_di": 32.57721513562477,
-      "minus_di": 13.137949295497036
+      "adx": 23.740849879122965,
+      "plus_di": 32.57878124783919,
+      "minus_di": 13.140383562657979
     },
     {
       "date": "2025-06-26",
-      "adx": 24.453408037291904,
-      "plus_di": 30.88019375622728,
-      "minus_di": 15.31436906074466
+      "adx": 24.451590582546075,
+      "plus_di": 30.88158889076911,
+      "minus_di": 15.316791158151313
     },
     {
       "date": "2025-06-27",
-      "adx": 24.827744193275098,
-      "plus_di": 28.556017222037593,
-      "minus_di": 15.479932124692825
+      "adx": 24.82571791547102,
+      "plus_di": 28.557194135850324,
+      "minus_di": 15.482179980382663
     },
     {
       "date": "2025-06-30",
-      "adx": 25.656928530186953,
-      "plus_di": 29.296140254389833,
-      "minus_di": 13.648640431701148
+      "adx": 25.654728166922403,
+      "plus_di": 29.29720971873528,
+      "minus_di": 13.650543702519
     },
     {
       "date": "2025-07-01",
-      "adx": 26.426885414462248,
-      "plus_di": 28.11638392875019,
-      "minus_di": 13.099009328564014
+      "adx": 26.424523400412973,
+      "plus_di": 28.117361696575863,
+      "minus_di": 13.100813296673616
     },
     {
       "date": "2025-07-02",
-      "adx": 26.478355490296103,
-      "plus_di": 25.915203203529085,
-      "minus_di": 14.848807156666346
+      "adx": 26.475881322214903,
+      "plus_di": 25.916020795401035,
+      "minus_di": 14.85053636683985
     },
     {
       "date": "2025-07-03",
-      "adx": 26.560093511940618,
-      "plus_di": 24.899935856538043,
-      "minus_di": 14.12123864945992
+      "adx": 26.55751620723723,
+      "plus_di": 24.90067670505684,
+      "minus_di": 14.122856841219793
     },
     {
       "date": "2025-07-04",
-      "adx": 27.077298497622433,
-      "plus_di": 17.988411600174615,
-      "minus_di": 36.35803360510958
+      "adx": 27.074995097570437,
+      "plus_di": 17.988766408559407,
+      "minus_di": 36.359783017551
     },
     {
       "date": "2025-07-07",
-      "adx": 27.557560270041257,
-      "plus_di": 17.47897047955288,
-      "minus_di": 35.32835528803071
+      "adx": 27.555511210022694,
+      "plus_di": 17.47930231911099,
+      "minus_di": 35.330029040715516
     },
     {
       "date": "2025-07-08",
-      "adx": 28.227206214714215,
-      "plus_di": 16.569927057247344,
-      "minus_di": 35.97680223751665
+      "adx": 28.225386390120264,
+      "plus_di": 16.57021978244232,
+      "minus_di": 35.97840453015038
     },
     {
       "date": "2025-07-09",
-      "adx": 28.849020306196245,
-      "plus_di": 15.937517523260079,
-      "minus_di": 34.6037079167768
+      "adx": 28.84741334306801,
+      "plus_di": 15.93778445161875,
+      "minus_di": 34.60521730208235
     },
     {
       "date": "2025-07-10",
-      "adx": 29.471537024037175,
-      "plus_di": 15.58205090921851,
-      "minus_di": 34.331826945488444
+      "adx": 29.47012635106099,
+      "plus_di": 15.582303847154773,
+      "minus_di": 34.33329651807608
     },
     {
       "date": "2025-07-11",
-      "adx": 30.218681203695823,
-      "plus_di": 15.013161205111293,
-      "minus_di": 34.97368743027586
+      "adx": 30.217447773841144,
+      "plus_di": 15.013392515771029,
+      "minus_di": 34.9751173306934
     },
     {
       "date": "2025-07-14",
-      "adx": 31.096044585125448,
-      "plus_di": 14.362077580947787,
-      "minus_di": 35.59451140341406
+      "adx": 31.09497045380207,
+      "plus_di": 14.36228529214881,
+      "minus_di": 35.595892228599844
     },
     {
       "date": "2025-07-15",
-      "adx": 31.803640564386146,
-      "plus_di": 14.28616904089331,
-      "minus_di": 34.143483034762305
+      "adx": 31.80271476537019,
+      "plus_di": 14.286366767106612,
+      "minus_di": 34.14477856360492
     },
     {
       "date": "2025-07-16",
-      "adx": 31.878273099437862,
-      "plus_di": 16.540086352437676,
-      "minus_di": 32.72191190753238
+      "adx": 31.877486847034213,
+      "plus_di": 16.540319024673064,
+      "minus_di": 32.72312626252356
     },
     {
       "date": "2025-07-17",
-      "adx": 31.94757473912874,
-      "plus_di": 15.938284644731283,
-      "minus_di": 31.53134360905013
+      "adx": 31.946918065722237,
+      "plus_di": 15.938497741854134,
+      "minus_di": 31.532491801617393
     },
     {
       "date": "2025-07-18",
-      "adx": 32.10176882799827,
-      "plus_di": 15.286883455928663,
-      "minus_di": 31.111730056775446
+      "adx": 32.10123020208482,
+      "plus_di": 15.287076310122211,
+      "minus_di": 31.11282389212006
     },
     {
       "date": "2025-07-21",
-      "adx": 32.283126554976135,
-      "plus_di": 14.913414349865231,
-      "minus_di": 30.7218109990138
+      "adx": 32.28269658790258,
+      "plus_di": 14.913596041472395,
+      "minus_di": 30.72287137566035
     },
     {
       "date": "2025-07-22",
-      "adx": 31.867610110510633,
-      "plus_di": 16.936134745323336,
-      "minus_di": 29.127212465364718
+      "adx": 31.867282233529515,
+      "plus_di": 16.93634013119554,
+      "minus_di": 29.12819168895288
     },
     {
       "date": "2025-07-23",
-      "adx": 31.666845242847735,
-      "plus_di": 16.312041557405013,
-      "minus_di": 29.67422633563357
+      "adx": 31.666607981082514,
+      "plus_di": 16.312229530912816,
+      "minus_di": 29.67517810250379
     },
     {
       "date": "2025-07-24",
-      "adx": 32.391164023865045,
-      "plus_di": 14.529140928382867,
-      "minus_di": 35.405448702210165
+      "adx": 32.39099209618013,
+      "plus_di": 14.52928330821751,
+      "minus_di": 35.40637695767699
     },
     {
       "date": "2025-07-25",
-      "adx": 33.498398045059645,
-      "plus_di": 13.51822193911442,
-      "minus_di": 38.36761582525098
+      "adx": 33.49827884819715,
+      "plus_di": 13.518341198024574,
+      "minus_di": 38.36851821290259
     },
     {
       "date": "2025-07-28",
-      "adx": 34.71971771072932,
-      "plus_di": 12.63631742553277,
-      "minus_di": 38.519624661889665
+      "adx": 34.719644166607836,
+      "plus_di": 12.63641812839075,
+      "minus_di": 38.520470036021955
     },
     {
       "date": "2025-07-29",
-      "adx": 35.93814321522665,
-      "plus_di": 12.017797552095843,
-      "minus_di": 37.825495966813364
+      "adx": 35.93811065866053,
+      "plus_di": 12.017886138137033,
+      "minus_di": 37.82629189506805
     },
     {
       "date": "2025-07-30",
-      "adx": 36.81481326743536,
-      "plus_di": 12.612066872220204,
-      "minus_di": 36.09400765720117
+      "adx": 36.81481945471547,
+      "plus_di": 12.612157992779531,
+      "minus_di": 36.09474795099849
     },
     {
       "date": "2025-07-31",
-      "adx": 37.72635659896878,
-      "plus_di": 11.848020886654949,
-      "minus_di": 35.1459484635972
+      "adx": 37.72639723510813,
+      "plus_di": 11.848098528035285,
+      "minus_di": 35.14663403368564
     },
     {
       "date": "2025-08-01",
-      "adx": 36.470629928964264,
-      "plus_di": 20.191909439125343,
-      "minus_di": 30.380274216110635
+      "adx": 36.47070552182424,
+      "plus_di": 20.192051684096068,
+      "minus_di": 30.380823912353957
     },
     {
       "date": "2025-08-04",
-      "adx": 35.18268316412232,
-      "plus_di": 19.583349206199955,
-      "minus_di": 28.43822801762903
+      "adx": 35.182791241155485,
+      "plus_di": 19.58347722872389,
+      "minus_di": 28.43872620539533
     },
     {
       "date": "2025-08-05",
-      "adx": 33.38971740846416,
-      "plus_di": 21.411749162486974,
-      "minus_di": 26.21286382854627
+      "adx": 33.38985553471416,
+      "plus_di": 21.41188137205029,
+      "minus_di": 26.213305742238074
     },
     {
       "date": "2025-08-06",
-      "adx": 31.115929830290117,
-      "plus_di": 23.953536664884368,
-      "minus_di": 24.71109475520442
+      "adx": 31.11609534221238,
+      "plus_di": 23.95367991621617,
+      "minus_di": 24.71150035180774
     },
     {
       "date": "2025-08-07",
-      "adx": 29.764376370275887,
-      "plus_di": 21.275681871799442,
-      "minus_di": 27.185074393841536
+      "adx": 29.764560606727166,
+      "plus_di": 21.275791688185524,
+      "minus_di": 27.185450740974485
     },
     {
       "date": "2025-08-08",
-      "adx": 28.509362443119816,
-      "plus_di": 19.86373128224562,
-      "minus_di": 25.380949757614182
+      "adx": 28.509564066633754,
+      "plus_di": 19.863825235087965,
+      "minus_di": 25.38129017101048
     },
     {
       "date": "2025-08-11",
-      "adx": 26.53477151900768,
-      "plus_di": 23.57907756578509,
-      "minus_di": 23.174616266980905
+      "adx": 26.534928842768473,
+      "plus_di": 23.57918395521851,
+      "minus_di": 23.174914853061715
     },
     {
       "date": "2025-08-12",
-      "adx": 24.701222803760697,
-      "plus_di": 22.388859334842696,
-      "minus_di": 22.004814322901478
+      "adx": 24.701338992036426,
+      "plus_di": 22.388954086651793,
+      "minus_di": 22.005091677162543
     },
     {
       "date": "2025-08-13",
-      "adx": 22.998641853888497,
-      "plus_di": 21.42311504109243,
-      "minus_di": 21.055635825258936
+      "adx": 22.998719844928097,
+      "plus_di": 21.423200839820396,
+      "minus_di": 21.055896433302877
     },
     {
       "date": "2025-08-14",
-      "adx": 21.41767382900717,
-      "plus_di": 20.52571868840449,
-      "minus_di": 20.173632869252344
+      "adx": 21.417716351184648,
+      "plus_di": 20.52579656091959,
+      "minus_di": 20.17387830274342
     },
     {
       "date": "2025-08-18",
-      "adx": 21.381878145078314,
-      "plus_di": 27.000538512296473,
-      "minus_di": 17.6592570712882
+      "adx": 21.38189021867822,
+      "plus_di": 27.00063404023544,
+      "minus_di": 17.659461289391363
     },
     {
       "date": "2025-08-19",
-      "adx": 20.993751734457845,
-      "plus_di": 25.683060246421228,
-      "minus_di": 18.617895761620872
+      "adx": 20.993737506681754,
+      "plus_di": 25.68314581737189,
+      "minus_di": 18.6180938682999
     },
     {
       "date": "2025-08-20",
-      "adx": 20.31050180630656,
-      "plus_di": 24.79204588109206,
-      "minus_di": 19.706625275252303
+      "adx": 20.310464887081515,
+      "plus_di": 24.792125026080544,
+      "minus_di": 19.70682073347951
     },
     {
       "date": "2025-08-21",
-      "adx": 20.047277401993718,
-      "plus_di": 25.97765379374187,
-      "minus_di": 18.57123979378916
+      "adx": 20.047220002701362,
+      "plus_di": 25.977732714106054,
+      "minus_di": 18.57141983912497
     },
     {
       "date": "2025-08-22",
-      "adx": 19.44309274816669,
-      "plus_di": 24.82935900426715,
-      "minus_di": 19.672209217345827
+      "adx": 19.44301807232986,
+      "plus_di": 24.829430422846453,
+      "minus_di": 19.672385151920068
     },
     {
       "date": "2025-08-25",
-      "adx": 18.890444642743393,
-      "plus_di": 23.744149923784512,
-      "minus_di": 18.76770409890207
+      "adx": 18.890353935499974,
+      "plus_di": 23.74421444023747,
+      "minus_di": 18.76786892832561
     },
     {
       "date": "2025-08-26",
-      "adx": 17.971306422069357,
-      "plus_di": 21.462242053917258,
-      "minus_di": 24.213040297001218
+      "adx": 17.971237973224486,
+      "plus_di": 21.462293492788135,
+      "minus_di": 24.21320569690698
     },
     {
       "date": "2025-08-28",
-      "adx": 17.57919416420402,
-      "plus_di": 20.45801988650633,
-      "minus_di": 26.293409298131593
+      "adx": 17.579144554489034,
+      "plus_di": 20.458066033598374,
+      "minus_di": 26.293572935425356
     },
     {
       "date": "2025-08-29",
-      "adx": 16.460082526026152,
-      "plus_di": 24.61359302619995,
-      "minus_di": 23.690202584174862
+      "adx": 16.46002284760355,
+      "plus_di": 24.61364536065045,
+      "minus_di": 23.69034328224979
     },
     {
       "date": "2025-09-01",
-      "adx": 15.831151140065892,
-      "plus_di": 25.18481023343549,
-      "minus_di": 21.603170158265346
+      "adx": 15.83108236543669,
+      "plus_di": 25.18485930564888,
+      "minus_di": 21.60329353511857
     },
     {
       "date": "2025-09-02",
-      "adx": 15.327702656113605,
-      "plus_di": 24.54230893692852,
-      "minus_di": 20.579332739605942
+      "adx": 15.327625492693473,
+      "plus_di": 24.54235423880382,
+      "minus_di": 20.57944796716884
     },
     {
       "date": "2025-09-03",
-      "adx": 14.508930979649676,
-      "plus_di": 22.53612713476651,
-      "minus_di": 20.85895110911998
+      "adx": 14.508847067087576,
+      "plus_di": 22.53616459134558,
+      "minus_di": 20.85905749484847
     },
     {
       "date": "2025-09-04",
-      "adx": 15.056715690443033,
-      "plus_di": 29.384961124064617,
-      "minus_di": 18.716957556900134
+      "adx": 15.056626522769792,
+      "plus_di": 29.38500742284801,
+      "minus_di": 18.717049049519982
     },
     {
       "date": "2025-09-05",
-      "adx": 15.473743164016515,
-      "plus_di": 27.468847269410638,
-      "minus_di": 17.973601922650126
+      "adx": 15.473649326452293,
+      "plus_di": 27.468887230731347,
+      "minus_di": 17.973686161886175
     },
     {
       "date": "2025-09-08",
-      "adx": 14.56823603226083,
-      "plus_di": 23.97204025025062,
-      "minus_di": 25.351442125012042
+      "adx": 14.56815641070973,
+      "plus_di": 23.97206983940977,
+      "minus_di": 25.351526791312782
     },
     {
       "date": "2025-09-09",
-      "adx": 14.37153116159352,
-      "plus_di": 22.28597000666112,
-      "minus_di": 28.257342915253464
+      "adx": 14.371463573152585,
+      "plus_di": 22.285995145590906,
+      "minus_di": 28.257425709598916
     },
     {
       "date": "2025-09-10",
-      "adx": 14.414793137893097,
-      "plus_di": 21.263627030249353,
-      "minus_di": 28.75501911546016
+      "adx": 14.414736336371577,
+      "plus_di": 21.26364964537369,
+      "minus_di": 28.755098778906298
     },
     {
       "date": "2025-09-11",
-      "adx": 14.592518480125642,
-      "plus_di": 20.53260495783123,
-      "minus_di": 28.88576656351818
+      "adx": 14.59247146538729,
+      "plus_di": 20.532625849131012,
+      "minus_di": 28.885843657469756
     },
     {
       "date": "2025-09-12",
-      "adx": 14.925041813624144,
-      "plus_di": 19.66350491914115,
-      "minus_di": 29.037374841773705
+      "adx": 14.925003612912647,
+      "plus_di": 19.66352384869351,
+      "minus_di": 29.03744886045951
     },
     {
       "date": "2025-09-15",
-      "adx": 15.343856709570503,
-      "plus_di": 18.92410571800327,
-      "minus_di": 28.857072161390246
+      "adx": 15.343826517031712,
+      "plus_di": 18.924123053555853,
+      "minus_di": 28.85714318165233
     },
     {
       "date": "2025-09-16",
-      "adx": 15.732756255806406,
-      "plus_di": 18.45420909124247,
-      "minus_di": 28.140534161186075
+      "adx": 15.732733499427983,
+      "plus_di": 18.45422544961678,
+      "minus_di": 28.140602584277733
     },
     {
       "date": "2025-09-17",
-      "adx": 15.1247947975802,
-      "plus_di": 22.869091285351715,
-      "minus_di": 26.429056371616706
+      "adx": 15.124778917553709,
+      "plus_di": 22.869111473141135,
+      "minus_di": 26.429118763084027
     },
     {
       "date": "2025-09-18",
-      "adx": 14.809004108189335,
-      "plus_di": 21.58874807432968,
-      "minus_di": 26.764328489398316
+      "adx": 14.808994276834149,
+      "plus_di": 21.588765811136746,
+      "minus_di": 26.764387733682774
     },
     {
       "date": "2025-09-19",
-      "adx": 15.000321371255728,
-      "plus_di": 20.450581732429246,
-      "minus_di": 29.11904298348597
+      "adx": 15.00031653222631,
+      "plus_di": 20.450597421954647,
+      "minus_di": 29.119101405361068
     },
     {
       "date": "2025-09-22",
-      "adx": 15.783655133451761,
-      "plus_di": 18.59087204080231,
-      "minus_di": 31.63232719373702
+      "adx": 15.783654207818342,
+      "plus_di": 18.590884651562494,
+      "minus_di": 31.632382535501037
     },
     {
       "date": "2025-09-23",
-      "adx": 17.354316813597347,
-      "plus_di": 16.676339852940863,
-      "minus_di": 36.92199544617122
+      "adx": 17.354318623511205,
+      "plus_di": 16.676349639448162,
+      "minus_di": 36.92204930369585
     },
     {
       "date": "2025-09-24",
-      "adx": 18.81278837373253,
-      "plus_di": 15.826546074233717,
-      "minus_di": 35.04052251480273
+      "adx": 18.812792723797436,
+      "plus_di": 15.826554719400098,
+      "minus_di": 35.04057220502529
     },
     {
       "date": "2025-09-25",
-      "adx": 20.96171087761701,
-      "plus_di": 13.849551974462889,
-      "minus_di": 40.35369485997614
+      "adx": 20.961716854274314,
+      "plus_di": 13.849558231402364,
+      "minus_di": 40.353741859140904
     },
     {
       "date": "2025-09-26",
-      "adx": 23.153303002777538,
-      "plus_di": 12.9338027834602,
-      "minus_di": 40.56029495800037
+      "adx": 23.1533103261883,
+      "plus_di": 12.933808060743186,
+      "minus_di": 40.560338977201766
     },
     {
       "date": "2025-09-29",
-      "adx": 25.188352833283744,
-      "plus_di": 12.411224675081767,
-      "minus_di": 38.92149447763982
+      "adx": 25.18836140725129,
+      "plus_di": 12.411229429232618,
+      "minus_di": 38.92153574641585
     },
     {
       "date": "2025-09-30",
-      "adx": 27.162058396977898,
-      "plus_di": 11.806825477030324,
-      "minus_di": 38.243548479703264
+      "adx": 27.162068064152944,
+      "plus_di": 11.806829658687905,
+      "minus_di": 38.243587356311515
     },
     {
       "date": "2025-10-01",
-      "adx": 27.687249272975375,
-      "plus_di": 16.72747704389735,
-      "minus_di": 34.36027814968349
+      "adx": 27.687260091795263,
+      "plus_di": 16.727483295091723,
+      "minus_di": 34.36031111041383
     },
     {
       "date": "2025-10-03",
-      "adx": 28.174926514973034,
-      "plus_di": 15.743841849417132,
-      "minus_di": 32.33977148322905
+      "adx": 28.174938403177414,
+      "plus_di": 15.743847263759037,
+      "minus_di": 32.339801541833296
     },
     {
       "date": "2025-10-06",
-      "adx": 27.789371096033133,
-      "plus_di": 17.836244008837216,
-      "minus_di": 28.35796964405319
+      "adx": 27.789384015966657,
+      "plus_di": 17.836249631854916,
+      "minus_di": 28.35799433601923
     },
     {
       "date": "2025-10-07",
-      "adx": 28.069824388558846,
-      "plus_di": 16.01510892556418,
-      "minus_di": 30.892051161194644
+      "adx": 28.069837914490773,
+      "plus_di": 16.015113290407115,
+      "minus_di": 30.8920742838757
     },
     {
       "date": "2025-10-08",
-      "adx": 28.054778257446266,
-      "plus_di": 16.10968299464322,
-      "minus_di": 28.552084563617047
+      "adx": 28.054792357583988,
+      "plus_di": 16.109687061696942,
+      "minus_di": 28.55210512248121
     },
     {
       "date": "2025-10-09",
-      "adx": 28.075625614646874,
-      "plus_di": 15.427273212910364,
-      "minus_di": 27.63357831957317
+      "adx": 28.075640230504707,
+      "plus_di": 15.427276880809927,
+      "minus_di": 27.633597702193928
     },
     {
       "date": "2025-10-10",
-      "adx": 27.461953577845478,
-      "plus_di": 17.7872547862047,
-      "minus_di": 26.396019959244438
+      "adx": 27.46196868696994,
+      "plus_di": 17.7872590392965,
+      "minus_di": 26.39603808081175
     },
     {
       "date": "2025-10-13",
-      "adx": 27.095281874646403,
-      "plus_di": 17.057625262608454,
-      "minus_di": 26.86488475615581
+      "adx": 27.095297350488526,
+      "plus_di": 17.057629119035944,
+      "minus_di": 26.864902277169268
     },
     {
       "date": "2025-10-14",
-      "adx": 26.96786824891511,
-      "plus_di": 16.01777952974603,
-      "minus_di": 26.874439818968373
+      "adx": 26.96788397242714,
+      "plus_di": 16.017782853710237,
+      "minus_di": 26.874456274619828
     },
     {
       "date": "2025-10-15",
-      "adx": 26.196961966972896,
-      "plus_di": 17.758304121116627,
-      "minus_di": 24.611734216065457
+      "adx": 26.19697792779206,
+      "plus_di": 17.758307621060588,
+      "minus_di": 24.61174869362411
     },
     {
       "date": "2025-10-16",
-      "adx": 24.83104883930424,
-      "plus_di": 20.268610430181493,
-      "minus_di": 23.354593611764308
+      "adx": 24.83106501120709,
+      "plus_di": 20.268614375218277,
+      "minus_di": 23.35460703739781
     },
     {
       "date": "2025-10-17",
-      "adx": 23.115676746106658,
-      "plus_di": 21.529591276274495,
-      "minus_di": 21.883774679011406
+      "adx": 23.115693098041437,
+      "plus_di": 21.52959526650718,
+      "minus_di": 21.883786916618515
     },
     {
       "date": "2025-10-20",
-      "adx": 21.522831230994615,
-      "plus_di": 20.668125905920895,
-      "minus_di": 21.008137337982813
+      "adx": 21.522847750101903,
+      "plus_di": 20.668129543909092,
+      "minus_di": 21.00814889017429
     },
     {
       "date": "2025-10-21",
-      "adx": 20.000498652445426,
-      "plus_di": 20.0074757475064,
-      "minus_di": 20.091754357031302
+      "adx": 20.00051532482328,
+      "plus_di": 20.00747908555629,
+      "minus_di": 20.09176520938782
     },
     {
       "date": "2025-10-23",
-      "adx": 18.885264550511526,
-      "plus_di": 20.503753410730045,
-      "minus_di": 18.780276128599635
+      "adx": 18.88527871607253,
+      "plus_di": 20.503756630069375,
+      "minus_di": 18.780286010481376
     },
     {
       "date": "2025-10-24",
-      "adx": 17.758391499339794,
-      "plus_di": 19.84680585010753,
-      "minus_di": 18.649926341506013
+      "adx": 17.758403365308396,
+      "plus_di": 19.84680883921656,
+      "minus_di": 18.649935881553514
     },
     {
       "date": "2025-10-27",
-      "adx": 17.025184511738505,
-      "plus_di": 20.972430453383783,
-      "minus_di": 18.048406504801093
+      "adx": 17.025194261170746,
+      "plus_di": 20.972433556805036,
+      "minus_di": 18.04841562454499
     },
     {
       "date": "2025-10-28",
-      "adx": 16.469873747470054,
-      "plus_di": 18.993293161916903,
-      "minus_di": 22.86558876448098
+      "adx": 16.469883744544923,
+      "plus_di": 18.99329563693554,
+      "minus_di": 22.865597840299294
     },
     {
       "date": "2025-10-29",
-      "adx": 15.954228037792205,
-      "plus_di": 18.143919445893925,
-      "minus_di": 21.843047284582063
+      "adx": 15.954238264820944,
+      "plus_di": 18.14392167266979,
+      "minus_di": 21.843055788926534
     },
     {
       "date": "2025-10-30",
-      "adx": 15.609753090416742,
-      "plus_di": 17.333166899159778,
-      "minus_di": 21.675440793294975
+      "adx": 15.609763497410631,
+      "plus_di": 17.3331689009947,
+      "minus_di": 21.6754488916949
     },
     {
       "date": "2025-10-31",
-      "adx": 15.753135993656164,
-      "plus_di": 16.501224388223932,
-      "minus_di": 23.558611183204352
+      "adx": 15.753146456565377,
+      "plus_di": 16.50122617143755,
+      "minus_di": 23.558619170281098
     },
     {
       "date": "2025-11-03",
-      "adx": 16.223380796902514,
-      "plus_di": 15.676902917222193,
-      "minus_di": 24.694483081281085
+      "adx": 16.223391235246734,
+      "plus_di": 15.676904496004033,
+      "minus_di": 24.694490828309675
     },
     {
       "date": "2025-11-04",
-      "adx": 16.763042897474097,
-      "plus_di": 14.713133648264284,
-      "minus_di": 23.893198272693223
+      "adx": 16.7630532903808,
+      "plus_di": 14.713135003413798,
+      "minus_di": 23.89320543822339
     },
     {
       "date": "2025-11-06",
-      "adx": 17.391286096909376,
-      "plus_di": 13.906778748337834,
-      "minus_di": 23.45616793053999
+      "adx": 17.39129642017834,
+      "plus_di": 13.906779929122077,
+      "minus_di": 23.456174649112068
     },
     {
       "date": "2025-11-07",
-      "adx": 18.24902578683801,
-      "plus_di": 12.843756228218732,
-      "minus_di": 23.540637697413896
+      "adx": 18.249035988017766,
+      "plus_di": 12.843757196874172,
+      "minus_di": 23.54064391210796
     },
     {
       "date": "2025-11-10",
-      "adx": 21.30830172647472,
-      "plus_di": 9.805724177543782,
-      "minus_di": 40.581964718946644
+      "adx": 21.308311434929667,
+      "plus_di": 9.805724651164539,
+      "minus_di": 40.58197095521513
     },
     {
       "date": "2025-11-11",
-      "adx": 24.14905795613738,
-      "plus_di": 9.154181521679043,
-      "minus_di": 37.885490639679325
+      "adx": 24.149067207062146,
+      "plus_di": 9.154181910591365,
+      "minus_di": 37.885496241244695
     },
     {
       "date": "2025-11-12",
-      "adx": 26.267024690432955,
-      "plus_di": 10.621678814197532,
-      "minus_di": 35.36020419399806
+      "adx": 26.26703352850186,
+      "plus_di": 10.621679289105453,
+      "minus_di": 35.3602092295955
     },
     {
       "date": "2025-11-13",
-      "adx": 28.130145826334537,
-      "plus_di": 10.398698282487603,
-      "minus_di": 33.24812455266313
+      "adx": 28.130154283170363,
+      "plus_di": 10.39869871303919,
+      "minus_di": 33.24812913602548
     },
     {
       "date": "2025-11-14",
-      "adx": 29.86018688110029,
-      "plus_di": 9.879696734866652,
-      "minus_di": 31.588702610650756
+      "adx": 29.860194983933972,
+      "plus_di": 9.879697108569358,
+      "minus_di": 31.58870685219878
     },
     {
       "date": "2025-11-17",
-      "adx": 31.200802143552252,
-      "plus_di": 10.614628891038658,
-      "minus_di": 30.71058448067355
+      "adx": 31.20080992275587,
+      "plus_di": 10.614629303032537,
+      "minus_di": 30.71058854614923
     },
     {
       "date": "2025-11-18",
-      "adx": 32.54552137791598,
-      "plus_di": 10.223259041305253,
-      "minus_di": 30.691766024173177
+      "adx": 32.54552884557142,
+      "plus_di": 10.223259413141314,
+      "minus_di": 30.69176993855099
     },
     {
       "date": "2025-11-19",
-      "adx": 33.98440160341676,
-      "plus_di": 9.773108334781252,
-      "minus_di": 31.54194649312464
+      "adx": 33.984408761392636,
+      "plus_di": 9.773108662791921,
+      "minus_di": 31.54195028699324
     },
     {
       "date": "2025-11-20",
-      "adx": 34.730517264571276,
-      "plus_di": 11.517240588351939,
-      "minus_di": 29.93406375440831
+      "adx": 34.73052414452792,
+      "plus_di": 11.517241000586674,
+      "minus_di": 29.934067261821536
     },
     {
       "date": "2025-11-21",
-      "adx": 35.42333894992905,
-      "plus_di": 11.126755053456977,
-      "minus_di": 28.919166235592773
+      "adx": 35.423345571724965,
+      "plus_di": 11.126755429881326,
+      "minus_di": 28.919169567341648
     },
     {
       "date": "2025-11-24",
-      "adx": 36.49691058690207,
-      "plus_di": 10.479899415857776,
-      "minus_di": 31.823254059570527
+      "adx": 36.49691692962145,
+      "plus_di": 10.4798997363327,
+      "minus_di": 31.82325735056823
     },
     {
       "date": "2025-11-25",
-      "adx": 37.90575498856082,
-      "plus_di": 9.75958362464429,
-      "minus_di": 34.82582913962009
+      "adx": 37.90576103766051,
+      "plus_di": 9.759583887764709,
+      "minus_di": 34.825832351676084
     },
     {
       "date": "2025-11-26",
-      "adx": 38.52649571417289,
-      "plus_di": 11.574175979510885,
-      "minus_di": 31.771652432371845
+      "adx": 38.52650149944724,
+      "plus_di": 11.574176300746394,
+      "minus_di": 31.771655226081847
     },
     {
       "date": "2025-11-27",
-      "adx": 39.12191795164909,
-      "plus_di": 10.856354755419602,
-      "minus_di": 30.004941929038065
+      "adx": 39.12192349059059,
+      "plus_di": 10.856355026606733,
+      "minus_di": 30.00494447533887
     },
     {
       "date": "2025-11-28",
-      "adx": 39.73261518546306,
-      "plus_di": 10.431543614339905,
-      "minus_di": 29.438046924221787
+      "adx": 39.732620491588975,
+      "plus_di": 10.431543857784545,
+      "minus_di": 29.438049348024826
     },
     {
       "date": "2025-12-01",
-      "adx": 40.589503084234245,
-      "plus_di": 9.683163495837164,
-      "minus_di": 30.436878255771834
+      "adx": 40.589508154445326,
+      "plus_di": 9.683163693802602,
+      "minus_di": 30.436880543075397
     },
     {
       "date": "2025-12-02",
-      "adx": 41.38518470452178,
-      "plus_di": 9.37175430450077,
-      "minus_di": 29.458032484086896
+      "adx": 41.38518955566908,
+      "plus_di": 9.371754484817624,
+      "minus_di": 29.458034662368487
     },
     {
       "date": "2025-12-03",
-      "adx": 42.46477768153172,
-      "plus_di": 8.801259123604028,
-      "minus_di": 31.663822282220675
+      "adx": 42.46478230759397,
+      "plus_di": 8.801259273533994,
+      "minus_di": 31.663824402950684
     },
     {
       "date": "2025-12-04",
-      "adx": 43.246961942870996,
-      "plus_di": 8.981260734686673,
-      "minus_di": 29.577630015172886
+      "adx": 43.246966362303276,
+      "plus_di": 8.981260880459198,
+      "minus_di": 29.577631929873945
     },
     {
       "date": "2025-12-05",
-      "adx": 43.973275899828884,
-      "plus_di": 8.49079409465868,
-      "minus_di": 27.962395668673416
+      "adx": 43.97328012739048,
+      "plus_di": 8.490794217733852,
+      "minus_di": 27.962397430280806
     },
     {
       "date": "2025-12-08",
-      "adx": 45.29547471047076,
-      "plus_di": 7.551502838180776,
-      "minus_di": 32.706066008428934
+      "adx": 45.29547872446912,
+      "plus_di": 7.551502922540631,
+      "minus_di": 32.70606770192161
     },
     {
       "date": "2025-12-09",
-      "adx": 46.9756346838909,
-      "plus_di": 6.729563301602404,
-      "minus_di": 36.43316937696737
+      "adx": 46.97563847809772,
+      "plus_di": 6.7295633572065965,
+      "minus_di": 36.4331709748894
     },
     {
       "date": "2025-12-10",
-      "adx": 48.05486635424317,
-      "plus_di": 7.641886582429297,
-      "minus_di": 32.668607981194455
+      "adx": 48.0548699483818,
+      "plus_di": 7.641886651769074,
+      "minus_di": 32.668609333621085
     },
     {
       "date": "2025-12-11",
-      "adx": 49.45577254047489,
-      "plus_di": 6.862706504996311,
-      "minus_di": 35.58818808285721
+      "adx": 49.455775933657144,
+      "plus_di": 6.8627065523245125,
+      "minus_di": 35.588189353373956
     },
     {
       "date": "2025-12-12",
-      "adx": 50.038106591080854,
-      "plus_di": 9.220610964714787,
-      "minus_di": 34.28150585505369
+      "adx": 50.038109802330645,
+      "plus_di": 9.220611053860308,
+      "minus_di": 34.28150705478426
     },
     {
       "date": "2025-12-15",
-      "adx": 50.79021159646189,
-      "plus_di": 8.36819157959588,
-      "minus_di": 34.075010598489165
+      "adx": 50.790214632362165,
+      "plus_di": 8.368191646209972,
+      "minus_di": 34.0750116838463
     },
     {
       "date": "2025-12-16",
-      "adx": 51.163792021525275,
-      "plus_di": 9.150853546694394,
-      "minus_di": 32.463170010427596
+      "adx": 51.16379489634612,
+      "plus_di": 9.150853622657555,
+      "minus_di": 32.46317101870126
     },
     {
       "date": "2025-12-17",
-      "adx": 51.806912992334404,
-      "plus_di": 8.524826182076882,
-      "minus_di": 34.27852838008277
+      "adx": 51.80691570961721,
+      "plus_di": 8.524826243528825,
+      "minus_di": 34.27852934638856
     },
     {
       "date": "2025-12-18",
-      "adx": 52.63128516626965,
-      "plus_di": 8.077268035552933,
-      "minus_di": 35.99833622203327
+      "adx": 52.63128773154066,
+      "plus_di": 8.077268087469163,
+      "minus_di": 35.99833716185245
     },
     {
       "date": "2025-12-19",
-      "adx": 53.04704436275895,
-      "plus_di": 9.057766860186879,
-      "minus_di": 34.54360068352361
+      "adx": 53.047046788465636,
+      "plus_di": 9.057766923269106,
+      "minus_di": 34.54360156568421
     },
     {
       "date": "2025-12-22",
-      "adx": 50.65749452540298,
-      "plus_di": 20.182430595642973,
-      "minus_di": 30.01846635059599
+      "adx": 50.65749682788137,
+      "plus_di": 20.18243078123967,
+      "minus_di": 30.018467063999438
     },
     {
       "date": "2025-12-23",
-      "adx": 48.27802676047581,
-      "plus_di": 20.107568773167543,
-      "minus_di": 28.546609659789485
+      "adx": 48.2780289485567,
+      "plus_di": 20.107568948827222,
+      "minus_di": 28.54661032175924
     },
     {
       "date": "2025-12-24",
-      "adx": 45.03394485242643,
-      "plus_di": 24.16634656274373,
-      "minus_di": 25.58981053365897
+      "adx": 45.03394693357598,
+      "plus_di": 24.166346760883417,
+      "minus_di": 25.5898110974321
     },
     {
       "date": "2025-12-26",
-      "adx": 41.91726685171184,
-      "plus_di": 24.719904155584537,
-      "minus_di": 24.03708550796195
+      "adx": 41.917268735348664,
+      "plus_di": 24.719904346912408,
+      "minus_di": 24.037086022910504
     },
     {
       "date": "2025-12-29",
-      "adx": 39.43487496210322,
-      "plus_di": 22.589884959945447,
-      "minus_di": 26.076217681015567
+      "adx": 39.43487675308628,
+      "plus_di": 22.58988511646451,
+      "minus_di": 26.076218169133973
     },
     {
       "date": "2025-12-30",
-      "adx": 37.389953957723385,
-      "plus_di": 21.31890749536072,
-      "minus_di": 26.484538768556884
+      "adx": 37.389955659866516,
+      "plus_di": 21.318907632755487,
+      "minus_di": 26.48453923252705
     },
     {
       "date": "2025-12-31",
-      "adx": 35.07760065941403,
-      "plus_di": 22.393386462971304,
-      "minus_di": 24.759026700496786
+      "adx": 35.0776022787694,
+      "plus_di": 22.39338659956909,
+      "minus_di": 24.759027121143117
     },
     {
       "date": "2026-01-01",
-      "adx": 37.800784543601814,
-      "plus_di": 9.916347612636146,
-      "minus_di": 64.09225291157581
+      "adx": 37.800786052423426,
+      "plus_di": 9.916347631193169,
+      "minus_di": 64.09225323003653
     },
     {
       "date": "2026-01-02",
-      "adx": 39.75496509965664,
-      "plus_di": 12.986071800004941,
-      "minus_di": 61.55936727052733
+      "adx": 39.75496650625489,
+      "plus_di": 12.986071827737396,
+      "minus_di": 61.55936756822677
     },
     {
       "date": "2026-01-05",
-      "adx": 41.483451447197304,
-      "plus_di": 13.156628595199258,
-      "minus_di": 59.84201810089006
+      "adx": 41.4834527589306,
+      "plus_di": 13.156628622693228,
+      "minus_di": 59.84201838489563
     },
     {
       "date": "2026-01-06",
-      "adx": 43.423134406128845,
-      "plus_di": 11.633465718174302,
-      "minus_di": 62.557220122044136
+      "adx": 43.42313562871574,
+      "plus_di": 11.633465738259108,
+      "minus_di": 62.55722038070352
     },
     {
       "date": "2026-01-07",
-      "adx": 45.22926746666477,
-      "plus_di": 11.362680981828593,
-      "minus_di": 61.26318578204434
+      "adx": 45.22926860645781,
+      "plus_di": 11.362681000712069,
+      "minus_di": 61.26318603117624
     },
     {
       "date": "2026-01-08",
-      "adx": 46.79263148345217,
-      "plus_di": 11.653288605060217,
-      "minus_di": 59.222623653211045
+      "adx": 46.79263254643287,
+      "plus_di": 11.653288624076035,
+      "minus_di": 59.222623888699076
     },
     {
       "date": "2026-01-09",
-      "adx": 48.274053317261256,
-      "plus_di": 11.445325839271907,
-      "minus_di": 59.05803252007546
+      "adx": 48.27405430882948,
+      "plus_di": 11.445325857413284,
+      "minus_di": 59.058032750937514
     },
     {
       "date": "2026-01-12",
-      "adx": 49.33744859722915,
-      "plus_di": 12.877063414273147,
-      "minus_di": 57.034001956821626
+      "adx": 49.33744952265953,
+      "plus_di": 12.877063435350376,
+      "minus_di": 57.0340021747423
     },
     {
       "date": "2026-01-13",
-      "adx": 50.48460939988916,
-      "plus_di": 11.92299376105769,
-      "minus_di": 56.991463971638744
+      "adx": 50.48461026348116,
+      "plus_di": 11.92299377837826,
+      "minus_di": 56.99146417331566
     },
     {
       "date": "2026-01-14",
-      "adx": 51.54983014521631,
-      "plus_di": 11.667210591417506,
-      "minus_di": 55.76882999319011
+      "adx": 51.54983095138695,
+      "plus_di": 11.667210607790642,
+      "minus_di": 55.768830187787906
     },
     {
       "date": "2026-01-15",
-      "adx": 52.53896369444867,
-      "plus_di": 11.667210591417508,
-      "minus_di": 55.76882999319012
+      "adx": 52.53896444729948,
+      "plus_di": 11.667210607790642,
+      "minus_di": 55.76883018778791
     },
     {
       "date": "2026-01-16",
-      "adx": 53.15390970334525,
-      "plus_di": 13.000373722234148,
-      "minus_di": 53.92252991973518
+      "adx": 53.15391040683462,
+      "plus_di": 13.000373740967277,
+      "minus_di": 53.9225301038715
     },
     {
       "date": "2026-01-19",
-      "adx": 53.74000350885048,
-      "plus_di": 12.616643618689917,
-      "minus_di": 52.68558160466055
+      "adx": 53.74000416646745,
+      "plus_di": 12.616643636059448,
+      "minus_di": 52.68558178074862
     },
     {
       "date": "2026-01-20",
-      "adx": 54.39064112950173,
-      "plus_di": 11.887153234162664,
-      "minus_di": 52.10644532171249
+      "adx": 54.39064174426721,
+      "plus_di": 11.88715324907591,
+      "minus_di": 52.10644548646649
     },
     {
       "date": "2026-01-21",
-      "adx": 55.20251557403571,
-      "plus_di": 11.152384557865373,
-      "minus_di": 53.98411965011266
+      "adx": 55.20251614853148,
+      "plus_di": 11.15238457048471,
+      "minus_di": 53.984119808189206
     },
     {
       "date": "2026-01-22",
-      "adx": 55.93429659746698,
-      "plus_di": 10.874421578272463,
-      "minus_di": 52.069827384266816
+      "adx": 55.93429713457928,
+      "plus_di": 10.874421589943656,
+      "minus_di": 52.06982753328999
     },
     {
       "date": "2026-01-23",
-      "adx": 56.65493041507581,
-      "plus_di": 10.422249718908049,
-      "minus_di": 50.92690929564386
+      "adx": 56.65493091738364,
+      "plus_di": 10.422249729313366,
+      "minus_di": 50.926909436497475
     },
     {
       "date": "2026-01-27",
-      "adx": 57.370959415223,
-      "plus_di": 9.958208495245586,
-      "minus_di": 49.81376135452042
+      "adx": 57.37095988510964,
+      "plus_di": 9.958208504422226,
+      "minus_di": 49.81376148726662
     },
     {
       "date": "2026-01-28",
-      "adx": 57.51912877638137,
-      "plus_di": 12.204925587194834,
-      "minus_di": 47.985063526634725
+      "adx": 57.519129216370914,
+      "plus_di": 12.204925599604305,
+      "minus_di": 47.985063651602175
     },
     {
       "date": "2026-01-29",
-      "adx": 57.75644068340602,
-      "plus_di": 11.59305319971683,
-      "minus_di": 47.61785559397553
+      "adx": 57.75644109544096,
+      "plus_di": 11.593053210580734,
+      "minus_di": 47.61785571212376
     },
     {
       "date": "2026-01-30",
-      "adx": 57.99330484308045,
-      "plus_di": 11.08114155538816,
-      "minus_di": 45.851117819490355
+      "adx": 57.99330522912608,
+      "plus_di": 11.081141565033883,
+      "minus_di": 45.85111792987291
     },
     {
       "date": "2026-02-02",
-      "adx": 58.46074929931641,
-      "plus_di": 10.320870552081871,
-      "minus_di": 47.886410249412016
+      "adx": 58.46074966077265,
+      "plus_di": 10.320870560044318,
+      "minus_di": 47.88641035495589
     },
     {
       "date": "2026-02-03",
-      "adx": 57.328446530685305,
-      "plus_di": 17.61173918662807,
-      "minus_di": 43.76230547355352
+      "adx": 57.32844686973398,
+      "plus_di": 17.611739202857045,
+      "minus_di": 43.76230556494379
     },
     {
       "date": "2026-02-04",
-      "adx": 55.000468277719904,
-      "plus_di": 23.220376859672893,
-      "minus_di": 38.484046387671896
+      "adx": 55.00046859612102,
+      "plus_di": 23.220376880000547,
+      "minus_di": 38.48404646234005
     },
     {
       "date": "2026-02-05",
-      "adx": 52.35422825250803,
-      "plus_di": 23.544678890549722,
-      "minus_di": 33.84854660532054
+      "adx": 52.35422855175291,
+      "plus_di": 23.544678908736845,
+      "minus_di": 33.84854666659233
     },
     {
       "date": "2026-02-06",
-      "adx": 49.7986631026021,
-      "plus_di": 23.0191306244383,
-      "minus_di": 32.16694978621174
+      "adx": 49.79866338405944,
+      "plus_di": 23.019130641247564,
+      "minus_di": 32.16694984292184
     },
     {
       "date": "2026-02-09",
-      "adx": 46.87901997325927,
-      "plus_di": 25.210911290502235,
-      "minus_di": 30.15124115098924
+      "adx": 46.87902023818358,
+      "plus_di": 25.21091130811236,
+      "minus_di": 30.15124120244042
     },
     {
       "date": "2026-02-10",
-      "adx": 44.167922781726645,
-      "plus_di": 24.651651492050373,
-      "minus_di": 29.482388809442654
+      "adx": 44.167923031298855,
+      "plus_di": 24.651651508807227,
+      "minus_di": 29.482388859199197
     },
     {
       "date": "2026-02-11",
-      "adx": 41.798177052600195,
-      "plus_di": 23.51958054473925,
-      "minus_di": 29.328351821467088
+      "adx": 41.798177287777854,
+      "plus_di": 23.519580559833127,
+      "minus_di": 29.328351868817105
     },
     {
       "date": "2026-02-12",
-      "adx": 39.085079825775566,
-      "plus_di": 25.63509155447588,
-      "minus_di": 27.668526436646168
+      "adx": 39.08508004755307,
+      "plus_di": 25.63509157029064,
+      "minus_di": 27.668526480080594
     },
     {
       "date": "2026-02-13",
-      "adx": 36.56137818264917,
-      "plus_di": 24.33373188218832,
-      "minus_di": 26.23157781808221
+      "adx": 36.561378391983276,
+      "plus_di": 24.333731896263128,
+      "minus_di": 26.231577858246563
     },
     {
       "date": "2026-02-16",
-      "adx": 34.217940942603235,
-      "plus_di": 23.143957437842182,
-      "minus_di": 24.949010019853283
+      "adx": 34.21794114038275,
+      "plus_di": 23.143957450430033,
+      "minus_di": 24.949010057192762
     },
     {
       "date": "2026-02-17",
-      "adx": 32.56945999682194,
-      "plus_di": 21.94029436709741,
-      "minus_di": 27.44097671911263
+      "adx": 32.569460183432795,
+      "plus_di": 21.940294378264515,
+      "minus_di": 27.4409767560962
     },
     {
       "date": "2026-02-18",
-      "adx": 31.03872769002502,
-      "plus_di": 21.177371370038216,
-      "minus_di": 26.48678021424838
+      "adx": 31.038727866264978,
+      "plus_di": 21.17737138034832,
+      "minus_di": 26.486780249359743
     },
     {
       "date": "2026-02-19",
-      "adx": 30.210655048338218,
-      "plus_di": 19.635539763936258,
-      "minus_di": 29.115532180531087
+      "adx": 30.21065521448938,
+      "plus_di": 19.635539772617495,
+      "minus_di": 29.115532214583485
     },
     {
       "date": "2026-02-20",
-      "adx": 29.518611117238752,
-      "plus_di": 18.724267120928392,
-      "minus_di": 28.393870093409454
+      "adx": 29.518611273965053,
+      "plus_di": 18.72426712871177,
+      "minus_di": 28.393870125489514
     },
     {
       "date": "2026-02-23",
-      "adx": 28.88826120291537,
-      "plus_di": 17.86770043207618,
-      "minus_di": 27.192283975291943
+      "adx": 28.888261350881038,
+      "plus_di": 17.86770043905952,
+      "minus_di": 27.192284005281653
     },
     {
       "date": "2026-02-24",
-      "adx": 29.21366521498265,
-      "plus_di": 16.262357238211255,
-      "minus_di": 32.605775007705674
+      "adx": 29.21366535419113,
+      "plus_di": 16.26235724380985,
+      "minus_di": 32.605775037554736
     },
     {
       "date": "2026-02-25",
-      "adx": 29.51582608333084,
-      "plus_di": 15.65221940316595,
-      "minus_di": 31.38245807512523
+      "adx": 29.515826214407642,
+      "plus_di": 15.652219408277457,
+      "minus_di": 31.38245810329896
     },
     {
       "date": "2026-02-26",
-      "adx": 30.13238547942757,
-      "plus_di": 14.696603325682862,
-      "minus_di": 32.82497067536469
+      "adx": 30.132385602746293,
+      "plus_di": 14.69660333007489,
+      "minus_di": 32.82497070243331
     },
     {
       "date": "2026-02-27",
-      "adx": 30.721917044228444,
-      "plus_di": 13.903962815855559,
-      "minus_di": 31.22838977810161
+      "adx": 30.72191716033306,
+      "plus_di": 13.903962819691012,
+      "minus_di": 31.228389803066367
     },
     {
       "date": "2026-03-02",
-      "adx": 31.746285379752837,
-      "plus_di": 12.717955550513402,
-      "minus_di": 33.58225240319181
+      "adx": 31.74628548888601,
+      "plus_di": 12.717955553584138,
+      "minus_di": 33.58225242689549
     },
     {
       "date": "2026-03-04",
-      "adx": 32.87250101380956,
-      "plus_di": 11.764402390238901,
-      "minus_di": 33.06372871460912
+      "adx": 32.8725011163753,
+      "plus_di": 11.764402392753983,
+      "minus_di": 33.063728736358605
     },
     {
       "date": "2026-03-05",
-      "adx": 33.957578476203665,
-      "plus_di": 11.121372021530323,
-      "minus_di": 31.705504365235214
+      "adx": 33.957578572650405,
+      "plus_di": 11.121372023700483,
+      "minus_di": 31.705504385357717
     },
     {
       "date": "2026-03-06",
-      "adx": 34.59339856425541,
-      "plus_di": 11.819017326742228,
-      "minus_di": 29.5489310008036
+      "adx": 34.59339865504879,
+      "plus_di": 11.819017328974537,
+      "minus_di": 29.548931018908966
     },
     {
       "date": "2026-03-09",
-      "adx": 35.898903788491076,
-      "plus_di": 10.819264162718925,
-      "minus_di": 35.093625500278016
+      "adx": 35.89890387370578,
+      "plus_di": 10.819264164487235,
+      "minus_di": 35.093625518378
     },
     {
       "date": "2026-03-10",
-      "adx": 36.423127200876245,
-      "plus_di": 13.390026198970949,
-      "minus_di": 33.789543387552875
+      "adx": 36.42312728095516,
+      "plus_di": 13.390026201354829,
+      "minus_di": 33.789543404634664
     },
     {
       "date": "2026-03-11",
-      "adx": 37.32475848608411,
-      "plus_di": 12.417517575365336,
-      "minus_di": 36.32255815206679
+      "adx": 37.32475856124181,
+      "plus_di": 12.417517577337067,
+      "minus_di": 36.32255816853046
     },
     {
       "date": "2026-03-12",
-      "adx": 38.619950738136474,
-      "plus_di": 11.471041026898726,
-      "minus_di": 40.03495057310893
+      "adx": 38.61995080857095,
+      "plus_di": 11.471041028505294,
+      "minus_di": 40.034950589160566
     },
     {
       "date": "2026-03-13",
-      "adx": 39.948565801396946,
-      "plus_di": 10.67543706188356,
-      "minus_di": 39.23375981910466
+      "adx": 39.948565867406025,
+      "plus_di": 10.675437063210602,
+      "minus_di": 39.23375983387371
     },
     {
       "date": "2026-03-16",
-      "adx": 41.34384191072431,
-      "plus_di": 9.51868923484597,
-      "minus_di": 37.46680149307605
+      "adx": 41.34384197257505,
+      "plus_di": 9.518689235811298,
+      "minus_di": 37.46680150591191
     },
     {
       "date": "2026-03-17",
-      "adx": 42.04914682990501,
-      "plus_di": 11.347309780485375,
-      "minus_di": 35.17532376958884
+      "adx": 42.04914688792455,
+      "plus_di": 11.347309781715088,
+      "minus_di": 35.17532378123436
     },
     {
       "date": "2026-03-18",
-      "adx": 41.793227204303335,
-      "plus_di": 14.70105830514646,
-      "minus_di": 33.08105664236382
+      "adx": 41.79322725879916,
+      "plus_di": 14.70105830686082,
+      "minus_di": 33.08105665296763
     },
     {
       "date": "2026-03-19",
-      "adx": 42.29162743125279,
-      "plus_di": 13.256136468671121,
-      "minus_di": 38.496162338486606
+      "adx": 42.29162748231664,
+      "plus_di": 13.256136470000255,
+      "minus_di": 38.49616234886041
     },
     {
       "date": "2026-03-20",
-      "adx": 42.754427641991576,
-      "plus_di": 12.35406792761898,
-      "minus_di": 35.876532020191746
+      "adx": 42.754427689868585,
+      "plus_di": 12.35406792873157,
+      "minus_di": 35.87653202949343
     },
     {
       "date": "2026-03-23",
-      "adx": 43.837578358247356,
-      "plus_di": 10.851900008510958,
-      "minus_di": 40.72377919817067
+      "adx": 43.83757840304204,
+      "plus_di": 10.851900009303819,
+      "minus_di": 40.72377920693651
     },
     {
       "date": "2026-03-24",
-      "adx": 44.843361166199145,
-      "plus_di": 10.183624095032814,
-      "minus_di": 38.215949166324116
+      "adx": 44.843361208131675,
+      "plus_di": 10.18362409569985,
+      "minus_di": 38.215949174261176
     },
     {
       "date": "2026-03-25",
-      "adx": 44.739155709605505,
-      "plus_di": 13.710423598711307,
-      "minus_di": 34.72302629202783
+      "adx": 44.739155748908225,
+      "plus_di": 13.710423599686608,
+      "minus_di": 34.723026298873776
     },
     {
       "date": "2026-03-27",
-      "adx": 44.721662356812345,
-      "plus_di": 12.716992873042823,
-      "minus_di": 33.10526010561545
+      "adx": 44.72166239366152,
+      "plus_di": 12.716992873850987,
+      "minus_di": 33.10526011180824
     },
     {
       "date": "2026-03-30",
-      "adx": 45.1499174918129,
-      "plus_di": 11.849654940668081,
-      "minus_di": 36.238778245139855
+      "adx": 45.14991752632214,
+      "plus_di": 11.849654941342644,
+      "minus_di": 36.23877825119382
     },
     {
       "date": "2026-04-01",
-      "adx": 43.81074232845145,
-      "plus_di": 18.436784545432488,
-      "minus_di": 31.66417085191065
+      "adx": 43.810742360812775,
+      "plus_di": 18.436784546542686,
+      "minus_di": 31.664170856838712
     },
     {
       "date": "2026-04-02",
-      "adx": 42.299411324536074,
-      "plus_di": 18.267310278749726,
-      "minus_di": 28.966841476477377
+      "adx": 42.29941135490427,
+      "plus_di": 18.267310279753094,
+      "minus_di": 28.966841480790546
     },
     {
       "date": "2026-04-06",
-      "adx": 39.93577776866127,
-      "plus_di": 29.654124670466643,
-      "minus_di": 24.653211095909622
+      "adx": 39.935777796556856,
+      "plus_di": 29.654124672021528,
+      "minus_di": 24.653211099314962
     },
     {
       "date": "2026-04-07",
-      "adx": 37.9122796833522,
-      "plus_di": 29.32127834122972,
-      "minus_di": 23.22261170751839
+      "adx": 37.91227970895484,
+      "plus_di": 29.32127834267508,
+      "minus_di": 23.222611710643175
     },
     {
       "date": "2026-04-08",
-      "adx": 36.59308987170562,
-      "plus_di": 31.596069348047692,
-      "minus_di": 21.309341144811707
+      "adx": 36.593089895190936,
+      "plus_di": 31.596069349495004,
+      "minus_di": 21.309341147577243
     },
     {
       "date": "2026-04-09",
-      "adx": 34.97568799871185,
-      "plus_di": 30.118706996436348,
-      "minus_di": 22.74456419719006
+      "adx": 34.97568802025424,
+      "plus_di": 30.118706997741057,
+      "minus_di": 22.74456419989908
     },
     {
       "date": "2026-04-10",
-      "adx": 33.65201889372694,
-      "plus_di": 29.868508582285315,
-      "minus_di": 21.43241952930326
+      "adx": 33.652018913468524,
+      "plus_di": 29.8685085835028,
+      "minus_di": 21.432419531793283
     },
     {
       "date": "2026-04-13",
-      "adx": 31.9544488820124,
-      "plus_di": 28.32868614951044,
-      "minus_di": 23.231432819174774
+      "adx": 31.954448900107383,
+      "plus_di": 28.32868615059536,
+      "minus_di": 23.231432821617975
     },
     {
       "date": "2026-04-15",
-      "adx": 30.980287036506315,
-      "plus_di": 31.557627776085685,
-      "minus_di": 21.78693923737617
+      "adx": 30.980287053081828,
+      "plus_di": 31.55762777724041,
+      "minus_di": 21.78693923960605
     },
     {
       "date": "2026-04-16",
-      "adx": 30.59549657783512,
-      "plus_di": 34.007499931700124,
-      "minus_di": 20.147493092833916
+      "adx": 30.595496593010004,
+      "plus_di": 34.00749993286426,
+      "minus_di": 20.147493094831553
     },
     {
       "date": "2026-04-17",
-      "adx": 30.595293405971933,
-      "plus_di": 36.259148166931574,
-      "minus_di": 19.271002364424398
+      "adx": 30.595293419854436,
+      "plus_di": 36.25914816812974,
+      "minus_di": 19.271002366302174
     },
     {
       "date": "2026-04-20",
-      "adx": 31.0843499685304,
-      "plus_di": 38.69803835105594,
-      "minus_di": 17.613735836181302
+      "adx": 31.08434998122556,
+      "plus_di": 38.69803835223489,
+      "minus_di": 17.613735837840636
     },
     {
       "date": "2026-04-21",
-      "adx": 32.16380781126299,
-      "plus_di": 43.10483442196035,
-      "minus_di": 15.863414246096651
+      "adx": 32.163807822874396,
+      "plus_di": 43.10483442315854,
+      "minus_di": 15.86341424753692
     },
     {
       "date": "2026-04-22",
-      "adx": 33.34266134411988,
-      "plus_di": 42.31940236624186,
-      "minus_di": 14.612111423968608
+      "adx": 33.342661354730744,
+      "plus_di": 42.319402367323164,
+      "minus_di": 14.612111425259593
     },
     {
       "date": "2026-04-23",
-      "adx": 33.444187345234155,
-      "plus_di": 37.322163991769436,
-      "minus_di": 18.066748430736517
+      "adx": 33.44418735494379,
+      "plus_di": 37.32216399259739,
+      "minus_di": 18.06674843196192
     },
     {
       "date": "2026-04-24",
-      "adx": 33.32607148730604,
-      "plus_di": 34.81605182954749,
-      "minus_di": 18.019371922143378
+      "adx": 33.32607149618446,
+      "plus_di": 34.81605183026107,
+      "minus_di": 18.019371923285387
     },
     {
       "date": "2026-04-27",
-      "adx": 33.2371419019566,
-      "plus_di": 33.33297761112753,
-      "minus_di": 17.14053962811102
+      "adx": 33.23714191006353,
+      "plus_di": 33.33297761177322,
+      "minus_di": 17.140539629177727
     },
     {
       "date": "2026-04-28",
-      "adx": 32.746115874531675,
-      "plus_di": 32.20795801662506,
-      "minus_di": 18.769012653452492
+      "adx": 32.746115881932695,
+      "plus_di": 32.2079580172247,
+      "minus_di": 18.769012654518303
     },
     {
       "date": "2026-04-29",
-      "adx": 32.47559550064133,
-      "plus_di": 32.57134741389843,
-      "minus_di": 17.94298689300508
+      "adx": 32.47559550738934,
+      "plus_di": 32.57134741447918,
+      "minus_di": 17.94298689400696
     },
     {
       "date": "2026-04-30",
-      "adx": 31.361826760429178,
-      "plus_di": 30.80089013674827,
-      "minus_di": 21.902983152273155
+      "adx": 31.36182676659086,
+      "plus_di": 30.80089013726294,
+      "minus_di": 21.902983153297757
     },
     {
       "date": "2026-05-04",
-      "adx": 29.851430595279265,
-      "plus_di": 28.756065195609697,
-      "minus_di": 23.425091850586583
+      "adx": 29.85143060090681,
+      "plus_di": 28.75606519605299,
+      "minus_di": 23.425091851570855
     },
     {
       "date": "2026-05-05",
-      "adx": 28.4489198704972,
-      "plus_di": 27.47098984782527,
-      "minus_di": 22.378251545697765
+      "adx": 28.448919875628764,
+      "plus_di": 27.470989848226413,
+      "minus_di": 22.378251546619857
     },
     {
       "date": "2026-05-06",
-      "adx": 28.185531731725607,
-      "plus_di": 33.437190519178486,
-      "minus_di": 20.16459254800444
+      "adx": 28.18553173640387,
+      "plus_di": 33.4371905196334,
+      "minus_di": 20.16459254880064
     },
     {
       "date": "2026-05-07",
-      "adx": 28.107876098917533,
-      "plus_di": 33.87122454498641,
-      "minus_di": 19.428009913209877
+      "adx": 28.107876103176327,
+      "plus_di": 33.87122454543125,
+      "minus_di": 19.428009913965877
     },
     {
       "date": "2026-05-08",
-      "adx": 27.424746589053004,
-      "plus_di": 32.053819389062916,
-      "minus_di": 22.02534508104406
+      "adx": 27.424746592932273,
+      "plus_di": 32.05381938945793,
+      "minus_di": 22.025345081796583
     },
     {
       "date": "2026-05-11",
-      "adx": 26.195511807878283,
-      "plus_di": 30.439950488706028,
-      "minus_di": 24.797219659022947
+      "adx": 26.195511811414264,
+      "plus_di": 30.439950489059264,
+      "minus_di": 24.797219659775173
     },
     {
       "date": "2026-05-12",
-      "adx": 24.485652765634935,
-      "plus_di": 27.955102479071908,
-      "minus_di": 29.246418355509373
+      "adx": 24.485652768971953,
+      "plus_di": 27.955102479365358,
+      "minus_di": 29.246418356255614
     },
     {
       "date": "2026-05-13",
-      "adx": 23.01790753515183,
-      "plus_di": 26.27682660970167,
-      "minus_di": 28.430785398956555
+      "adx": 23.017907538302502,
+      "plus_di": 26.276826609957855,
+      "minus_di": 28.430785399648443
     },
     {
       "date": "2026-05-14",
-      "adx": 21.405697202174057,
-      "plus_di": 27.31969370863041,
-      "minus_di": 27.076562638206294
+      "adx": 21.405697205048174,
+      "plus_di": 27.319693708886025,
+      "minus_di": 27.076562638850127
     },
     {
       "date": "2026-05-15",
-      "adx": 20.359490323618786,
-      "plus_di": 25.52494883375451,
-      "minus_di": 29.225417057693125
+      "adx": 20.35949032633285,
+      "plus_di": 25.524948833974637,
+      "minus_di": 29.225417058317053
     },
     {
       "date": "2026-05-18",
-      "adx": 19.7596050836985,
-      "plus_di": 23.72269540111573,
-      "minus_di": 30.168697115697572
+      "adx": 19.75960508625966,
+      "plus_di": 23.722695401302865,
+      "minus_di": 30.168697116286584
     },
     {
       "date": "2026-05-19",
-      "adx": 18.836802730526603,
-      "plus_di": 24.989527165066345,
-      "minus_di": 28.6593070755139
+      "adx": 18.836802732945557,
+      "plus_di": 24.989527165255772,
+      "minus_di": 28.65930707605956
     },
     {
       "date": "2026-05-20",
-      "adx": 17.94069501236523,
-      "plus_di": 23.852359982683918,
-      "minus_di": 27.055098188425998
+      "adx": 17.9406950146521,
+      "plus_di": 23.852359982852867,
+      "minus_di": 27.055098188927186
     },
     {
       "date": "2026-05-21",
-      "adx": 16.89361842123434,
-      "plus_di": 26.480980236124633,
-      "minus_di": 24.798191284401405
+      "adx": 16.893618423318042,
+      "plus_di": 26.480980236300415,
+      "minus_di": 24.798191284842826
     },
     {
       "date": "2026-05-22",
-      "adx": 16.85566612656884,
-      "plus_di": 31.309492886196015,
-      "minus_di": 22.504322367611927
+      "adx": 16.855666128465973,
+      "plus_di": 31.309492886390412,
+      "minus_di": 22.504322367995954
     },
     {
       "date": "2026-05-25",
-      "adx": 17.13360308248934,
-      "plus_di": 32.7941441614993,
-      "minus_di": 21.524725804806916
+      "adx": 17.133603084214165,
+      "plus_di": 32.7941441616955,
+      "minus_di": 21.52472580516746
     },
     {
       "date": "2026-05-26",
-      "adx": 16.813031700032678,
-      "plus_di": 31.16479470835255,
-      "minus_di": 24.167670433523952
+      "adx": 16.813031701601773,
+      "plus_di": 31.1647947085283,
+      "minus_di": 24.167670433883938
     },
     {
       "date": "2026-05-27",
-      "adx": 16.424352223484295,
-      "plus_di": 29.83674952028575,
-      "minus_di": 23.743824365375765
+      "adx": 16.424352224909434,
+      "plus_di": 29.836749520445668,
+      "minus_di": 23.743824365717742
     },
     {
       "date": "2026-05-29",
-      "adx": 16.43334242504541,
-      "plus_di": 30.144485375357938,
-      "minus_di": 21.5834078140819
+      "adx": 16.433342426337664,
+      "plus_di": 30.144485375505067,
+      "minus_di": 21.583407814380422
     },
     {
       "date": "2026-06-01",
-      "adx": 15.961315981790822,
-      "plus_di": 28.011927315613256,
-      "minus_di": 23.000017872285262
+      "adx": 15.961315982962791,
+      "plus_di": 28.01192731573865,
+      "minus_di": 23.000017872570183
     },
     {
       "date": "2026-06-02",
-      "adx": 14.931320721057274,
-      "plus_di": 24.837507409153098,
-      "minus_di": 25.61517615945794
+      "adx": 14.931320722168627,
+      "plus_di": 24.83750740924934,
+      "minus_di": 25.615176159722882
     },
     {
       "date": "2026-06-03",
-      "adx": 14.102149300184447,
-      "plus_di": 25.419003676461955,
-      "minus_di": 23.78402595637329
+      "adx": 14.102149301193617,
+      "plus_di": 25.41900367655386,
+      "minus_di": 23.78402595661129
     },
     {
       "date": "2026-06-04",
-      "adx": 13.210836477783317,
-      "plus_di": 23.225046078116783,
-      "minus_di": 23.991737951377054
+      "adx": 13.210836478741326,
+      "plus_di": 23.225046078191994,
+      "minus_di": 23.991737951595347
     },
     {
       "date": "2026-06-05",
-      "adx": 12.383188856982267,
-      "plus_di": 21.499864173323243,
-      "minus_di": 22.20960533303694
+      "adx": 12.383188857892769,
+      "plus_di": 21.49986417338649,
+      "minus_di": 22.209605333232425
     },
     {
       "date": "2026-06-08",
-      "adx": 12.231711936171694,
-      "plus_di": 19.822335376798357,
-      "minus_di": 24.35615860825106
+      "adx": 12.231711937034994,
+      "plus_di": 19.82233537685095,
+      "minus_di": 24.35615860843861
     },
     {
       "date": "2026-06-09",
-      "adx": 11.995159747398116,
-      "plus_di": 18.948990706466837,
-      "minus_di": 22.66055434094008
+      "adx": 11.995159748217562,
+      "plus_di": 18.948990706513,
+      "minus_di": 22.660554341109194
     },
     {
       "date": "2026-06-10",
-      "adx": 11.171474402088611,
-      "plus_di": 20.86565292251667,
-      "minus_di": 20.673093867073202
+      "adx": 11.171474402832022,
+      "plus_di": 20.865652922564323,
+      "minus_di": 20.67309386722173
     },
     {
       "date": "2026-06-11",
-      "adx": 11.226270347173978,
-      "plus_di": 19.518175485231257,
-      "minus_di": 24.810393884600394
+      "adx": 11.226270347878208,
+      "plus_di": 19.518175485272188,
+      "minus_di": 24.81039388475053
     },
     {
       "date": "2026-06-12",
-      "adx": 10.745716608193293,
-      "plus_di": 21.231328229280443,
-      "minus_di": 23.231496399140607
+      "adx": 10.74571660886101,
+      "plus_di": 21.231328229323115,
+      "minus_di": 23.231496399277184
     },
     {
       "date": "2026-06-15",
-      "adx": 11.547005296148107,
-      "plus_di": 30.832217975248547,
-      "minus_di": 19.727421085214047
+      "adx": 11.547005296755719,
+      "plus_di": 30.832217975305444,
+      "minus_di": 19.727421085322483
     },
     {
       "date": "2026-06-16",
-      "adx": 12.291059077820435,
-      "plus_di": 29.60703371946925,
-      "minus_di": 18.943509731832467
+      "adx": 12.291059078372236,
+      "plus_di": 29.607033719521354,
+      "minus_di": 18.943509731934977
     },
     {
       "date": "2026-06-17",
-      "adx": 14.429353738932598,
-      "plus_di": 39.09648935737543,
-      "minus_di": 15.881030644328959
+      "adx": 14.4293537394346,
+      "plus_di": 39.09648935743555,
+      "minus_di": 15.881030644409588
     },
     {
       "date": "2026-06-18",
-      "adx": 16.8314279939782,
-      "plus_di": 42.247830628361285,
-      "minus_di": 14.821315786089558
+      "adx": 16.831427994434694,
+      "plus_di": 42.247830628422484,
+      "minus_di": 14.821315786163098
     },
     {
       "date": "2026-06-19",
-      "adx": 19.197171603163426,
-      "plus_di": 41.756097975224364,
-      "minus_di": 13.936580936397071
+      "adx": 19.19717160357792,
+      "plus_di": 41.75609797528116,
+      "minus_di": 13.936580936464875
     },
     {
       "date": "2026-06-22",
-      "adx": 21.510449009739894,
-      "plus_di": 41.249897347442776,
-      "minus_di": 13.17557556191577
+      "adx": 21.510449010115614,
+      "plus_di": 41.24989734749575,
+      "minus_di": 13.175575561978773
     },
     {
       "date": "2026-06-23",
-      "adx": 23.124404328156203,
-      "plus_di": 38.233102644475174,
-      "minus_di": 14.829433933832831
+      "adx": 23.124404328496723,
+      "plus_di": 38.23310264452025,
+      "minus_di": 14.82943393389343
     },
     {
       "date": "2026-06-24",
-      "adx": 25.052805291479533,
-      "plus_di": 39.142630319416554,
-      "minus_di": 13.005123739865974
+      "adx": 25.052805291788015,
+      "plus_di": 39.14263031945714,
+      "minus_di": 13.005123739916987
     },
     {
       "date": "2026-06-25",
-      "adx": 26.843463328851197,
-      "plus_di": 36.718949752674156,
-      "minus_di": 12.199856811732174
+      "adx": 26.843463329129932,
+      "plus_di": 36.71894975270957,
+      "minus_di": 12.199856811779144
     },
     {
       "date": "2026-06-29",
-      "adx": 28.6237617881819,
-      "plus_di": 35.6839018262152,
-      "minus_di": 11.34048547073772
+      "adx": 28.623761788433193,
+      "plus_di": 35.68390182624706,
+      "minus_di": 11.340485470780509
     },
     {
       "date": "2026-06-30",
-      "adx": 30.27689607184612,
-      "plus_di": 34.25704141311485,
-      "minus_di": 10.887023574604836
+      "adx": 30.276896072071935,
+      "plus_di": 34.257041413144044,
+      "minus_di": 10.887023574645466
     },
     {
       "date": "2026-07-01",
-      "adx": 31.822537404060913,
-      "plus_di": 33.472730375194985,
-      "minus_di": 10.594725295597494
+      "adx": 31.822537404263088,
+      "plus_di": 33.472730375222646,
+      "minus_di": 10.594725295636755
     },
     {
       "date": "2026-07-02",
-      "adx": 33.55243490284578,
-      "plus_di": 35.19543557256355,
-      "minus_di": 9.915032162102555
+      "adx": 33.5524349030265,
+      "plus_di": 35.19543557259096,
+      "minus_di": 9.915032162138694
     },
     {
       "date": "2026-07-03",
-      "adx": 35.45724125313834,
-      "plus_di": 37.2929346582187,
-      "minus_di": 9.259304694228556
+      "adx": 35.457241253299664,
+      "plus_di": 37.292934658246054,
+      "minus_di": 9.259304694261758
     },
     {
       "date": "2026-07-06",
-      "adx": 37.225990006981434,
-      "plus_di": 36.19444325904077,
-      "minus_di": 8.986564920268815
+      "adx": 37.22599000712474,
+      "plus_di": 36.19444325906643,
+      "minus_di": 8.98656492030082
     },
     {
       "date": "2026-07-07",
-      "adx": 35.43908623713978,
-      "plus_di": 26.129310218521816,
-      "minus_di": 33.39708904500485
+      "adx": 35.43908623727509,
+      "plus_di": 26.129310218534478,
+      "minus_di": 33.39708904504218
     },
     {
       "date": "2026-07-08",
-      "adx": 33.97875809460421,
-      "plus_di": 24.52616564333431,
-      "minus_di": 33.178720287242946
+      "adx": 33.97875809473196,
+      "plus_di": 24.526165643345323,
+      "minus_di": 33.17872028727786
     },
     {
       "date": "2026-07-09",
-      "adx": 32.622739105106895,
-      "plus_di": 23.39481888153367,
-      "minus_di": 31.64824714669873
+      "adx": 32.62273910522762,
+      "plus_di": 23.394818881543586,
+      "minus_di": 31.64824714673124
     },
     {
       "date": "2026-07-10",
-      "adx": 31.363578614859385,
-      "plus_di": 22.69699819011532,
-      "minus_di": 30.704243185055738
+      "adx": 31.363578614973598,
+      "plus_di": 22.696998190124585,
+      "minus_di": 30.704243185086803
     },
     {
       "date": "2026-07-13",
-      "adx": 30.479317181540303,
-      "plus_di": 21.820422424718075,
-      "minus_di": 32.046469268264545
+      "adx": 30.479317181648298,
+      "plus_di": 21.820422424726555,
+      "minus_di": 32.04646926829507
     },
     {
       "date": "2026-07-14",
-      "adx": 29.719802380470888,
-      "plus_di": 21.069529791236935,
-      "minus_di": 31.503164515799213
+      "adx": 29.71980238057307,
+      "plus_di": 21.069529791244776,
+      "minus_di": 31.503164515828427
     },
     {
       "date": "2026-07-15",
-      "adx": 29.014538636620717,
-      "plus_di": 20.396150412333178,
-      "minus_di": 30.496327554303534
+      "adx": 29.014538636717504,
+      "plus_di": 20.39615041234046,
+      "minus_di": 30.496327554331355
     },
     {
       "date": "2026-07-16",
-      "adx": 28.25104680205815,
-      "plus_di": 20.181826211974304,
-      "minus_di": 29.238406557802197
+      "adx": 28.25104680214993,
+      "plus_di": 20.1818262119812,
+      "minus_di": 29.238406557828323
     },
     {
       "date": "2026-07-17",
-      "adx": 27.713115958409,
-      "plus_di": 19.561402880450988,
-      "minus_di": 29.78624237508974
+      "adx": 27.713115958496033,
+      "plus_di": 19.56140288045741,
+      "minus_di": 29.786242375115297
     },
     {
       "date": "2026-07-20",
-      "adx": 26.325499458956433,
-      "plus_di": 23.12584525330499,
-      "minus_di": 27.304770659192123
+      "adx": 26.325499459039055,
+      "plus_di": 23.12584525331226,
+      "minus_di": 27.30477065921458
     },
     {
       "date": "2026-07-21",
-      "adx": 25.03699842375048,
-      "plus_di": 22.088475291524578,
-      "minus_di": 26.079944124858148
+      "adx": 25.036998423829004,
+      "plus_di": 22.08847529153113,
+      "minus_di": 26.07994412487915
     },
     {
       "date": "2026-07-22",
-      "adx": 24.108314259130534,
-      "plus_di": 21.029031132745047,
-      "minus_di": 26.783466036480366
+      "adx": 24.108314259205127,
+      "plus_di": 21.029031132750912,
+      "minus_di": 26.783466036500602
     },
     {
       "date": "2026-07-23",
-      "adx": 23.007654908753313,
-      "plus_di": 21.1681249218041,
-      "minus_di": 25.201891282620476
+      "adx": 23.00765490882425,
+      "plus_di": 21.168124921809667,
+      "minus_di": 25.201891282638993
     },
     {
       "date": "2026-07-24",
-      "adx": 22.36163364808728,
-      "plus_di": 19.68518201082961,
-      "minus_di": 26.074813692831032
+      "adx": 22.36163364815466,
+      "plus_di": 19.68518201083433,
+      "minus_di": 26.074813692848515
     },
     {
       "date": "2026-07-27",
-      "adx": 21.112187116646332,
-      "plus_di": 22.278188776343683,
-      "minus_di": 24.558863885364193
+      "adx": 21.11218711671039,
+      "plus_di": 22.278188776348877,
+      "minus_di": 24.558863885380227
     },
     {
       "date": "2026-07-28",
-      "adx": 19.951986766022593,
-      "plus_di": 21.498348423921282,
-      "minus_di": 23.69918928345971
+      "adx": 19.95198676608357,
+      "plus_di": 21.49834842392608,
+      "minus_di": 23.699189283474944
     },
     {
       "date": "2026-07-29",
-      "adx": 19.14514738625387,
-      "plus_di": 25.705915648887867,
-      "minus_di": 21.610127544770968
+      "adx": 19.145147386309056,
+      "plus_di": 25.70591564889331,
+      "minus_di": 21.61012754478432
     },
     {
       "date": "2026-07-30",
-      "adx": 18.82085733774682,
-      "plus_di": 27.322799039307466,
-      "minus_di": 20.358852490042352
+      "adx": 18.820857337796664,
+      "plus_di": 27.322799039312994,
+      "minus_di": 20.358852490054637
     },
     {
       "date": "2026-07-31",
-      "adx": 18.51973086413313,
-      "plus_di": 26.352054589224263,
-      "minus_di": 19.635528242173784
+      "adx": 18.51973086417801,
+      "plus_di": 26.35205458922937,
+      "minus_di": 19.635528242185462
     },
     {
       "date": "2026-08-03",
-      "adx": 18.5534410350269,
-      "plus_di": 27.45997279933036,
-      "minus_di": 18.694471537465574
+      "adx": 18.553441035067202,
+      "plus_di": 27.459972799335464,
+      "minus_di": 18.694471537476485
     },
     {
       "date": "2026-08-04",
-      "adx": 19.316747901889727,
-      "plus_di": 31.615377065805184,
-      "minus_di": 17.309787528035056
+      "adx": 19.316747901925876,
+      "plus_di": 31.61537706581077,
+      "minus_di": 17.309787528044875
     },
     {
       "date": "2026-08-05",
-      "adx": 20.335966111031233,
-      "plus_di": 32.668068023928164,
-      "minus_di": 16.241422852932192
+      "adx": 20.335966111063573,
+      "plus_di": 32.668068023933614,
+      "minus_di": 16.2414228529412
     },
     {
       "date": "2026-08-06",
-      "adx": 22.185774818315096,
-      "plus_di": 36.23864830744496,
-      "minus_di": 13.324141122855027
+      "adx": 22.185774818344054,
+      "plus_di": 36.238648307449985,
+      "minus_di": 13.324141122861958
     },
     {
       "date": "2026-08-07",
-      "adx": 22.79040283598119,
-      "plus_di": 32.39874232881283,
-      "minus_di": 17.197280186015306
+      "adx": 22.790402836007207,
+      "plus_di": 32.39874232881678,
+      "minus_di": 17.197280186022045
     },
     {
       "date": "2026-08-10",
-      "adx": 23.27125082217103,
-      "plus_di": 30.507662449248134,
-      "minus_di": 16.600315747430262
+      "adx": 23.27125082219433,
+      "plus_di": 30.5076624492516,
+      "minus_di": 16.60031574743653
     },
     {
       "date": "2026-08-11",
-      "adx": 23.717752523633024,
-      "plus_di": 29.4015732900703,
-      "minus_di": 15.998452877152756
+      "adx": 23.7177525236538,
+      "plus_di": 29.401573290073507,
+      "minus_di": 15.998452877158725
     },
     {
       "date": "2026-08-12",
-      "adx": 23.794659858078077,
-      "plus_di": 28.120162257772805,
-      "minus_di": 16.946202608174396
+      "adx": 23.794659858096566,
+      "plus_di": 28.120162257775718,
+      "minus_di": 16.946202608180222
     },
     {
       "date": "2026-08-13",
-      "adx": 23.556984867083933,
-      "plus_di": 26.63159170877816,
-      "minus_di": 17.58225156405912
+      "adx": 23.556984867100347,
+      "plus_di": 26.631591708780743,
+      "minus_di": 17.58225156406471
     },
     {
       "date": "2026-08-14",
-      "adx": 23.100424607960544,
-      "plus_di": 24.693105233928662,
-      "minus_di": 17.457836544024147
+      "adx": 23.100424607975068,
+      "plus_di": 24.693105233930854,
+      "minus_di": 17.457836544029316
     },
     {
       "date": "2026-08-17",
-      "adx": 22.676475795917398,
-      "plus_di": 23.594639000151297,
-      "minus_di": 16.681229317968764
+      "adx": 22.676475795930166,
+      "plus_di": 23.594639000153276,
+      "minus_di": 16.68122931797362
     },
     {
       "date": "2026-08-18",
-      "adx": 22.006262199646017,
-      "plus_di": 22.438298879366922,
-      "minus_di": 17.17262630422165
+      "adx": 22.006262199657193,
+      "plus_di": 22.438298879368695,
+      "minus_di": 17.17262630422632
     },
     {
       "date": "2026-08-19",
-      "adx": 21.383921003108306,
-      "plus_di": 21.634517935280297,
-      "minus_di": 16.557471391745345
+      "adx": 21.383921003118004,
+      "plus_di": 21.63451793528193,
+      "minus_di": 16.557471391749793
     },
     {
       "date": "2026-08-20",
-      "adx": 20.914496105865,
-      "plus_di": 21.55942361209475,
-      "minus_di": 15.996631133052967
+      "adx": 20.91449610587333,
+      "plus_di": 21.55942361209632,
+      "minus_di": 15.996631133057212
     },
     {
       "date": "2026-08-21",
-      "adx": 19.70575310243721,
-      "plus_di": 20.075809928985667,
-      "minus_di": 18.534451958447125
+      "adx": 19.70575310244438,
+      "plus_di": 20.075809928987006,
+      "minus_di": 18.534451958451292
     },
     {
       "date": "2026-08-24",
-      "adx": 18.47844326675294,
-      "plus_di": 19.030459314332344,
-      "minus_di": 20.01575756530626
+      "adx": 18.4784432667601,
+      "plus_di": 19.030459314333527,
+      "minus_di": 20.015757565310327
     },
     {
       "date": "2026-08-25",
-      "adx": 17.33200941766452,
-      "plus_di": 18.081191816233815,
-      "minus_di": 18.981203679773618
+      "adx": 17.332009417671667,
+      "plus_di": 18.081191816234867,
+      "minus_di": 18.981203679777394
     },
     {
       "date": "2026-08-26",
-      "adx": 16.2884650973125,
-      "plus_di": 18.909371160205318,
-      "minus_di": 17.907084057921242
+      "adx": 16.28846509731864,
+      "plus_di": 18.90937116020637,
+      "minus_di": 17.90708405792473
     },
     {
       "date": "2026-08-27",
-      "adx": 15.771356739562558,
-      "plus_di": 17.683169058853373,
-      "minus_di": 21.201854670439854
+      "adx": 15.77135673956866,
+      "plus_di": 17.683169058854272,
+      "minus_di": 21.201854670443335
     },
     {
       "date": "2026-08-28",
-      "adx": 15.291184693080469,
-      "plus_di": 16.92648767153382,
-      "minus_di": 20.294605028004085
+      "adx": 15.291184693086535,
+      "plus_di": 16.926487671534634,
+      "minus_di": 20.29460502800736
     },
     {
       "date": "2026-08-31",
-      "adx": 15.079653895746452,
-      "plus_di": 16.166749878696194,
-      "minus_di": 20.714063235711684
+      "adx": 15.079653895752461,
+      "plus_di": 16.166749878696923,
+      "minus_di": 20.714063235714836
     },
     {
       "date": "2026-09-01",
-      "adx": 14.583196959921493,
-      "plus_di": 16.353514047450876,
-      "minus_di": 19.247621802330542
+      "adx": 14.583196959927449,
+      "plus_di": 16.353514047451565,
+      "minus_di": 19.24762180233339
     },
     {
       "date": "2026-09-02",
-      "adx": 15.072632468633941,
-      "plus_di": 15.080511672054863,
-      "minus_di": 23.309530003337574
+      "adx": 15.072632468639757,
+      "plus_di": 15.08051167205543,
+      "minus_di": 23.309530003340413
     },
     {
       "date": "2026-09-03",
-      "adx": 15.327372853335302,
-      "plus_di": 14.727247119789387,
-      "minus_di": 21.47497933126578
+      "adx": 15.327372853340991,
+      "plus_di": 14.727247119789896,
+      "minus_di": 21.474979331268305
     },
     {
       "date": "2026-09-04",
-      "adx": 15.56391749627228,
-      "plus_di": 13.589759833330847,
-      "minus_di": 19.816317955681818
+      "adx": 15.56391749627785,
+      "plus_di": 13.589759833331266,
+      "minus_di": 19.81631795568408
     },
     {
       "date": "2026-09-07",
-      "adx": 16.902270974943246,
-      "plus_di": 12.271222897076782,
-      "minus_di": 25.084590450467857
+      "adx": 16.90227097494862,
+      "plus_di": 12.271222897077108,
+      "minus_di": 25.08459045047011
     },
     {
       "date": "2026-09-08",
-      "adx": 18.17844658134817,
-      "plus_di": 11.617584994632278,
-      "minus_di": 24.002095257739192
+      "adx": 18.178446581353356,
+      "plus_di": 11.617584994632557,
+      "minus_di": 24.002095257741285
     },
     {
       "date": "2026-09-09",
-      "adx": 18.441644698004925,
-      "plus_di": 14.279068088484255,
-      "minus_di": 22.269835328551288
+      "adx": 18.441644698009945,
+      "plus_di": 14.27906808848461,
+      "minus_di": 22.269835328553164
     },
     {
       "date": "2026-09-10",
-      "adx": 18.6860429491862,
-      "plus_di": 13.657777018409801,
-      "minus_di": 21.30086104143965
+      "adx": 18.686042949191062,
+      "plus_di": 13.657777018410117,
+      "minus_di": 21.30086104144141
     },
     {
       "date": "2026-09-11",
-      "adx": 19.69422314204124,
-      "plus_di": 12.62348707638469,
-      "minus_di": 24.946731180151232
+      "adx": 19.694223142045914,
+      "plus_di": 12.62348707638495,
+      "minus_di": 24.946731180152977
     },
     {
       "date": "2026-09-15",
-      "adx": 21.05697185248895,
-      "plus_di": 11.303925209002776,
-      "minus_di": 25.620538709602872
+      "adx": 21.056971852493426,
+      "plus_di": 11.303925209002973,
+      "minus_di": 25.620538709604457
     },
     {
       "date": "2026-09-16",
-      "adx": 22.413298664491414,
-      "plus_di": 10.306590802568017,
-      "minus_di": 24.074811494530888
+      "adx": 22.4132986644957,
+      "plus_di": 10.306590802568172,
+      "minus_di": 24.07481149453229
     },
     {
       "date": "2026-09-17",
-      "adx": 23.257513586942174,
-      "plus_di": 11.08236918703523,
-      "minus_di": 22.61919089222099
+      "adx": 23.257513586946285,
+      "plus_di": 11.08236918703539,
+      "minus_di": 22.619190892222267
     },
     {
       "date": "2026-09-18",
-      "adx": 23.59139501487518,
-      "plus_di": 12.007781011561711,
-      "minus_di": 21.31562636803155
+      "adx": 23.59139501487913,
+      "plus_di": 12.007781011561883,
+      "minus_di": 21.315626368032728
     },
     {
       "date": "2026-09-21",
-      "adx": 23.464973804839072,
-      "plus_di": 13.07121004658799,
-      "minus_di": 20.368187548987272
+      "adx": 23.464973804842877,
+      "plus_di": 13.07121004658818,
+      "minus_di": 20.36818754898837
     },
     {
       "date": "2026-09-22",
-      "adx": 24.225763728759766,
-      "plus_di": 11.619525511118209,
-      "minus_di": 23.653169787317214
+      "adx": 24.2257637287634,
+      "plus_di": 11.61952551111835,
+      "minus_di": 23.653169787318262
     },
     {
       "date": "2026-09-23",
-      "adx": 24.932211515257556,
-      "plus_di": 11.19236280888517,
-      "minus_di": 22.783620345469576
+      "adx": 24.93221151526103,
+      "plus_di": 11.192362808885298,
+      "minus_di": 22.783620345470567
     },
     {
       "date": "2026-09-24",
-      "adx": 26.534681661477997,
-      "plus_di": 10.192334501558467,
-      "minus_di": 28.53733899318186
+      "adx": 26.53468166148129,
+      "plus_di": 10.192334501558566,
+      "minus_di": 28.537338993182864
     },
     {
       "date": "2026-09-25",
-      "adx": 28.59811143735352,
-      "plus_di": 9.29879302250753,
-      "minus_di": 32.42106311305824
+      "adx": 28.598111437356632,
+      "plus_di": 9.298793022507608,
+      "minus_di": 32.421063113059226
     },
     {
       "date": "2026-09-28",
-      "adx": 30.789056903535855,
-      "plus_di": 8.69736895673974,
-      "minus_di": 34.01147860851786
+      "adx": 30.789056903538796,
+      "plus_di": 8.697368956739805,
+      "minus_di": 34.01147860851881
     },
     {
       "date": "2026-09-29",
-      "adx": 33.09854547627241,
-      "plus_di": 8.052654426271165,
-      "minus_di": 35.61908437876406
+      "adx": 33.098545476275184,
+      "plus_di": 8.052654426271218,
+      "minus_di": 35.619084378764946
     },
     {
       "date": "2026-09-30",
-      "adx": 34.38191542718331,
-      "plus_di": 10.81851916475592,
-      "minus_di": 33.39801052987221
+      "adx": 34.38191542718592,
+      "plus_di": 10.818519164756003,
+      "minus_di": 33.39801052987302
     },
     {
       "date": "2026-10-01",
-      "adx": 36.183282928919475,
-      "plus_di": 9.824457241506245,
-      "minus_di": 38.81274636483699
+      "adx": 36.18328292892194,
+      "plus_di": 9.824457241506307,
+      "minus_di": 38.81274636483778
     },
     {
       "date": "2026-10-05",
-      "adx": 37.855981323388775,
-      "plus_di": 9.402102702910819,
-      "minus_di": 37.1441819668684
+      "adx": 37.85598132339109,
+      "plus_di": 9.402102702910875,
+      "minus_di": 37.144181966869134
     },
     {
       "date": "2026-10-06",
-      "adx": 36.15426347004089,
-      "plus_di": 34.32034601980074,
-      "minus_di": 25.873926944812105
+      "adx": 36.154263470043006,
+      "plus_di": 34.32034601980096,
+      "minus_di": 25.873926944812535
     },
     {
       "date": "2026-10-07",
-      "adx": 34.574096891932136,
-      "plus_di": 33.27220911746603,
-      "minus_di": 25.083742089929718
+      "adx": 34.57409689193407,
+      "plus_di": 33.27220911746625,
+      "minus_di": 25.083742089930126
     },
     {
       "date": "2026-10-08",
-      "adx": 33.38389514299023,
-      "plus_di": 33.69647548045709,
-      "minus_di": 23.459171800183103
+      "adx": 33.38389514299198,
+      "plus_di": 33.69647548045729,
+      "minus_di": 23.459171800183473
     },
     {
       "date": "2026-10-09",
-      "adx": 32.083254094344326,
-      "plus_di": 31.2679263775505,
-      "minus_di": 23.028488592201594
+      "adx": 32.083254094345925,
+      "plus_di": 31.267926377550662,
+      "minus_di": 23.028488592201924
     },
     {
       "date": "2026-10-12",
-      "adx": 31.257110575608937,
-      "plus_di": 32.74608817606374,
-      "minus_di": 21.59648864221355
+      "adx": 31.25711057561039,
+      "plus_di": 32.746088176063914,
+      "minus_di": 21.59648864221386
     },
     {
       "date": "2026-10-13",
-      "adx": 30.73789746231528,
-      "plus_di": 32.376920920577575,
-      "minus_di": 19.848919902584512
+      "adx": 30.7378974623166,
+      "plus_di": 32.37692092057774,
+      "minus_di": 19.848919902584786
     },
     {
       "date": "2026-10-14",
-      "adx": 30.409411343272204,
-      "plus_di": 31.885926994615545,
-      "minus_di": 18.670845756303265
+      "adx": 30.409411343273398,
+      "plus_di": 31.885926994615698,
+      "minus_di": 18.670845756303518
     },
     {
       "date": "2026-10-15",
-      "adx": 29.613243915412735,
-      "plus_di": 30.138385308430756,
-      "minus_di": 20.40263460205889
+      "adx": 29.613243915413815,
+      "plus_di": 30.13838530843089,
+      "minus_di": 20.402634602059138
     },
     {
       "date": "2026-10-16",
-      "adx": 28.8968259758805,
-      "plus_di": 28.706245988706247,
-      "minus_di": 19.304176404724096
+      "adx": 28.896825975881477,
+      "plus_di": 28.706245988706367,
+      "minus_di": 19.304176404724323
     },
     {
       "date": "2026-10-19",
-      "adx": 27.380630342654865,
-      "plus_di": 26.12010554055974,
-      "minus_di": 22.398672964187558
+      "adx": 27.380630342655753,
+      "plus_di": 26.12010554055984,
+      "minus_di": 22.398672964187774
     },
     {
       "date": "2026-10-21",
-      "adx": 25.86505310035318,
-      "plus_di": 23.709442775041644,
-      "minus_di": 26.82356405720353
+      "adx": 25.86505310035402,
+      "plus_di": 23.709442775041722,
+      "minus_di": 26.823564057203743
     },
     {
       "date": "2026-10-22",
-      "adx": 25.027584004637202,
-      "plus_di": 22.151557183213285,
-      "minus_di": 29.447982784783363
+      "adx": 25.027584004637998,
+      "plus_di": 22.15155718321335,
+      "minus_di": 29.447982784783562
     },
     {
       "date": "2026-10-23",
-      "adx": 25.081675776646115,
-      "plus_di": 20.07126432209493,
-      "minus_di": 34.01814844592125
+      "adx": 25.081675776646865,
+      "plus_di": 20.071264322094976,
+      "minus_di": 34.01814844592144
     },
     {
       "date": "2026-10-26",
-      "adx": 25.131903850654393,
-      "plus_di": 18.502485610429954,
-      "minus_di": 31.359275231169516
+      "adx": 25.1319038506551,
+      "plus_di": 18.502485610429993,
+      "minus_di": 31.359275231169686
     },
     {
       "date": "2026-10-27",
-      "adx": 24.291266312880957,
-      "plus_di": 22.128105742634425,
-      "minus_di": 28.954226761436654
+      "adx": 24.29126631288162,
+      "plus_di": 22.128105742634467,
+      "minus_di": 28.954226761436807
     },
     {
       "date": "2026-10-28",
-      "adx": 22.769649238567375,
-      "plus_di": 27.359614823431233,
-      "minus_di": 25.771717340152684
+      "adx": 22.76964923856798,
+      "plus_di": 27.35961482343128,
+      "minus_di": 25.77171734015282
     },
     {
       "date": "2026-10-29",
-      "adx": 21.356719098133336,
-      "plus_di": 25.289424974408636,
-      "minus_di": 23.821677181554698
+      "adx": 21.356719098133883,
+      "plus_di": 25.289424974408675,
+      "minus_di": 23.821677181554815
     },
     {
       "date": "2026-10-30",
-      "adx": 21.651393844657886,
-      "plus_di": 33.7188250918155,
-      "minus_di": 20.023991577251845
+      "adx": 21.651393844658383,
+      "plus_di": 33.71882509181555,
+      "minus_di": 20.02399157725194
     },
     {
       "date": "2026-11-02",
-      "adx": 21.925020395002107,
-      "plus_di": 32.11982127543728,
-      "minus_di": 19.07441996958267
+      "adx": 21.92502039500256,
+      "plus_di": 32.11982127543733,
+      "minus_di": 19.07441996958276
     },
     {
       "date": "2026-11-03",
-      "adx": 22.321112226330264,
-      "plus_di": 32.100448434930385,
-      "minus_di": 18.264925955039203
+      "adx": 22.321112226330673,
+      "plus_di": 32.100448434930435,
+      "minus_di": 18.26492595503929
     },
     {
       "date": "2026-11-04",
-      "adx": 22.641148603064597,
-      "plus_di": 30.708236845251335,
-      "minus_di": 17.726848576906917
+      "adx": 22.641148603064966,
+      "plus_di": 30.708236845251378,
+      "minus_di": 17.726848576907
     },
     {
       "date": "2026-11-05",
-      "adx": 23.565756471665516,
-      "plus_di": 34.66084875433952,
-      "minus_di": 16.466754371893284
+      "adx": 23.56575647166585,
+      "plus_di": 34.66084875433956,
+      "minus_di": 16.46675437189336
     },
     {
       "date": "2026-11-06",
-      "adx": 23.707432943378155,
-      "plus_di": 32.4150203696794,
-      "minus_di": 19.222128061588283
+      "adx": 23.707432943378453,
+      "plus_di": 32.41502036967944,
+      "minus_di": 19.222128061588357
     },
     {
       "date": "2026-11-09",
-      "adx": 24.32391660508104,
-      "plus_di": 34.11314370147668,
-      "minus_di": 17.44134716657449
+      "adx": 24.323916605081305,
+      "plus_di": 34.113143701476716,
+      "minus_di": 17.441347166574555
     },
     {
       "date": "2026-11-11",
-      "adx": 25.662192750696622,
-      "plus_di": 39.465279324540134,
-      "minus_di": 15.70784983200456
+      "adx": 25.66219275069686,
+      "plus_di": 39.46527932454017,
+      "minus_di": 15.707849832004618
     },
     {
       "date": "2026-11-12",
-      "adx": 26.904877743053948,
-      "plus_di": 37.36142958459075,
-      "minus_di": 14.870481989946049
+      "adx": 26.904877743054165,
+      "plus_di": 37.36142958459078,
+      "minus_di": 14.870481989946102
     },
     {
       "date": "2026-11-13",
-      "adx": 27.559694283111664,
-      "plus_di": 35.51190196288339,
-      "minus_di": 16.683731586014577
+      "adx": 27.559694283111856,
+      "plus_di": 35.51190196288342,
+      "minus_di": 16.68373158601463
     },
     {
       "date": "2026-11-16",
-      "adx": 28.2769316807675,
-      "plus_di": 35.189253221126684,
-      "minus_di": 15.957538817013274
+      "adx": 28.27693168076767,
+      "plus_di": 35.18925322112671,
+      "minus_di": 15.957538817013322
     },
     {
       "date": "2026-11-17",
-      "adx": 29.317125684247266,
-      "plus_di": 36.135569599874536,
-      "minus_di": 14.46042412353428
+      "adx": 29.317125684247415,
+      "plus_di": 36.13556959987457,
+      "minus_di": 14.460424123534324
     },
     {
       "date": "2026-11-18",
-      "adx": 30.121702057874312,
-      "plus_di": 32.878889067629565,
-      "minus_di": 13.896768355830464
+      "adx": 30.121702057874444,
+      "plus_di": 32.878889067629586,
+      "minus_di": 13.896768355830503
     },
     {
       "date": "2026-11-19",
-      "adx": 30.868808690528,
-      "plus_di": 31.05816834076371,
-      "minus_di": 13.127212726080646
+      "adx": 30.868808690528112,
+      "plus_di": 31.058168340763732,
+      "minus_di": 13.12721272608068
     },
     {
       "date": "2026-11-20",
-      "adx": 31.980280970945657,
-      "plus_di": 32.965519383602846,
-      "minus_di": 12.060294752434656
+      "adx": 31.98028097094576,
+      "plus_di": 32.96551938360287,
+      "minus_di": 12.060294752434688
     },
     {
       "date": "2026-11-23",
-      "adx": 33.033631461063464,
-      "plus_di": 30.818496226878985,
-      "minus_di": 11.189391584670503
+      "adx": 33.03363146106356,
+      "plus_di": 30.818496226878995,
+      "minus_di": 11.18939158467053
     },
     {
       "date": "2026-11-25",
-      "adx": 34.52232011185408,
-      "plus_di": 32.97118803824154,
-      "minus_di": 9.883245279217759
+      "adx": 34.52232011185416,
+      "plus_di": 32.97118803824155,
+      "minus_di": 9.883245279217782
     },
     {
       "date": "2026-11-26",
-      "adx": 35.904673859016796,
-      "plus_di": 31.349268560868197,
-      "minus_di": 9.397068439019304
+      "adx": 35.90467385901686,
+      "plus_di": 31.349268560868207,
+      "minus_di": 9.397068439019323
     },
     {
       "date": "2026-11-27",
-      "adx": 37.18828805281075,
-      "plus_di": 30.32060404909567,
-      "minus_di": 9.08872214382111
+      "adx": 37.1882880528108,
+      "plus_di": 30.320604049095675,
+      "minus_di": 9.088722143821132
     },
     {
       "date": "2026-11-30",
-      "adx": 38.76650651813084,
-      "plus_di": 32.986841076687305,
-      "minus_di": 8.432229764785061
+      "adx": 38.766506518130875,
+      "plus_di": 32.98684107668731,
+      "minus_di": 8.43222976478508
     },
     {
       "date": "2026-12-01",
-      "adx": 40.249128829786,
-      "plus_di": 31.405970842834652,
-      "minus_di": 7.96882495564152
+      "adx": 40.24912882978603,
+      "plus_di": 31.40597084283466,
+      "minus_di": 7.968824955641539
     },
     {
       "date": "2026-12-02",
-      "adx": 42.22442568956875,
-      "plus_di": 35.572046252850875,
-      "minus_di": 6.800020834558951
+      "adx": 42.22442568956877,
+      "plus_di": 35.57204625285088,
+      "minus_di": 6.800020834558966
     },
     {
       "date": "2026-12-03",
-      "adx": 44.05862991650986,
-      "plus_di": 32.921156219307356,
-      "minus_di": 6.293271593031247
+      "adx": 44.05862991650988,
+      "plus_di": 32.92115621930736,
+      "minus_di": 6.293271593031262
     },
     {
       "date": "2026-12-04",
-      "adx": 44.25570696526752,
-      "plus_di": 29.379270702105963,
-      "minus_di": 10.642155844368032
+      "adx": 44.25570696526754,
+      "plus_di": 29.379270702105966,
+      "minus_di": 10.642155844368046
     },
     {
       "date": "2026-12-07",
-      "adx": 44.22168710650158,
-      "plus_di": 27.620343408689184,
-      "minus_di": 10.800094913856306
+      "adx": 44.2216871065016,
+      "plus_di": 27.620343408689187,
+      "minus_di": 10.800094913856316
     },
     {
       "date": "2026-12-08",
-      "adx": 43.5464954733107,
-      "plus_di": 26.003859736184182,
-      "minus_di": 12.586407933261375
+      "adx": 43.54649547331072,
+      "plus_di": 26.003859736184186,
+      "minus_di": 12.586407933261388
     },
     {
       "date": "2026-12-09",
-      "adx": 42.86355209996459,
-      "plus_di": 25.078562436012035,
-      "minus_di": 12.356237703955813
+      "adx": 42.86355209996461,
+      "plus_di": 25.078562436012042,
+      "minus_di": 12.356237703955824
     },
     {
       "date": "2026-12-10",
-      "adx": 41.13331247359923,
-      "plus_di": 23.326558193988465,
-      "minus_di": 15.996637010986053
+      "adx": 41.13331247359925,
+      "plus_di": 23.32655819398847,
+      "minus_di": 15.996637010986067
     },
     {
       "date": "2026-12-11",
       "adx": 39.41905118482144,
       "plus_di": 22.52107830285475,
-      "minus_di": 15.932564097890117
+      "minus_di": 15.932564097890133
+    },
+    {
+      "date": "2026-12-14",
+      "adx": 36.84289602430885,
+      "plus_di": 20.303651971665424,
+      "minus_di": 18.986307205794976
+    },
+    {
+      "date": "2026-12-15",
+      "adx": 34.45523761291646,
+      "plus_di": 18.856117479393898,
+      "minus_di": 20.189800410041013
     }
   ]
 }
